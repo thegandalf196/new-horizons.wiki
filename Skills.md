@@ -1,0 +1,29 @@
+# Skills and perks
+
+[Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
+
+The current roster contains **31 Skills and 310 perk alternatives**. Each Skill has four Basic, four Advanced and two Expert alternatives. A fully developed Skill has one chosen perk from each tier.
+
+See [Hero progression](Progression#skills-and-perk-tiers) for the eight-Skill capacity, alternating advancement, external teachers and class-weighted offers. All rank bonuses and individual perk effects appear once in the chapter pages below.
+
+### Martial Skills
+
+[Offense](Skills-Martial#offense) · [Armorer](Skills-Martial#armorer) · [Archery](Skills-Martial#archery) · [Battlecraft](Skills-Martial#battlecraft) · [War Machines](Skills-Martial#war-machines) · [Discipline](Skills-Martial#discipline) · [Recruitment](Skills-Martial#recruitment) · [Command](Skills-Martial#command)
+
+### Magic Skills
+
+[Light Magic](Skills-Magic#light-magic) · [Shadow Magic](Skills-Magic#shadow-magic) · [Nature Magic](Skills-Magic#nature-magic) · [Havoc Magic](Skills-Magic#havoc-magic) · [Sorcery Magic](Skills-Magic#sorcery-magic) · [Chaos Magic](Skills-Magic#chaos-magic) · [Spellcraft](Skills-Magic#spellcraft) · [Wisdom](Skills-Magic#wisdom) · [Warcasting](Skills-Magic#warcasting)
+
+### Adventure and fortune Skills
+
+[Logistics](Skills-Adventure#logistics) · [Diplomacy](Skills-Adventure#diplomacy) · [Estates](Skills-Adventure#estates) · [Learning](Skills-Adventure#learning) · [Luck](Skills-Adventure#luck)
+
+### Faction Skills
+
+[Divine Mandate](Skills-Faction#divine-mandate) · [Sylvan Luck](Skills-Faction#sylvan-luck) · [Metamagic](Skills-Faction#metamagic) · [Shroud of Malassa](Skills-Faction#shroud-of-malassa) · [Demonic Gating](Skills-Faction#demonic-gating) · [Necromancy](Skills-Faction#necromancy) · [Bloodrage](Skills-Faction#bloodrage) · [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire) · [Elemental Rebirth](Skills-Faction#elemental-rebirth)
+
+## Reading the Skill tables
+
+Rank values below are shown in **Basic / Advanced / Expert** order and are totals unless stated otherwise. A **percentage point** is added directly to a percentage: +10 points changes 20% to 30%, not 22%. A **Spell Power-based effect** is the part of a spell's damage, healing, protection or other numerical effect that scales with Spell Power; its fixed base is unchanged unless the perk says otherwise. Hero specialties and other named effects can modify these baselines.
+
+Terminology for HP, Army Value, activations and percentage points is collected in [Combat rules](Combat#terms-used-in-this-wiki).
