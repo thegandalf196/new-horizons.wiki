@@ -2,6 +2,8 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
+**Development build:** Exalted Champion and the Vanguard interactions below apply to new games using the revised rules. They are not part of the public 0.86 release; earlier saves retain their captured rules.
+
 For all six magic-school Skills, **Basic permits ordinary learning of Level 3 spells, Advanced Level 4, and Expert Level 5**. Their school-scaled Spell Power portions use **115% / 130% / 145%** of the normal coefficient where that spell supports school-rank scaling. This is not a blanket increase to every part of every spell. Already inscribed eligible combat spells and combat scrolls can be cast without the corresponding School Skill; normal learning requirements remain.
 
 ## Light Magic
@@ -21,7 +23,7 @@ For all six magic-school Skills, **Basic permits ordinary learning of Level 3 sp
 | Advanced | **Purifier** | Purify also removes one physical affliction from each affected friendly stack. |
 | Advanced | **Retributionist** | Divine Retribution deals +20% reactive damage. |
 | Expert | **Miracle Worker** | Resurrection restores 25% more casualties than its normal calculated amount. |
-| Expert | **Crusader** | Crusade! lasts 1 additional round and affected creatures cannot suffer negative Morale while it remains active. |
+| Expert | **Exalted Champion** | The Chosen lasts 1 additional round, added after its nominal duration cap. |
 
 ## Shadow Magic
 
@@ -168,7 +170,7 @@ For all six magic-school Skills, **Basic permits ordinary learning of Level 3 sp
 | Basic | **Arcane Channeling** | The Order-to-Spell Warcasting bonus gains an additional +10% to the spell's Spell Power-based part. |
 | Basic | **Spellward** | Friendly stacks receive 10% less magical damage. This is the successor to the old Resistance secondary skill. |
 | Basic | **Battle Meditation** | Once per round, after an Order-to-Spell Warcasting bonus is consumed, recover 3 Mana. |
-| Advanced | **Enchanted Command** | A friendly stack affected by an Order empowered by Warcasting gains +1 Morale until its next activation. Protect grants this only to its Protector/Ward pair; Second Wind grants it only to its selected stack, not the entire army. |
+| Advanced | **Enchanted Command** | A friendly stack affected by an Order empowered by Warcasting gains +1 Morale until its next activation. Vanguard grants this only to its captured recipients; Second Wind grants it only to its selected stack, not the entire army. Native Morale immunity still applies. |
 | Advanced | **Combat Casting** | A hostile spell empowered by Warcasting ignores 15% of the target's Magical Damage Reduction. |
 | Advanced | **Tactical Weaving** | An armed Warcasting bonus remains available for two rounds instead of expiring at the end of the next round. |
 | Advanced | **Reactive Weave** | After an enemy hero casts a spell that affects your army, your next Order before the end of the next round receives half your normal Spell-to-Order Warcasting bonus. |

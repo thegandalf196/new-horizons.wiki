@@ -2,6 +2,8 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
+**Development build:** Spearhead and the revised Shield Master and Combined Arms effects below apply to new games using the revised rules. They are not part of the public 0.86 release; earlier saves retain their captured perk effects.
+
 ## Offense
 
 **Availability:** All heroes.
@@ -11,7 +13,7 @@
 | Tier | Perk | Effect |
 | --- | --- | --- |
 | Basic | **Shock Assault** | Attacks benefiting from Charge! ignore 25% of the target's Creature Defense. |
-| Basic | **Encirclement** | Flank! gains +7% damage per additional distinct attack side instead of +4%. |
+| Basic | **Spearhead** | Charge! grants an additional +5 percentage points of damage. |
 | Basic | **Pursuit** | After destroying an enemy stack in melee, the attacker's creature activation remains open for movement using its unused movement. It gains no additional attack. |
 | Basic | **Executioner** | Melee attacks deal +20% damage against stacks below 40% of maximum HP. |
 | Advanced | **Armor Piercer** | All melee attacks ignore 20% of the target's Creature Defense. |
@@ -29,7 +31,7 @@
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Shield Master** | Protect! may intercept the first two qualifying melee attacks against the Ward each round instead of only the first. |
+| Basic | **Shield Master** | Hold the Line! grants an additional +5 percentage points of physical damage reduction. |
 | Basic | **Iron Discipline** | Hold the Line! also reduces magical damage by half of its current physical damage-reduction value. |
 | Basic | **Countercharge** | The pre-emptive attack granted by Brace! deals an additional +25 percentage points of normal damage, up to 100%. |
 | Basic | **Pavise** | When a friendly stack Defends, ranged physical creature damage against it is reduced by an additional 25%. |
@@ -148,8 +150,8 @@
 | Basic | **Iron Will** | Friendly stacks affected by an Order that normally expires at the end of the round retain that Order through their next creature activation. |
 | Basic | **Battle Plan** | Once per combat, immediately before the first creature activation of round 1, issue one Order without consuming the hero's Hero Action for that round. |
 | Advanced | **Veteran Commander** | Leadership-derived components of Orders receive an additional +25 percentage points of Command Efficiency. |
-| Advanced | **Combined Arms** | Focus Fire! grants friendly melee attacks 50% of its damage bonus against the designated target. Flank! grants friendly ranged attacks 50% of its Attack-derived damage bonus; shooters do not add Flank sides. |
-| Advanced | **Commanding Presence** | Stacks currently benefiting from your Order treat negative Morale as 0. The floor ends as soon as that stack's benefit is consumed or broken—for example, after Charge is used, Protect breaks or runs out, or Second Wind's extra activation ends. |
+| Advanced | **Combined Arms** | Focus Fire! grants friendly melee attacks 50% of its damage bonus against the designated target. Feint! grants an additional +5 percentage points of retaliation damage reduction, up to its final 60% cap. |
+| Advanced | **Commanding Presence** | Stacks currently benefiting from your Order treat negative Morale as 0. The floor ends as soon as that stack's benefit is consumed or broken—for example, after Charge is used, Vanguard expires, or Second Wind's extra activation ends. |
 | Advanced | **Crisis Command** | Once per combat, when a friendly stack is completely destroyed, immediately issue one Order without consuming the Hero Action. |
 | Expert | **Double Command** | The first time each combat the hero uses the Hero Action to issue an Order, immediately issue one additional different Order. The same Order cannot be issued twice in that sequence. |
 | Expert | **Seize Initiative** | The first time each combat the hero uses the Hero Action to issue an Order, the friendly stack scheduled latest in the current initiative order among those that have not completed their normal creature activation becomes the next friendly stack to activate after the current activation ends. |

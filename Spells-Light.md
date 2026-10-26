@@ -2,6 +2,8 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
+**Development build:** The Chosen and its revised perk and hero specialties below apply to new games using the revised rules. They are not part of the public 0.86 release; earlier saves retain their captured rules.
+
 Light gains several distinct defenses instead of relying on the old Shield, Air Shield and elemental protection spells. Its support spells distinguish ordinary healing, temporary protection, cleansing and permanent resurrection.
 
 | Spell | Level; Mana | What it does |
@@ -16,7 +18,17 @@ Light gains several distinct defenses instead of relying on the old Shield, Air 
 | **Divine Retribution** | IV; 16 | Protects one friendly stack for 2 rounds. Enemy creatures that damage it are Judged: at round's end each takes Holy damage equal to the smaller of **30% of damage it dealt to the protected stack that round** and `25 + 1.25 × P`. Each attacker is punished once per round; spells do not trigger it. |
 | **Purify** | IV; 15 | Cleanses friendly stacks within 2 hexes of the selected point. Removes up to `min(2, 1 + floor(P / 120))` temporary negative magical effects from each. Does not heal or remove positive effects. The Purifier perk additionally removes one physical affliction per affected stack. |
 | **Resurrection** | V; 22 | Uses a `100 + 4 × P` HP pool to heal the chosen friendly stack and permanently restore eligible casualties. Unlike Re-animate, restored creatures remain after combat. Unusable remains cannot be recovered; summoned creatures and phantoms are ineligible. |
-| **Crusade!** | V; 24 | Empowers the friendly army for 3 rounds: Attack and Defense `+min(6, 3 + floor(P / 75))`; flat Initiative `+min(3, 1 + floor(P / 100))`; Magical Damage Reduction `min(25%, 12% + 0.065% × P)`. Negative Morale is treated as 0. |
+| **The Chosen** | V; 25 | Empowers one friendly living, nonmechanical stack with one additional attack, unlimited retaliations, flight and native jousting at 5% per hex. Existing identical abilities are not multiplied. Nominal duration is 2–4 rounds; see below. |
+
+**The Chosen's duration** uses raw Spell Power S and the actual Light proficiency coefficient C: `min(4, 2 + floor(S × C / 15000))` rounds. C is 100 / 115 / 130 / 145 at no / Basic / Advanced / Expert Light. At Expert Light, 104 raw Spell Power reaches 3 rounds and 207 reaches 4. These are Spell Power thresholds, not hero levels.
+
+The nominal four-round cap is applied before exceptional extensions. Exalted Champion adds one round; Inteus adds one round. Extend Spell adds one round to the first qualifying accepted spell each round, and Echoed Duration adds one round when cast with a Metamagic Spell Action. Applicable extensions can exceed four rounds; they do not multiply the four granted abilities.
+
+Only one stack per original army may hold The Chosen at a time. A successful cast replaces that army's previous recipient, including old effects on dead or temporarily controlled stacks. An invalid, immune or resisted replacement preserves the old recipient. Time Stop prevents replacement while the old recipient is frozen, and a frozen new target is ineligible. Reality Warp cannot create a second recipient in an original army.
+
+The Chosen's ordinary learning access follows its level and school requirements. Already known or inscribed spells and established casting-access exceptions retain their normal rules; Expert Light is not an extra requirement to cast an otherwise accessible spell. Loynis pays 20% less Mana for The Chosen after Wisdom's percentage discount: round the remaining 80% cost up, to a minimum of 1 Mana.
+
+Crusade! is inactive in the current spell roster. Earlier saves retain its captured army-wide effect rather than converting it into The Chosen.
 
 Earlier New Horizons saves may retain Holy Wrath's previous `40 + 0.2 × P` formula. Loading them does not replace their spell damage with the current default.
 

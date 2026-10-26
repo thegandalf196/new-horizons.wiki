@@ -2,6 +2,8 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
+**Development build:** The Chosen specialties for Inteus and Loynis below apply to new games using the revised rules. They are not part of the public 0.86 release; earlier saves retain their captured hero rules.
+
 Find every standard hero's starting Skills and perk in the [144-hero roster](Hero-Roster), and compare all 18 classes' base attributes and growth in [Classes](Classes). Selected individual specialties are described below.
 
 ## Classes
@@ -14,6 +16,8 @@ Individual specialties are separate from the faction Skill shared by a town's he
 
 | Hero | Specialty | Current effect |
 | --- | --- | --- |
+| **Loynis** | **Anointed Champions** | Starts with The Chosen. The Chosen costs 20% less Mana after Wisdom's percentage discount. Round the remaining 80% up, to a minimum of 1 Mana. |
+| **Inteus** | **Fervor** | Starts with The Chosen. The Chosen lasts 1 additional round, added after its nominal four-round cap. Does not multiply the granted abilities. |
 | **Daremyth** | **Fortune's Child** | +1 Luck for every five hero levels: +1 at level 5, +2 at level 10, and so on, subject to ordinary Luck limits. |
 | **Serena** | **Arcane Preparation** | With Intelligence active, begins combat with temporary Mana Buffer equal to **25% + 5% per level**, capped at 100%, of Intelligence's extra maximum Mana. Round down, with a minimum of one when positive. Unused Buffer expires after combat; it does not raise Normal Mana capacity. |
 | **Halon** | **Metamagic Adept** | **One additional Metamagic use per combat** when Metamagic is learned. This is an extra use, not an extra Skill rank. |
