@@ -111,15 +111,15 @@ Choose **one perk from each tier**. The pool contains **four Basic, four Advance
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Bone Collector** | Necromancy raises an additional +5 percentage points of eligible casualties as Skeletons. |
-| Basic | **Bone and Steel** | Skeletons raised by Necromancy are raised as their upgraded form when the appropriate Necropolis upgrade is available to the player. |
-| Basic | **Boneward** | Skeletons and Skeleton Warriors commanded by this hero take 30% less magical damage. |
-| Basic | **Soul Harvester** | After Necromancy raises at least 10 new creatures, recover 1 Mana per 10 newly raised creatures, up to 10 Mana. Grave Knowledge recovery does not count. |
-| Advanced | **Tomb Guard** | Skeletons and Skeleton Warriors commanded by this hero gain +1 retaliation per round. Normal retaliation restrictions still apply. |
+| Basic | **Grave Knowledge** | After victory, restore 50% of this hero's own eligible fallen Skeletons and Skeleton Warriors in their original forms, rounded down separately for each form. Destroyed remains, summoned creatures and clones are excluded. This recovery does not count as newly raised creatures for Soul Harvester. |
+| Basic | **Boneward** | Skeletons and Skeleton Warriors commanded by this hero gain 50% Magic Resistance against eligible hostile spells. This is a chance to resist the spell, not damage reduction. |
+| Basic | **Soul Harvester** | After victory, recover 1 Mana for each new Skeleton or Skeleton Warrior raised by Necromancy, up to 50 Mana per battle. Zombies and Grave Knowledge recovery do not count. |
+| Basic | **Death March** | Skeletons and Skeleton Warriors commanded by this hero gain +2 Speed. Initiative is unchanged. |
+| Advanced | **Bone and Steel** | Skeletons raised by Necromancy are raised as their upgraded form when the appropriate Necropolis upgrade is available to the player. |
+| Advanced | **Bone Collector** | Necromancy raises 50% more new Skeletons and Skeleton Warriors, rounded down. Grave Knowledge recovery is unchanged. |
 | Advanced | **Graveplate** | Skeletons and Skeleton Warriors commanded by this hero take 20% less physical damage. |
-| Advanced | **Grave Knowledge** | After victory, restore 20% of this hero's own eligible fallen Skeletons and Skeleton Warriors in their original forms, rounded down separately for each form. Destroyed remains, summoned creatures and clones are excluded. This recovery does not count as newly raised creatures for Soul Harvester. |
-| Advanced | **Ossuary** | If the hero cannot accept the raised creatures because of unavailable army slots or Leadership limits, they are sent to the nearest owned Necropolis town instead of being lost. |
-| Expert | **Death March** | Skeletons and Skeleton Warriors commanded by this hero gain +2 Speed. Initiative is unchanged. |
+| Advanced | **Dead Man's Luck** | Skeletons and Skeleton Warriors commanded by this hero gain +3 Luck, subject to the normal Luck limit. |
+| Expert | **Tomb Guard** | Skeletons and Skeleton Warriors commanded by this hero strike twice when making a normal melee attack. Retaliations are unchanged. Multiple Double Strike effects do not add more strikes. |
 | Expert | **Lord of the Dead** | Skeletons and Skeleton Warriors commanded by this hero require 90% less Leadership. This replaces Necromancy's rank-based reduction; round the discounted requirement up to a whole point, minimum 1. |
 
 Grave Knowledge returns the original Skeleton or Skeleton Warrior form; Bone and Steel does not upgrade recovered Skeletons. Its recovery is separate from fresh raising and grants no Soul Harvester Mana.

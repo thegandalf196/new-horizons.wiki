@@ -20,6 +20,33 @@ Each army slot has capacity `floor(hero Leadership / creature requirement)`. A h
 
 Ordinary creature upgrades keep their base form's Leadership requirement. Upgrading a stack does not make that same stack exceed its capacity merely because its creatures became upgraded. Leadership requirements differ between creature families and are separate from recruitment Gold costs.
 
+### Leadership by class
+
+For new games in **0.87.1**, starting Leadership is 20% higher. Per-level gains are unchanged. At level `L`, class Leadership is `starting Leadership + (L - 1) × gain per level`; the global Leadership scale remains 100%. Equipment, specialties and scenario overrides can modify the result.
+
+| Class | Starting Leadership | Gain per level |
+| --- | --- | --- |
+| Knight | 1,230 | +55 |
+| Cleric | 870 | +35 |
+| Ranger | 1,140 | +50 |
+| Druid | 780 | +30 |
+| Battle Mage | 1,050 | +45 |
+| Wizard | 780 | +30 |
+| Tyrant | 1,230 | +55 |
+| Cultist | 870 | +35 |
+| Death Knight | 1,140 | +50 |
+| Necromancer | 870 | +35 |
+| Overlord | 1,230 | +55 |
+| Warlock | 870 | +35 |
+| Barbarian | 1,320 | +60 |
+| Shaman | 1,050 | +45 |
+| Beastmaster | 1,320 | +60 |
+| Witch | 870 | +35 |
+| Planeswalker | 1,050 | +45 |
+| Elementalist | 780 | +30 |
+
+Existing saves retain their captured class Leadership values and Necromancy perk rules. Start a new game to use the revised starting capacity and perk roster.
+
 ### Necromancy and Skeletons
 
 [Necromancy](Skills-Faction#necromancy) is a Skeleton-family exception to ordinary Leadership requirements. Both Skeletons and Skeleton Warriors receive the same discount while commanded by the eligible hero.
