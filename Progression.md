@@ -20,6 +20,20 @@ Each army slot has capacity `floor(hero Leadership / creature requirement)`. A h
 
 Ordinary creature upgrades keep their base form's Leadership requirement. Upgrading a stack does not make that same stack exceed its capacity merely because its creatures became upgraded. Leadership requirements differ between creature families and are separate from recruitment Gold costs.
 
+### Necromancy and Skeletons
+
+[Necromancy](Skills-Faction#necromancy) is a Skeleton-family exception to ordinary Leadership requirements. Both Skeletons and Skeleton Warriors receive the same discount while commanded by the eligible hero.
+
+| Necromancy development | Leadership reduction | Requirement per Skeleton or Skeleton Warrior |
+| --- | --- | --- |
+| No Necromancy | None | 45 |
+| Basic | 50% | 23 |
+| Advanced | 60% | 18 |
+| Expert | 70% | 14 |
+| Lord of the Dead perk | 90% total | 5 |
+
+Apply the discount to the base requirement, **round up once to a whole point**, with a minimum of 1, then calculate each slot's capacity normally. Lord of the Dead **replaces** the rank discount; it does not add another discount on top. The hero's Leadership rating and other creature families are unchanged.
+
 ## Skills and perk tiers
 
 A hero normally has room for **eight Skills**. Each Skill has Basic, Advanced and Expert ranks and **ten alternative perks: four Basic, four Advanced and two Expert**. You choose at most **one perk from each tier**, for three perks in a fully developed Skill. Choosing a perk permanently closes the other choices from that tier for that hero.

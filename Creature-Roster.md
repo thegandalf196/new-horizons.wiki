@@ -13,7 +13,7 @@ These are current ordinary base values, before terrain, hero, spell, Order, arti
 - **Shots:** ordinary ammunition. Zero means no ordinary ranged shots; creature spells and activated abilities have their own rules.
 - **Gold and other resources:** the recruitment price **per creature**, before discounts. A dash means no additional resource is required.
 - **Growth/week:** the base recruitment pool before Citadel/Castle, horde buildings, Grail, external-dwelling, week/event and hero modifiers. Base and upgraded forms share **one pool**: repeating growth on both rows does not grant it twice. Academy's relevant growth building adds to Mage growth separately from this base.
-- **Leadership:** requirement per creature, applied independently in every army slot. Each ordinary upgrade retains its base form's requirement.
+- **Leadership:** requirement per creature, applied independently in every army slot. Each ordinary upgrade retains its base form's requirement. These are base requirements; [Necromancy reduces both Skeleton forms' requirements](Progression#necromancy-and-skeletons) for an eligible hero.
 - **↳** marks the upgraded form of the preceding creature. Town rows follow the actual recruitment-line order, not a hidden numerical-tier ranking.
 
 Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) · [Academy](Creature-Roster#academy) · [Inferno](Creature-Roster#inferno) · [Necropolis](Creature-Roster#necropolis) · [Dungeon](Creature-Roster#dungeon) · [Stronghold](Creature-Roster#stronghold) · [Fortress](Creature-Roster#fortress) · [Conflux](Creature-Roster#conflux).

@@ -103,20 +103,28 @@ Each faction shares its Skill between its two hero classes. Academy uses the ori
 
 **Availability:** Necropolis heroes only.
 
-**Ranks:** After victory, raise Skeletons equal to **10% / 20% / 30%** of eligible living enemy creature casualties, rounded down. Ordinary magical casualties need Corpse Preservation; remains destroyed by effects such as Disintegrate remain unusable.
+**Ranks:** After victory, raise Skeletons equal to **10% / 20% / 30%** of eligible living enemy casualties, rounded down. Ordinary physical and magical casualties count; destroyed or invalid remains, summons and clones do not. Raising does not use a Hero Action.
+
+Necromancy also reduces the Leadership required by both Skeleton forms by **50% / 60% / 70%**. See [Skeleton capacity and rounding](Progression#necromancy-and-skeletons), including Lord of the Dead's replacement discount.
+
+Choose **one perk from each tier**. The pool contains **four Basic, four Advanced and two Expert alternatives**.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
 | Basic | **Bone Collector** | Necromancy raises an additional +5 percentage points of eligible casualties as Skeletons. |
-| Basic | **Corpse Preservation** | Casualties caused by ordinary magical damage become eligible for Necromancy. Without this perk, ordinary magical casualties are excluded. Effects that explicitly destroy or invalidate remains, such as Disintegrate, remain excluded even with the perk. |
-| Basic | **Dark Conversion** | When resolving Necromancy, every complete group of 3 Skeletons generated from eligible Core-tier casualties is automatically raised as 1 Zombie instead. |
-| Basic | **Black Harvest** | After Necromancy raises at least 10 creatures, recover 1 Mana per 10 creatures raised, up to 10 Mana. |
-| Advanced | **Soul Harvester** | When resolving Necromancy, every complete group of 6 Skeletons generated from eligible Elite-tier casualties is automatically raised as 1 Wight. Wights remain Core-tier; the conversion's input is Elite-tier casualties, not its output. |
-| Advanced | **Death Lord** | Construct and Elemental casualties become eligible at 25% of the normal Necromancy conversion rate. |
-| Advanced | **Grave Knowledge** | When defeating Undead enemies, 20% of their eligible casualties may be reclaimed as Skeletons even though they are not living. |
+| Basic | **Bone and Steel** | Skeletons raised by Necromancy are raised as their upgraded form when the appropriate Necropolis upgrade is available to the player. |
+| Basic | **Boneward** | Skeletons and Skeleton Warriors commanded by this hero take 30% less magical damage. |
+| Basic | **Soul Harvester** | After Necromancy raises at least 10 new creatures, recover 1 Mana per 10 newly raised creatures, up to 10 Mana. Grave Knowledge recovery does not count. |
+| Advanced | **Tomb Guard** | Skeletons and Skeleton Warriors commanded by this hero gain +1 retaliation per round. Normal retaliation restrictions still apply. |
+| Advanced | **Graveplate** | Skeletons and Skeleton Warriors commanded by this hero take 20% less physical damage. |
+| Advanced | **Grave Knowledge** | After victory, restore 20% of this hero's own eligible fallen Skeletons and Skeleton Warriors in their original forms, rounded down separately for each form. Destroyed remains, summoned creatures and clones are excluded. This recovery does not count as newly raised creatures for Soul Harvester. |
 | Advanced | **Ossuary** | If the hero cannot accept the raised creatures because of unavailable army slots or Leadership limits, they are sent to the nearest owned Necropolis town instead of being lost. |
-| Expert | **Master of Bones** | Skeletons raised by Necromancy are raised as their upgraded form when the appropriate Necropolis upgrade is available to the player. |
-| Expert | **Lord of the Dead** | After defeating an army containing a living Champion, replace 12 Skeletons from a base Necromancy result of at least 12 with 1 Bone Dragon, once per combat. This happens before other conversions; Champion or unclassified contributions pay first, then Elite, then Core. Later conversions use only what remains. |
+| Expert | **Death March** | Skeletons and Skeleton Warriors commanded by this hero gain +2 Speed. Initiative is unchanged. |
+| Expert | **Lord of the Dead** | Skeletons and Skeleton Warriors commanded by this hero require 90% less Leadership. This replaces Necromancy's rank-based reduction; round the discounted requirement up to a whole point, minimum 1. |
+
+Grave Knowledge returns the original Skeleton or Skeleton Warrior form; Bone and Steel does not upgrade recovered Skeletons. Its recovery is separate from fresh raising and grants no Soul Harvester Mana.
+
+These perks no longer raise Zombies, Wights or Bone Dragons. [Vidomina's independent specialty](Heroes#documented-specialty-examples) retains its own Zombie conversion. Older saved games retain their original Necromancy rules and perk effects.
 
 ## Bloodrage
 
