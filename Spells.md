@@ -23,4 +23,4 @@ An ordinary spell costs the hero's shared Spell-or-Order action. Additional spel
 
 ## Replaced or retired spells
 
-The current ordinary combat roster does not include **Animate Dead, Clone, Weakness or Counterspell**, nor the draft Magic Missile. Several other Complete spells have been replaced or retired from hero spell acquisition. Their old names appearing in an older save, creature ability or historical description does not make them additional ordinary Guild spells in this guide.
+In development after 0.87.1, **Haste** also leaves ordinary spell acquisition and is replaced by **Summon Living Armor**; retained hero access and historical spell profiles are explained in [Sorcery](Spells-Sorcery). The ordinary roster remains 68 spells. It does not include **Animate Dead, Clone, Weakness or Counterspell**, nor the draft Magic Missile. Several other Complete spells have been replaced or retired from hero spell acquisition. Their old names appearing in an older save, creature ability or historical description does not make them additional ordinary Guild spells in this guide.

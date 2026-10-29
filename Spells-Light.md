@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**Development build:** The Chosen and its revised perk and hero specialties below apply to new games using the revised rules. They are not part of the public 0.86 release; earlier saves retain their captured rules.
+The rules below describe the current revised profiles. Older saves retain their captured rules; a historical profile can differ from a newly started game. See [Wiki home](Home) for the development baseline and release distinction.
 
 Light gains several distinct defenses instead of relying on the old Shield, Air Shield and elemental protection spells. Its support spells distinguish ordinary healing, temporary protection, cleansing and permanent resurrection.
 

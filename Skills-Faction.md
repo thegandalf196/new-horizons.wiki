@@ -101,6 +101,8 @@ Each faction shares its Skill between its two hero classes. Academy uses the ori
 
 ## Necromancy
 
+**Development after 0.87.1:** Grave Knowledge restores **35%**, Soul Harvester is renamed **Soul Drinker** and restores at most **30 Mana** per battle, and Bone Collector adds **25%** fresh raising. The table below uses these development values. The published 0.87.1 profile used 50% recovery, the Soul Harvester name with a 50-Mana cap, and +50% fresh raising; saved profiles retain their captured effects.
+
 **Availability:** Necropolis heroes only.
 
 **Ranks:** After victory, raise Skeletons equal to **10% / 20% / 30%** of eligible living enemy casualties, rounded down. Ordinary physical and magical casualties count; destroyed or invalid remains, summons and clones do not. Raising does not use a Hero Action.
@@ -111,20 +113,20 @@ Choose **one perk from each tier**. The pool contains **four Basic, four Advance
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Grave Knowledge** | After victory, restore 50% of this hero's own eligible fallen Skeletons and Skeleton Warriors in their original forms, rounded down separately for each form. Destroyed remains, summoned creatures and clones are excluded. This recovery does not count as newly raised creatures for Soul Harvester. |
+| Basic | **Grave Knowledge** | After victory, restore 35% of this hero's own eligible fallen Skeletons and Skeleton Warriors in their original forms, rounded down separately for each form. Destroyed remains, summoned creatures and clones are excluded. This recovery does not count as newly raised creatures for Soul Drinker. |
 | Basic | **Boneward** | Skeletons and Skeleton Warriors commanded by this hero gain 50% Magic Resistance against eligible hostile spells. This is a chance to resist the spell, not damage reduction. |
-| Basic | **Soul Harvester** | After victory, recover 1 Mana for each new Skeleton or Skeleton Warrior raised by Necromancy, up to 50 Mana per battle. Zombies and Grave Knowledge recovery do not count. |
+| Basic | **Soul Drinker** | After victory, recover 1 Mana for each new Skeleton or Skeleton Warrior raised by Necromancy, up to 30 Mana per battle. Zombies and Grave Knowledge recovery do not count. |
 | Basic | **Death March** | Skeletons and Skeleton Warriors commanded by this hero gain +2 Speed. Initiative is unchanged. |
 | Advanced | **Bone and Steel** | Skeletons raised by Necromancy are raised as their upgraded form when the appropriate Necropolis upgrade is available to the player. |
-| Advanced | **Bone Collector** | Necromancy raises 50% more new Skeletons and Skeleton Warriors, rounded down. Grave Knowledge recovery is unchanged. |
+| Advanced | **Bone Collector** | Necromancy raises 25% more new Skeletons and Skeleton Warriors, rounded down. Grave Knowledge recovery is unchanged. |
 | Advanced | **Graveplate** | Skeletons and Skeleton Warriors commanded by this hero take 20% less physical damage. |
 | Advanced | **Dead Man's Luck** | Skeletons and Skeleton Warriors commanded by this hero gain +3 Luck, subject to the normal Luck limit. |
 | Expert | **Tomb Guard** | Skeletons and Skeleton Warriors commanded by this hero strike twice when making a normal melee attack. Retaliations are unchanged. Multiple Double Strike effects do not add more strikes. |
 | Expert | **Lord of the Dead** | Skeletons and Skeleton Warriors commanded by this hero require 90% less Leadership. This replaces Necromancy's rank-based reduction; round the discounted requirement up to a whole point, minimum 1. |
 
-Grave Knowledge returns the original Skeleton or Skeleton Warrior form; Bone and Steel does not upgrade recovered Skeletons. Its recovery is separate from fresh raising and grants no Soul Harvester Mana.
+Grave Knowledge returns the original Skeleton or Skeleton Warrior form; Bone and Steel does not upgrade recovered Skeletons. Its recovery is separate from fresh raising and grants no Soul Drinker Mana.
 
-These perks no longer raise Zombies, Wights or Bone Dragons. [Vidomina's independent specialty](Heroes#documented-specialty-examples) retains its own Zombie conversion. Older saved games retain their original Necromancy rules and perk effects.
+These perks no longer raise Zombies, Wights or Bone Dragons. New Vidomina captures instead use the [exclusive Ghost upgrade](Heroes#creature-specialties-in-development-after-0871); her historical Dark Reclaimer captures retain their independent Zombie conversion. Older saved games retain their original Necromancy rules and perk effects.
 
 ## Bloodrage
 

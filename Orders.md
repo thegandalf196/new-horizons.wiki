@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**Development build:** Feint! and Vanguard! and the revised Order perks below apply to new games using the revised rules. They are not part of the public 0.86 release; earlier saves retain their captured rules.
+The rules below describe the current revised profiles. Older saves retain their captured rules; a historical profile can differ from a newly started game. See [Wiki home](Home) for the development baseline and release distinction.
 
 A hero normally spends **one Hero Action per round**, choosing a Spell or an Order. Orders cost no Mana. Most effects end with the round; Vanguard can last several rounds; specific perks and faction abilities can alter their duration, strength or action allowance. War machines do not receive ordinary Order benefits.
 

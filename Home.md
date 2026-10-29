@@ -4,7 +4,9 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**Current development baseline: 24 October 2026.** This wiki includes development after the published Early Access releases. Older downloads and saved games can have earlier rules; numbers remain subject to balance changes.
+**Development after 0.87.1 — 29 October 2026.** Development sections describe the integrated rules in [source revision a4357e2](https://github.com/thegandalf196/new-horizons/tree/a4357e29523a6660628450f303cadca1b83ee512). This is not a new numbered release announcement. The published 0.87.1 download and older saved games can retain earlier rules; provisional numbers and artwork remain subject to change.
+
+Recent development changes include [revised Sorcery spells](Spells-Sorcery), [Necromancy tuning](Skills-Faction#necromancy), [nine selected creature specialties](Heroes#creature-specialties-in-development-after-0871), and [new-game Leadership and army generation](Progression#development-after-0871). Other creature-specialist reworks remain proposals; these nine do not complete the full specialist roster.
 
 Read the [short gameplay and artwork overview](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md) for the broad comparison. [Downloads and installation instructions](https://github.com/thegandalf196/new-horizons/releases) are supplied with the releases. Your own Heroes III Complete installation is required; original game assets are not included.
 

@@ -24,28 +24,34 @@ Ordinary creature upgrades keep their base form's Leadership requirement. Upgrad
 
 For new games in **0.87.1**, starting Leadership is 20% higher. Per-level gains are unchanged. At level `L`, class Leadership is `starting Leadership + (L - 1) × gain per level`; the global Leadership scale remains 100%. Equipment, specialties and scenario overrides can modify the result.
 
-| Class | Starting Leadership | Gain per level |
-| --- | --- | --- |
-| Knight | 1,230 | +55 |
-| Cleric | 870 | +35 |
-| Ranger | 1,140 | +50 |
-| Druid | 780 | +30 |
-| Battle Mage | 1,050 | +45 |
-| Wizard | 780 | +30 |
-| Tyrant | 1,230 | +55 |
-| Cultist | 870 | +35 |
-| Death Knight | 1,140 | +50 |
-| Necromancer | 870 | +35 |
-| Overlord | 1,230 | +55 |
-| Warlock | 870 | +35 |
-| Barbarian | 1,320 | +60 |
-| Shaman | 1,050 | +45 |
-| Beastmaster | 1,320 | +60 |
-| Witch | 870 | +35 |
-| Planeswalker | 1,050 | +45 |
-| Elementalist | 780 | +30 |
+| Class | Published 0.87.1 starting Leadership | Development starting Leadership | Gain per level |
+| --- | --- | --- | --- |
+| Knight | 1,230 | 1,025 | +55 |
+| Cleric | 870 | 725 | +35 |
+| Ranger | 1,140 | 950 | +50 |
+| Druid | 780 | 650 | +30 |
+| Battle Mage | 1,050 | 875 | +45 |
+| Wizard | 780 | 650 | +30 |
+| Tyrant | 1,230 | 1,025 | +55 |
+| Cultist | 870 | 725 | +35 |
+| Death Knight | 1,140 | 950 | +50 |
+| Necromancer | 870 | 725 | +35 |
+| Overlord | 1,230 | 1,025 | +55 |
+| Warlock | 870 | 725 | +35 |
+| Barbarian | 1,320 | 1,100 | +60 |
+| Shaman | 1,050 | 875 | +45 |
+| Beastmaster | 1,320 | 1,100 | +60 |
+| Witch | 870 | 725 | +35 |
+| Planeswalker | 1,050 | 875 | +45 |
+| Elementalist | 780 | 650 | +30 |
 
-Existing saves retain their captured class Leadership values and Necromancy perk rules. Start a new game to use the revised starting capacity and perk roster.
+Existing saves retain their captured class Leadership values and Necromancy perk rules. The development starting column restores the earlier class bases; per-level gains and the global scale are unchanged.
+
+### Development after 0.87.1
+
+New games restore the earlier starting Leadership bases shown above. Independently, newly generated neutral encounter armies use **50% counts**, rounded up separately for each positive stack, and new town/external-dwelling recruitment supply uses **50%**, rounded up once after its ordinary growth calculation. Recruitment scaling includes generated initial stock; it does not halve troops already owned or recruitment stock already stored.
+
+For example, a newly generated neutral stack of 43 becomes 22; a one-creature stack remains one. This does not halve hero armies, creature rewards or every scripted troop creation. Ordinary wandering weekly growth operates on its adjusted population without applying the initial reduction again. Saved worlds retain their captured percentages, and loading a save does not rescale existing populations.
 
 ### Necromancy and Skeletons
 
