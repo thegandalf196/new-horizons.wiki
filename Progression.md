@@ -49,7 +49,7 @@ Existing saves retain their captured class Leadership values and Necromancy perk
 
 ### Development after 0.87.1
 
-New games restore the earlier starting Leadership bases shown above. Independently, newly generated neutral encounter armies use **50% counts**, rounded up separately for each positive stack, and new town/external-dwelling recruitment supply uses **50%**, rounded up once after its ordinary growth calculation. Recruitment scaling includes generated initial stock; it does not halve troops already owned or recruitment stock already stored.
+New 0.88.1 scenarios restore the earlier starting Leadership bases shown above. The new-game neutral army size slider selects neutral counts independently of recruitment growth. With the default 50% setting, newly generated neutral encounter armies use **50% counts**, rounded up separately for each positive stack, and new town/external-dwelling recruitment supply uses **50%**, rounded up once after its ordinary growth calculation. Recruitment scaling includes generated initial stock; it does not halve troops already owned or recruitment stock already stored.
 
 For example, a newly generated neutral stack of 43 becomes 22; a one-creature stack remains one. This does not halve hero armies, creature rewards or every scripted troop creation. Ordinary wandering weekly growth operates on its adjusted population without applying the initial reduction again. Saved worlds retain their captured percentages, and loading a save does not rescale existing populations.
 

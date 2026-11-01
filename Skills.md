@@ -20,7 +20,7 @@ See [Hero progression](Progression#skills-and-perk-tiers) for the eight-Skill ca
 
 ### Faction Skills
 
-[Divine Mandate](Skills-Faction#divine-mandate) · [Sylvan Luck](Skills-Faction#sylvan-luck) · [Metamagic](Skills-Faction#metamagic) · [Shroud of Malassa](Skills-Faction#shroud-of-malassa) · [Demonic Gating](Skills-Faction#demonic-gating) · [Necromancy](Skills-Faction#necromancy) · [Bloodrage](Skills-Faction#bloodrage) · [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire) · [Elemental Rebirth](Skills-Faction#elemental-rebirth)
+[Divine Mandate](Skills-Faction#divine-mandate) · [Sylvan Tactics](Skills-Faction#sylvan-tactics) · [Metamagic](Skills-Faction#metamagic) · [Shroud of Nighon](Skills-Faction#shroud-of-nighon) · [Demonic Gating](Skills-Faction#demonic-gating) · [Necromancy](Skills-Faction#necromancy) · [Bloodrage](Skills-Faction#bloodrage) · [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire) · [Elemental Rebirth](Skills-Faction#elemental-rebirth)
 
 ## Reading the Skill tables
 

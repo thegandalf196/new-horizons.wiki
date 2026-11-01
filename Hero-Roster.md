@@ -33,22 +33,22 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 
 | Hero | Class | Starting Skills | Starting perk |
 | --- | --- | --- | --- |
-| **Mephala** | Ranger | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Armorer](Skills-Martial#armorer) | Pavise ([Armorer](Skills-Martial#armorer)) |
-| **Ufretin** | Ranger | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Warcasting](Skills-Magic#warcasting) | Spellward ([Warcasting](Skills-Magic#warcasting)) |
-| **Jenova** | Ranger | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Estates](Skills-Adventure#estates) | Land Surveyor ([Estates](Skills-Adventure#estates)) |
-| **Ryland** | Ranger | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Diplomacy](Skills-Adventure#diplomacy) | Negotiator ([Diplomacy](Skills-Adventure#diplomacy)) |
-| **Thorgrim** | Ranger | Advanced [Warcasting](Skills-Magic#warcasting); Basic [Sylvan Luck](Skills-Faction#sylvan-luck) | Spellward ([Warcasting](Skills-Magic#warcasting)) |
-| **Ivor** | Ranger | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Archery](Skills-Martial#archery) | Target Caller ([Archery](Skills-Martial#archery)) |
-| **Clancy** | Ranger | Basic [Logistics](Skills-Adventure#logistics); Basic [Sylvan Luck](Skills-Faction#sylvan-luck) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
-| **Kyrre** | Ranger | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
-| **Coronius** | Druid | Basic [Spellcraft](Skills-Magic#spellcraft); Basic [Sylvan Luck](Skills-Faction#sylvan-luck) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
-| **Uland** | Druid | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Light Magic](Skills-Magic#light-magic) | Healer ([Light Magic](Skills-Magic#light-magic)) |
-| **Elleshar** | Druid | Basic [Wisdom](Skills-Magic#wisdom); Basic [Sylvan Luck](Skills-Faction#sylvan-luck) | Intelligence ([Wisdom](Skills-Magic#wisdom)) |
-| **Gem** | Druid | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [War Machines](Skills-Martial#war-machines) | Surgeon ([War Machines](Skills-Martial#war-machines)) |
-| **Malcom** | Druid | Basic [Learning](Skills-Adventure#learning); Basic [Sylvan Luck](Skills-Faction#sylvan-luck) | Eagle Eye ([Learning](Skills-Adventure#learning)) |
-| **Melodia** | Druid | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Luck](Skills-Adventure#luck) | Fortune's Favor ([Luck](Skills-Adventure#luck)) |
-| **Alagar** | Druid | Basic [Sylvan Luck](Skills-Faction#sylvan-luck); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Cryomancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
-| **Aeris** | Druid | Basic [Logistics](Skills-Adventure#logistics); Basic [Sylvan Luck](Skills-Faction#sylvan-luck) | Scouting ([Logistics](Skills-Adventure#logistics)) |
+| **Mephala** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Armorer](Skills-Martial#armorer) | Pavise ([Armorer](Skills-Martial#armorer)) |
+| **Ufretin** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Warcasting](Skills-Magic#warcasting) | Spellward ([Warcasting](Skills-Magic#warcasting)) |
+| **Jenova** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Estates](Skills-Adventure#estates) | Land Surveyor ([Estates](Skills-Adventure#estates)) |
+| **Ryland** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Diplomacy](Skills-Adventure#diplomacy) | Negotiator ([Diplomacy](Skills-Adventure#diplomacy)) |
+| **Thorgrim** | Ranger | Advanced [Warcasting](Skills-Magic#warcasting); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Spellward ([Warcasting](Skills-Magic#warcasting)) |
+| **Ivor** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Archery](Skills-Martial#archery) | Target Caller ([Archery](Skills-Martial#archery)) |
+| **Clancy** | Ranger | Basic [Logistics](Skills-Adventure#logistics); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
+| **Kyrre** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
+| **Coronius** | Druid | Basic [Spellcraft](Skills-Magic#spellcraft); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
+| **Uland** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Light Magic](Skills-Magic#light-magic) | Healer ([Light Magic](Skills-Magic#light-magic)) |
+| **Elleshar** | Druid | Basic [Wisdom](Skills-Magic#wisdom); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Intelligence ([Wisdom](Skills-Magic#wisdom)) |
+| **Gem** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [War Machines](Skills-Martial#war-machines) | Surgeon ([War Machines](Skills-Martial#war-machines)) |
+| **Malcom** | Druid | Basic [Learning](Skills-Adventure#learning); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Eagle Eye ([Learning](Skills-Adventure#learning)) |
+| **Melodia** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Luck](Skills-Adventure#luck) | Fortune's Favor ([Luck](Skills-Adventure#luck)) |
+| **Alagar** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Cryomancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
+| **Aeris** | Druid | Basic [Logistics](Skills-Adventure#logistics); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
 
 ## Academy
 
@@ -62,7 +62,7 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Rissa** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Estates](Skills-Adventure#estates) | Prospector ([Estates](Skills-Adventure#estates)) |
 | **Iona** | Battle Mage | Basic [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Scholar ([Learning](Skills-Adventure#learning)) |
 | **Halon** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Battle Meditation ([Warcasting](Skills-Magic#warcasting)) |
-| **Thane** | Wizard | Advanced [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Scholar ([Learning](Skills-Adventure#learning)) |
+| **Thane** | Wizard | Advanced [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Historian ([Learning](Skills-Adventure#learning)) |
 | **Astral** | Wizard | Basic [Spellcraft](Skills-Magic#spellcraft); Advanced [Metamagic](Skills-Faction#metamagic) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
 | **Serena** | Wizard | Basic [Wisdom](Skills-Magic#wisdom); Basic [Metamagic](Skills-Faction#metamagic) | Intelligence ([Wisdom](Skills-Magic#wisdom)) |
 | **Daremyth** | Wizard | Basic [Luck](Skills-Adventure#luck); Basic [Metamagic](Skills-Faction#metamagic) | Second Chance ([Luck](Skills-Adventure#luck)) |
@@ -117,22 +117,22 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 
 | Hero | Class | Starting Skills | Starting perk |
 | --- | --- | --- | --- |
-| **Lorelei** | Overlord | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
-| **Arlach** | Overlord | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [War Machines](Skills-Martial#war-machines) | Master Gunner ([War Machines](Skills-Martial#war-machines)) |
-| **Dace** | Overlord | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Offense](Skills-Martial#offense) | Shock Assault ([Offense](Skills-Martial#offense)) |
-| **Ajit** | Overlord | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Warcasting](Skills-Magic#warcasting) | Spellward ([Warcasting](Skills-Magic#warcasting)) |
-| **Damacon** | Overlord | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Estates](Skills-Adventure#estates) | Tax Collector ([Estates](Skills-Adventure#estates)) |
-| **Gunnar** | Overlord | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
-| **Synca** | Overlord | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Recruitment](Skills-Martial#recruitment) | Drill Sergeant ([Recruitment](Skills-Martial#recruitment)) |
-| **Shakti** | Overlord | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
-| **Alamar** | Warlock | Basic [Shadow Magic](Skills-Magic#shadow-magic); Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa) | Blood Drinker ([Shadow Magic](Skills-Magic#shadow-magic)) |
-| **Jaegar** | Warlock | Basic [Wisdom](Skills-Magic#wisdom); Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa) | Mysticism ([Wisdom](Skills-Magic#wisdom)) |
-| **Malekith** | Warlock | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Spellcraft](Skills-Magic#spellcraft) | Spell Penetration ([Spellcraft](Skills-Magic#spellcraft)) |
-| **Jeddite** | Warlock | Basic [Spellcraft](Skills-Magic#spellcraft); Advanced [Shroud of Malassa](Skills-Faction#shroud-of-malassa) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
-| **Geon** | Warlock | Basic [Learning](Skills-Adventure#learning); Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa) | Eagle Eye ([Learning](Skills-Adventure#learning)) |
-| **Deemer** | Warlock | Advanced [Logistics](Skills-Adventure#logistics); Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa) | Scouting ([Logistics](Skills-Adventure#logistics)) |
-| **Sephinroth** | Warlock | Basic [Estates](Skills-Adventure#estates); Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa) | Prospector ([Estates](Skills-Adventure#estates)) |
-| **Darkstorn** | Warlock | Basic [Shroud of Malassa](Skills-Faction#shroud-of-malassa); Basic [Wisdom](Skills-Magic#wisdom) | Intelligence ([Wisdom](Skills-Magic#wisdom)) |
+| **Lorelei** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
+| **Arlach** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [War Machines](Skills-Martial#war-machines) | Master Gunner ([War Machines](Skills-Martial#war-machines)) |
+| **Dace** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Offense](Skills-Martial#offense) | Shock Assault ([Offense](Skills-Martial#offense)) |
+| **Ajit** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Warcasting](Skills-Magic#warcasting) | Spellward ([Warcasting](Skills-Magic#warcasting)) |
+| **Damacon** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Estates](Skills-Adventure#estates) | Tax Collector ([Estates](Skills-Adventure#estates)) |
+| **Gunnar** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
+| **Synca** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Recruitment](Skills-Martial#recruitment) | Drill Sergeant ([Recruitment](Skills-Martial#recruitment)) |
+| **Shakti** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
+| **Alamar** | Warlock | Basic [Shadow Magic](Skills-Magic#shadow-magic); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Blood Drinker ([Shadow Magic](Skills-Magic#shadow-magic)) |
+| **Jaegar** | Warlock | Basic [Wisdom](Skills-Magic#wisdom); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Mysticism ([Wisdom](Skills-Magic#wisdom)) |
+| **Malekith** | Warlock | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Spellcraft](Skills-Magic#spellcraft) | Spell Penetration ([Spellcraft](Skills-Magic#spellcraft)) |
+| **Jeddite** | Warlock | Basic [Spellcraft](Skills-Magic#spellcraft); Advanced [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
+| **Geon** | Warlock | Basic [Learning](Skills-Adventure#learning); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Eagle Eye ([Learning](Skills-Adventure#learning)) |
+| **Deemer** | Warlock | Advanced [Logistics](Skills-Adventure#logistics); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Scouting ([Logistics](Skills-Adventure#logistics)) |
+| **Sephinroth** | Warlock | Basic [Estates](Skills-Adventure#estates); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Prospector ([Estates](Skills-Adventure#estates)) |
+| **Darkstorn** | Warlock | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Wisdom](Skills-Magic#wisdom) | Intelligence ([Wisdom](Skills-Magic#wisdom)) |
 
 ## Stronghold
 

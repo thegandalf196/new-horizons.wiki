@@ -4,9 +4,20 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**Development after 0.87.1 — 29 October 2026.** Development sections describe the integrated rules in [source revision a4357e2](https://github.com/thegandalf196/new-horizons/tree/a4357e29523a6660628450f303cadca1b83ee512). This is not a new numbered release announcement. The published 0.87.1 download and older saved games can retain earlier rules; provisional numbers and artwork remain subject to change.
+**0.88.1 Early Access.** These pages describe the included new-game
+rules in [source revision 415c6fb](https://github.com/thegandalf196/new-horizons/tree/415c6fbdb2d7684ea07a438dfc8e1e9acfa861fd).
+[Download 0.88.1 and read its installation instructions](https://github.com/thegandalf196/new-horizons/releases/tag/v0.88.1).
+Existing saves can retain earlier captured rules; balance and selected artwork
+remain provisional. Combat performance remains a known unresolved issue.
+Linux gameplay checks passed for selected scenarios and interface flows.
+Windows build and static package checks passed; native Windows startup, gameplay,
+audio and save/reload have not been tested for this release.
 
-Recent development changes include [revised Sorcery spells](Spells-Sorcery), [Necromancy tuning](Skills-Faction#necromancy), [nine selected creature specialties](Heroes#creature-specialties-in-development-after-0871), and [new-game Leadership and army generation](Progression#development-after-0871). Other creature-specialist reworks remain proposals; these nine do not complete the full specialist roster.
+Current changes include [revised Sorcery spells](Spells-Sorcery),
+[Sylvan Tactics and Necromancy](Skills-Faction),
+[34 creature-specialist reworks and selected bespoke heroes](Heroes), and
+[new-game army pacing](Progression#development-after-0871). Further proposed
+specialty replacements are not enabled by these descriptions.
 
 Read the [short gameplay and artwork overview](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md) for the broad comparison. [Downloads and installation instructions](https://github.com/thegandalf196/new-horizons/releases) are supplied with the releases. Your own Heroes III Complete installation is required; original game assets are not included.
 
@@ -32,8 +43,21 @@ The Skill/perk and ordinary combat spell rosters are covered in full. Starting S
 
 Still to add: hero armies, spellbooks/equipment, biographies and the remaining individual specialties; further creature ability descriptions and dwelling construction costs; town-building tables; artifacts; and dedicated siege/war-machine and adventure-control guides. Future systems such as Governors and Caravans are distinguished below.
 
+## Spellbook, reporting and updates
+
+The spellbook shows spell names, Mana costs and hero-adjusted effect summaries;
+right-click descriptions explain requirements and formulas. Dedicated quick-save
+and quick-load controls complement the existing shortcuts.
+
+The Adventure Map beetle button and settings **Report a bug** action prepare an
+editable GitHub issue draft. Optional sanitized logs and unexpected-exit reports
+require review and consent; the game does not submit an issue for you. Read the
+[bug-reporting guide](https://github.com/thegandalf196/new-horizons/blob/main/docs/players/Bug_Reporting_Guidelines.md)
+before sharing files. Optional release notifications link to newer Windows or
+Linux player downloads; downloading and installing remain your choice.
+
 ## Artwork and future systems
 
-Academy's desert setting, Cabirs, turbaned Magi and Wisps accompany the gameplay changes. The interface adds Order controls, six-school spellbook presentation, perk choices and specialty icons. Selected new artwork remains provisional; the [short changelog](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md#artwork-and-presentation) summarizes the visual changes.
+Academy's desert setting, Cabirs, turbaned Magi and Wisps accompany the gameplay changes. The interface adds Order controls, six-school spellbook presentation, perk choices and specialty icons. Selected new artwork remains provisional; the [short changelog](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md) summarizes the visual changes.
 
 Governors, regional administration and Caravans are future systems. They are not active mechanics described by this guide.

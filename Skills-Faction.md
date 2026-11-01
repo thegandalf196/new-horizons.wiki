@@ -23,24 +23,26 @@ Each faction shares its Skill between its two hero classes. Academy uses the ori
 | Expert | **Mandate of Heaven** | The first Divine Mandate sequence each combat does not count against the Skill's normal per-combat usage limit. |
 | Expert | **Crown and Altar** | The second action of a Divine Mandate pair gains +20% to its attribute-based effects on friendly stacks also affected by the first action. Works Spell→Order or Order→Spell. No extra targeting step; the first action is unchanged. |
 
-## Sylvan Luck
+## Sylvan Tactics
 
 **Availability:** Rampart heroes only.
 
-**Ranks:** Gain **+1 / +2 / +3 Luck**. Creature Lucky Strike damage multipliers become **2.25× / 2.60× / 3.00×**.
+**Ranks:** Friendly ordinary creatures gain **+1 / +2 / +3 Initiative**.
+This does not increase Luck or Lucky Strike damage. Older saves retain their
+captured Skill and perk effects.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Elven Precision** | Lucky ranged attacks ignore 25% Creature Defense. |
-| Basic | **Forest's Favor** | The first positive Luck trigger for each friendly stack in a combat grants +2 Speed for the remainder of that activation. |
-| Basic | **Serendipity** | Until a friendly stack has triggered positive Luck once in the current combat, it counts as having +1 additional Luck for trigger chance only. |
-| Basic | **Lucky Recovery** | A melee Lucky Strike restores surviving creatures for 10% of actual damage dealt. |
-| Advanced | **Shared Fortune** | After a friendly stack triggers positive Luck, adjacent friendly stacks gain +1 Luck until their next activation. |
-| Advanced | **Nature's Providence** | The first negative Luck trigger against the army each round is ignored. |
-| Advanced | **Fortunate Aim** | Friendly shooters gain +1 Luck when attacking the target designated by Focus Fire!. |
-| Advanced | **Wild Chance** | Temporary creatures summoned by Nature spells inherit the hero's Sylvan Luck bonus and Lucky Strike multiplier. |
-| Expert | **Perfect Moment** | The first eligible attack each combat made by a friendly stack with +5 or greater current Luck triggers positive Luck automatically. |
-| Expert | **Cascading Fortune** | When a Lucky Strike destroys an enemy stack, the next friendly stack to act gains +3 Luck for its activation. |
+| Basic | **Fleetfoot** | During its first real Creature Activation each combat, each friendly ordinary creature stack gains +1 Speed. Waiting spends this first-activation benefit; the delayed activation does not gain it again. |
+| Basic | **Patient Hunter** | The first actual physical creature attack after a friendly stack Waits deals +15% damage, including an ordinary retaliation if it occurs first. A rejected or unperformed attack does not consume the benefit. |
+| Basic | **Dappled Cover** | While Waiting for its delayed activation, a friendly ordinary creature stack takes 20% less physical ranged damage. The protection ends when its delayed activation begins. |
+| Basic | **Measured Advance** | A primary voluntary melee attack deals +10% physical damage after the attacker actually moves at least 1 hex and no more than half its current movement Speed, rounded down. Stationary attacks, retaliation, collateral, reactions and follow-up attacks do not receive this bonus. |
+| Advanced | **Covering Fire** | After a damaging physical ranged strike, including actual ranged collateral damage, adjacent friendly ordinary creature stacks gain 15% protection against physical ranged damage until their next real activation. Adjacency uses the resolved creature footprints; the guard refreshes without stacking. |
+| Advanced | **Crossfire** | A primary physical ranged attack deals +15% damage against an enemy already damaged by a different friendly shooter this round. Actual physical ranged collateral damage can establish this record, but secondary and collateral hits do not receive the bonus. The record resets each round. |
+| Advanced | **Disruptive Strike** | A damaging primary physical melee attack reduces its enemy victim's Initiative by 15% until that victim's next real activation. Reapplication refreshes the penalty without stacking. |
+| Advanced | **Quick Redeployment** | After genuinely Defending, a friendly ordinary creature stack gains +2 Speed during its next real activation only. This grants neither movement outside that activation nor an additional activation. |
+| Expert | **Perfect Moment** | A positive creature Lucky Strike deals a total of 3.5 times its normal physical damage. This does not add Luck, force a Lucky Strike, or affect hero spell Luck. |
+| Expert | **Wild Hunt** | Once per round, the first enemy ordinary creature stack destroyed by a friendly physical creature attack grants friendly ordinary creatures +2 Speed for the rest of that round. Ordinary retaliation and collateral can qualify; a death prevented by Rebirth does not. No additional activation is granted. |
 
 ## Metamagic
 
@@ -61,7 +63,7 @@ Each faction shares its Skill between its two hero classes. Academy uses the ori
 | Expert | **Grand Metamagic** | When you cast the extra spell in your third used Metamagic sequence, gain one further Spell Action: that sequence allows two extra spells. Both expire at round end, neither triggers another sequence, and the further action costs no additional Metamagic use. |
 | Expert | **Perfect Sequence** | Each Spell cast with a Metamagic Spell Action gains +20% to its Spell Power-based effect if it is a different Spell from every earlier Spell in that Metamagic sequence. |
 
-## Shroud of Malassa
+## Shroud of Nighon
 
 **Availability:** Dungeon heroes only.
 
