@@ -22,16 +22,8 @@ Every town can build Mage Guild I–V, including Castle, Stronghold and Fortress
 
 ## Adventure spells
 
-Adventure magic is separate from the six-school combat spell lottery. These five spells are purchased at the corresponding Mage Guild level:
+Build the required Mage Guild level, then buy a permanent adventure-spell unlock for that town. Visiting eligible heroes with spellbooks learn its unlocked spells.
 
-| Adventure spell | Guild level | Mana | Purchase price |
-| --- | --- | --- | --- |
-| **Summon Boat** | I | 20 | 2,500 Gold + 1 each of Mercury, Sulfur, Crystal and Gems |
-| **Water Walk** | II | 30 | 5,000 Gold + 2 each of Mercury, Sulfur, Crystal and Gems |
-| **Town Portal** | III | 50 | 10,000 Gold + 4 each of Mercury, Sulfur, Crystal and Gems |
-| **Fly** | IV | 60 | 15,000 Gold + 6 each of Mercury, Sulfur, Crystal and Gems |
-| **Dimension Door** | V | 80 | 25,000 Gold + 10 each of Mercury, Sulfur, Crystal and Gems |
-
-Each hero may successfully cast **one adventure spell per day, shared across all five spells**. Casting Town Portal therefore also uses that hero's daily opportunity for Fly or Dimension Door. Movement, destination and map restrictions still apply. Water Walk and Fly require a legal place to finish the day; they do not authorize ending a turn stranded over an invalid location.
+The [Adventure Magic reference](Adventure-Magic) contains the single current table of all five unlock prices, Mana costs, spell effects and daily-cast restrictions.
 
 Combat spell effects belong in the [six-school spell reference](Spells). The [creature chapter](Creatures) describes the documented Academy and Conflux roster changes.

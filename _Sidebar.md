@@ -17,6 +17,7 @@
   - [Adventure](Skills-Adventure)
   - [Faction](Skills-Faction)
 - [Spells](Spells)
+  - [Adventure Magic](Adventure-Magic)
   - [Light](Spells-Light)
   - [Nature](Spells-Nature)
   - [Sorcery](Spells-Sorcery)

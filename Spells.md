@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-The ordinary combat roster contains **68 spells across six schools**. The school pages also identify five perk-granted mass variants and specialty-only Master Chain Lightning. These are separate from the [five adventure spell unlocks](Towns#adventure-spells).
+The ordinary combat roster contains **68 spells across six schools**. The school pages also identify five perk-granted mass variants and specialty-only Master Chain Lightning. These are separate from the [five adventure spells](Adventure-Magic).
 
 - [Light](Spells-Light): protection, cleansing and restoration.
 - [Nature](Spells-Nature): terrain, living troops and temporary allies.
@@ -10,6 +10,10 @@ The ordinary combat roster contains **68 spells across six schools**. The school
 - [Havoc](Spells-Havoc): destructive damage, mines and fortifications.
 - [Shadow](Spells-Shadow): curses, suffering and borrowed life.
 - [Chaos](Spells-Chaos): unreliable control and dangerous bargains.
+
+## Adventure Magic
+
+[Adventure Magic](Adventure-Magic) explains Summon Boat, Water Walk, Town Portal, Fly and Dimension Door: their effects, Guild purchases, prerequisites, Mana costs and shared daily cast.
 
 ## Learning and casting
 

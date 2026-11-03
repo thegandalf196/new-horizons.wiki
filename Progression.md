@@ -114,4 +114,6 @@ Offense and Archery roll independently. Deep Knowledge adds 10 percentage points
 
 Adventure movement belongs to the hero and no longer falls simply because the army contains a slow creature. Terrain, roads and movement abilities still matter.
 
+[Adventure Magic](Adventure-Magic) explains the five travel spells, how to unlock them at Mage Guilds, their costs and the shared limit of one adventure spell per hero each day.
+
 For the complete set of alternatives, browse the [Skill roster](Skills). Exact creature capacities use the requirements described in [Creatures](Creatures).
