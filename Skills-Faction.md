@@ -8,20 +8,24 @@ Each faction shares its Skill between its two hero classes. Academy uses the ori
 
 **Availability:** Castle heroes only.
 
-**Ranks:** An ordinary Hero Action used for a Light Spell can grant an Order-only follow-up; an ordinary Order can grant a Light-Spell-only follow-up. Use it before round end. Complete up to **1 / 2 / 3 pairs per combat**.
+Orders automatically attempt a useful beneficial Light spell the hero knows, **free of Mana and additional Hero Actions**. Basic / Advanced / Expert provides **one / two / three successful triggers per combat**, plus **5 / 10 / 15 percentage points** to attribute-derived Order effects. Fixed terms, floors and caps remain.
+
+Select randomly among useful legal known Light blessings, excluding permanent troop restoration. If a single-target spell and its mass counterpart both qualify, keep the mass version. Single-target selection favors Order recipients. If no useful spell exists, no trigger is spent. Ordinary immunity and target restrictions remain, including The Chosen's restriction.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Sacred Command** | An Order issued through Divine Mandate gains +10 percentage points of efficiency on its attribute-derived components. |
-| Basic | **Consecrated Casting** | A Light Spell cast through Divine Mandate gains +10% to its Spell Power-based effect. |
-| Basic | **Shared Purpose** | If the paired Light Spell and Order both affect the same friendly stack, that stack gains +1 Morale until its next activation. |
-| Basic | **Chaplain's Reserve** | After the first Divine Mandate sequence each combat resolves, recover 3 Mana. |
-| Advanced | **Divine Discipline** | An Order issued through Divine Mandate that would end this round remains on its original friendly recipients until each completes its first creature activation after the issuing round. Waiting or continuing the same activation does not spend this extension. |
-| Advanced | **Purifying Mandate** | When a Light Spell cast through Divine Mandate removes a negative magical effect, it also removes one physical affliction from that target if present. |
-| Advanced | **Knightly Sequence** | If the Order is performed first, the paired Light Spell costs 2 less Mana; if the Light Spell is performed first, the paired Order gains +5 additional percentage points of efficiency. |
-| Advanced | **Royal Standard** | Friendly stacks affected by an Order issued through Divine Mandate treat negative Morale as 0 for that Order's duration. |
-| Expert | **Mandate of Heaven** | The first Divine Mandate sequence each combat does not count against the Skill's normal per-combat usage limit. |
-| Expert | **Crown and Altar** | The second action of a Divine Mandate pair gains +20% to its attribute-based effects on friendly stacks also affected by the first action. Works Spell→Order or Order→Spell. No extra targeting step; the first action is unchanged. |
+| Basic | **Sacred Command** | Order recipients gain +1 Morale and +1 Luck for the Order's duration. |
+| Basic | **Knightly Valor** | Order recipients deal 10% more melee damage for the Order's duration. |
+| Basic | **Chaplain's Reserve** | Each successful free Divine Mandate spell restores three Mana. |
+| Basic | **Shield of Faith** | Order recipients suffer 10% less damage from enemy attacks for the Order's duration. |
+| Advanced | **Righteous Discipline** | Order recipients gain one additional retaliation for the Order's duration. |
+| Advanced | **Unwavering Standard** | Order recipients treat negative Morale as zero for the Order's duration. |
+| Advanced | **Inspiring Leadership** | Recipients of the free Divine Mandate Light spell gain +2 Speed for the issuing Order's scheduled duration. Initiative is unchanged. |
+| Advanced | **Consecrated Arms** | Order recipients ignore 10% of their target's Defense in melee for the Order's duration. |
+| Expert | **Mandate of Heaven** | Divine Mandate can trigger two additional free Light spells each combat, for five at Expert rank. |
+| Expert | **Divine Fury** | While under an Order, attacks and retaliations have a 10% chance to cast free Holy Wrath using your hero’s current power and mastery. |
+
+Inspiring Leadership follows the issuing Order's scheduled duration on the free spell's recipients. Divine Fury uses the hero's current power and mastery and can trigger from melee, ranged attacks or retaliations while an Order applies; it grants no discretionary action or recursive proc sequence.
 
 ## Sylvan Tactics
 
@@ -48,20 +52,22 @@ captured Skill and perk effects.
 
 **Availability:** Academy (Tower) heroes only.
 
-**Ranks:** After casting with your ordinary Hero Action, gain an optional extra Spell Action for this round while uses remain. Casting the extra Spell spends one of **1 / 2 / 3 uses per combat**; letting the opportunity expire does not. That extra Spell cannot trigger another Metamagic sequence.
+Start combat with **one point**, gain one at the beginning of each later round, up to **twelve**. Each point grants **1% / 2% / 3% spell effectiveness and Magic Penetration** by rank. Points belong to the hero, with no target marks or extra spell actions. Magic Penetration affects applicable magical damage reduction, not resistance chance.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Spell Sequencing** | A Spell cast with a Metamagic Spell Action gains +15% to its Spell Power-based effect if it belongs to a different school from the Spell that triggered Metamagic. |
-| Basic | **Arcane Economy** | Spells cast with Metamagic Spell Actions cost 2 less Mana, to a minimum of 1. |
-| Basic | **Focused Pairing** | If a hostile Spell cast with a Metamagic Spell Action targets the same stack as the triggering Spell, it ignores 20% of that stack's Magical Damage Reduction. |
-| Basic | **Arcane Acquisition** | If Focus Magic was cast through Metamagic, each living enemy hit by the enchanted shooter receives 2 Arcane Breach marks instead of 1 when it has no marks. A target that already has marks receives the normal 1. The cap remains 3 marks. |
-| Advanced | **Echoed Duration** | A temporary effect created by a Spell cast with a Metamagic Spell Action lasts 1 additional round. |
-| Advanced | **Split Focus** | If a Spell cast with a Metamagic Spell Action targets a different stack from the triggering Spell, it gains +10% to its Spell Power-based effect. |
-| Advanced | **Formula Reserve** | After each Metamagic sequence in which at least one additional Spell was cast is completed, restore 3 Normal Spell Points once. |
-| Advanced | **Spell Buffer** | Once per combat, when a Spell Action granted by Metamagic expires unused at the end of the round, gain 6 Buffer Spell Points. The expired opportunity does not consume a Metamagic use. |
-| Expert | **Grand Metamagic** | When you cast the extra spell in your third used Metamagic sequence, gain one further Spell Action: that sequence allows two extra spells. Both expire at round end, neither triggers another sequence, and the further action costs no additional Metamagic use. |
-| Expert | **Perfect Sequence** | Each Spell cast with a Metamagic Spell Action gains +20% to its Spell Power-based effect if it is a different Spell from every earlier Spell in that Metamagic sequence. |
+| Basic | **Arcane Catalyst** | Gain 1 Metamagic point after each spell you manually cast. |
+| Basic | **Arcane Shield** | Each round, shield friendly stacks for 1% of their maximum total HP per Metamagic point; shields expire at round end. |
+| Basic | **Mana Conduit** | Restore 1 Mana per 3 Metamagic points at the start of each round. |
+| Basic | **Lingering Magic** | Your enchantments last 1 extra round per 3 Metamagic points. |
+| Advanced | **Arcane Feedback** | Gain 1 Metamagic point after each spell the enemy hero manually casts. |
+| Advanced | **Spell Fracture** | Your damaging spells shorten beneficial magical effects on affected enemies by 1 round. |
+| Advanced | **Arcane Wellspring** | Start combat with 3 Metamagic points instead of 1. |
+| Advanced | **Arcane Attunement** | Friendly stacks gain +1 Initiative per 4 Metamagic points. |
+| Expert | **Arcane Echo** | Your first damaging spell each round immediately repeats 25% damage against the same targets, free of Mana and Hero Actions. |
+| Expert | **Arcane Singularity** | After reaching 10 Metamagic points, your spells cost 25% less Mana for the rest of combat. |
+
+Round-start shield and Mana grants sample points at that time; mid-round points do not refill shields. Mana Conduit and Lingering Magic use floor(points / 3); Arcane Attunement uses floor(points / 4). Catalyst, Feedback and Halon's **Metamagic Adept** gain points after manual casts resolve, within the same cap. Automatic spells and Echo do not generate these points. Echo uses actual damage, with no new targets, RNG, Mana payment or action; it cannot recurse. Singularity remains active after reaching ten points.
 
 ## Shroud of Nighon
 
@@ -73,12 +79,12 @@ captured Skill and perk effects.
 | --- | --- | --- |
 | Basic | **Veiled Movement** | Ghost Walk movement does not trigger explicitly movement-based reaction attacks. |
 | Basic | **Backstab** | A melee attack from the target's rear-facing side gains an additional +15% damage. |
-| Basic | **Ambusher** | The first flanking attack made by each friendly stack in a combat deals +20% damage. |
+| Basic | **Shadow Hex** | Your hero deals +15% spell damage to flanked enemies. |
 | Basic | **Shadow Assault** | The first flanking attack against each enemy stack ignores 25% Creature Defense. |
 | Advanced | **No Escape** | After suffering a flanking melee attack, the target loses 2 Speed until its next activation. |
 | Advanced | **Evasive Shroud** | After making a flanking attack, the attacker receives 15% physical damage reduction until its next activation. |
 | Advanced | **Deep Flank** | Friendly ranged attacks against a target currently attacked from at least two distinct melee sides gain half the Shroud's current flanking damage bonus. |
-| Advanced | **Night Prowler** | A stack that uses Ghost Walk to pass through an enemy stack's occupied hexes gains +10% damage on its next attack that activation. |
+| Advanced | **Exposed Weakness** | Flanking melee hits make enemies take +20% damage from your hero’s spells until their next activation; this adds to Shadow Hex. |
 | Expert | **Encircled Doom** | Each additional distinct melee attack side beyond the first adds +10% damage to the Shroud flanking attack. |
 | Expert | **Vanish** | After destroying an enemy with a flanking melee attack, the attacker may move up to half its Speed. It gains no additional attack. |
 
@@ -86,20 +92,22 @@ captured Skill and perk effects.
 
 **Availability:** Inferno heroes only.
 
-**Ranks:** An eligible Inferno stack spends its activation to open a Gate on an empty legal hex within **3 hexes**. A stack from the Demonic Reserve arrives at the start of the next round. **Basic:** Core reserves; **Advanced:** Core or Elite; **Expert:** Core, Elite or Champion. Gating deploys stored reserves, not free copies of the stack opening the Gate.
+An original eligible Inferno stack may **spend its creature activation once per combat** to open a Gate within three hexes. Basic allows Core stacks; Advanced adds Elite; Expert adds Champion. Same-type, same-upgrade reinforcements arrive at the start of the next round: **floor(30% of the original stack's current count), minimum one**. No reserve troops are consumed.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Swift Gate** | A gated stack arrives at the end of the current round instead of the start of the next round. |
-| Basic | **Wide Gate** | Gate placement range increases from 3 to 5 hexes from the gating stack. |
-| Basic | **Hellfire Arrival** | When a gated stack arrives, adjacent enemy stacks suffer Fire damage equal to 15% of the gated stack's total current HP, divided evenly among them. |
-| Basic | **Reinforced Gate** | A gated stack gains temporary HP equal to 20% of its current total HP, rounded down, until combat ends. This shield is lost before creature HP, creates no creatures, and cannot be healed or resurrected. |
-| Advanced | **Mobile Gate** | In one creature activation, optionally move along a legal path up to half Speed, rounded down, then Gate. Choosing not to move is allowed. A rejected action or interrupted movement does not consume the selected reserve stack. |
-| Advanced | **Infernal Beacon** | If the Gate is placed adjacent to another friendly Inferno stack, the gated stack gains +2 Initiative during its first round in which it can act. A delayed arrival never consumes the bonus before the gated stack can act. |
-| Advanced | **Chain Gate** | After a gated stack destroys an enemy stack, the next Gate opened during that combat resolves one timing step sooner. |
-| Advanced | **Reserve Discipline** | Gated stacks treat negative Morale as 0 during the round in which they arrive. |
-| Expert | **Master Gate** | The first Gate opened each combat does not consume the gating stack's creature activation. After opening the Gate, that stack proceeds with its normal creature activation. |
-| Expert | **Endless Legion** | After a victorious combat, 50% of casualties suffered specifically by gated Core and Elite reserve stacks are restored to the Demonic Reserve, rounded down. |
+| Basic | **Swift Gate** | Gated reinforcements arrive at the end of the current round instead of the beginning of the next round. |
+| Basic | **Wide Gate** | Gate placement range increases from three to five hexes. |
+| Basic | **Hellfire Arrival** | Arriving reinforcements deal Fire damage equal to 15% of their current total HP, divided evenly among adjacent enemy stacks. |
+| Basic | **Reinforced Gate** | Arriving reinforcements gain a combat-long shield worth 20% of their total HP; it cannot be healed or resurrected. |
+| Advanced | **Infernal Onslaught** | Gated creatures deal 15% more damage with normal attacks and retaliations for the rest of combat. This does not increase Hellfire Arrival damage. |
+| Advanced | **Infernal Beacon** | A Gate adjacent to another friendly Inferno stack grants its reinforcements +2 Initiative during their first round in which they can act. |
+| Advanced | **Hellstride** | Gated creatures gain +2 Speed for the rest of combat. Initiative is unchanged. |
+| Advanced | **Infernal Discipline** | Gated stacks treat negative Morale as zero throughout combat. |
+| Expert | **Master Gate** | The first Gate opened each combat does not spend its originating stack's activation; that stack proceeds with its normal activation. |
+| Expert | **Endless Legion** | Gated reinforcements equal 50% of their originating stack's current creatures instead of 30%, rounded down with a minimum of one. |
+
+Choose an empty legal deployment position. Arrivals use normal control and their casualties do not reduce the originating stack. They disappear after combat, cannot Gate, and grant no permanent troops or resources. Reinforced Gate's temporary HP is consumed before creature HP; it creates no creatures and cannot be healed or resurrected.
 
 ## Necromancy
 
@@ -138,15 +146,15 @@ These perks no longer raise Zombies, Wights or Bone Dragons. New Vidomina captur
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **First Blood** | The first qualifying stack destroyed in each combat grants two Bloodrage increments instead of one. |
-| Basic | **Blood Scent** | When attacking an enemy below 50% maximum HP, treat Bloodrage as one increment higher for that attack. |
+| Basic | **First Blood** | The first qualifying stack destroyed in each combat grants three Bloodrage increments instead of one. |
+| Basic | **Blood Scent** | When attacking an enemy below 50% maximum HP, treat Bloodrage as two increments higher for that attack. |
 | Basic | **War Drums** | Begin each combat with one Bloodrage increment already active. |
-| Basic | **Rage Through Pain** | The first time a friendly stack falls below 50% maximum HP, that stack gains one personal Bloodrage increment for the rest of combat. |
+| Basic | **Rage Through Pain** | The first time a friendly stack takes damage, that stack gains two personal Bloodrage increments for the rest of combat. |
 | Advanced | **Slayer** | Destroying an Elite or Champion stack grants two Bloodrage increments. |
 | Advanced | **Unrelenting** | At half of the current Bloodrage cap or higher, friendly stacks gain +1 Speed. |
 | Advanced | **Berserker** | At half of the current Bloodrage cap or higher, friendly stacks gain one additional retaliation. |
 | Advanced | **Fury Unbound** | While at least one Bloodrage increment is active, friendly stacks treat negative Morale as 0. |
-| Expert | **Avatar of Rage** | At maximum Bloodrage, friendly creature attacks ignore 25% Creature Defense. |
+| Expert | **Avatar of Rage** | Friendly creature attacks ignore 5% Creature Defense per Bloodrage increment, up to 25%. |
 | Expert | **Endless Bloodshed** | Increase Bloodrage's maximum damage cap by 20 percentage points. |
 
 ## Bulwark of the Mire
@@ -178,13 +186,13 @@ These perks no longer raise Zombies, Wights or Bone Dragons. New Vidomina captur
 | --- | --- | --- |
 | Basic | **Elemental Attunement** | A reborn Elemental that matches the current battlefield terrain receives +20% total HP. |
 | Basic | **Swift Rebirth** | A newly reborn Elemental is inserted into the current Initiative cycle immediately after the current creature activation, but cannot receive more than one activation in the round. |
-| Basic | **Elemental Memory** | A reborn Elemental inherits the destroyed stack's current positive Morale and Luck modifiers until the end of the round. |
+| Basic | **Elemental Conduit** | Your hero deals +15% spell damage per living friendly Reborn stack, including Rebirth Chain summons. |
 | Basic | **Primal Burst** | When a reborn Elemental appears, adjacent enemies suffer elemental damage equal to 10% of the reborn stack's total HP, divided evenly among them. |
 | Advanced | **Greater Essence** | Elemental Rebirth creates an additional +15 percentage points of the destroyed stack's maximum HP. |
-| Advanced | **Elemental Ward** | Reborn Elementals receive 20% magical damage reduction. |
+| Advanced | **Elemental Cataclysm** | Destroyed Reborn stacks split magical damage equal to 20% of their maximum total HP evenly among adjacent enemies. |
 | Advanced | **Adaptive Element** | Instead of a fully random Elemental, Rebirth selects from Elemental types appropriate to the current battlefield terrain. |
 | Advanced | **Rebirth Chain** | Once per combat, when a reborn Elemental is destroyed, summon a second random Elite Elemental with 25% of that reborn stack's original HP. This second Elemental cannot trigger Rebirth. |
 | Expert | **Perfect Convergence** | Every Rebirth uses the primary Elemental type associated with the current battlefield terrain by the Elemental Convergence terrain mapping instead of a random Elemental. |
-| Expert | **Phoenix Spark** | Once per combat, the first eligible original friendly Champion destroyed produces a temporary Phoenix instead of an Elite Elemental, with 25% of its battle-start maximum total HP. This replaces normal Rebirth and Greater Essence scaling. The use is spent even if placement fails. Elemental Ward, Primal Burst, Elemental Memory and Swift Rebirth still apply; terrain-matching bonuses, Rebirth Chain and recursive Rebirth do not. The Phoenix's own rebirth ability remains separate. |
+| Expert | **Phoenix Spark** | Once per combat, the first eligible original friendly Champion destroyed produces a temporary Phoenix instead of an Elite Elemental, with 25% of its battle-start maximum total HP. This replaces normal Rebirth and Greater Essence scaling. The use is spent even if placement fails. Elemental Cataclysm, Primal Burst, Elemental Conduit and Swift Rebirth still apply; terrain-matching bonuses, Rebirth Chain and recursive Rebirth do not. The Phoenix's own rebirth ability remains separate. |
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)

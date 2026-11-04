@@ -44,39 +44,59 @@
 
 **Availability:** All heroes.
 
-**Ranks:** While the hero is active, gain **125 / 250 / 500 Gold per day**.
+**Ranks:** Each active hero grants **125 / 250 / 500 Gold daily**. Lord Haart's existing specialty still improves only that core income. Independent resource specialties remain.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Tax Collector** | Gain +50 Gold per day for each owned town, capped at +500 Gold per day from this perk. |
-| Basic | **Land Surveyor** | The first mine captured by this hero each week immediately produces three days of its normal output. |
-| Basic | **Prospector** | The first owned mine visited by this hero each week immediately produces +2 of its common resource or +1 of its rare resource, according to the mine's normal output type. |
-| Basic | **Merchant Prince** | While this hero is in a town, that town's Marketplace exchange rates behave as if the kingdom owned two additional Marketplaces. |
-| Advanced | **Steward** | If the hero ends the day in an owned town, that town produces +250 Gold on the next day. |
-| Advanced | **Investor** | At the start of each week, this hero's Estates daily income for that week increases by +50 Gold for each full 5,000 Gold currently in the treasury, capped at +250 Gold per day. |
-| Advanced | **Resource Broker** | While this hero is in a town, Marketplace exchanges of Wood or Ore for rare resources in that town use a rate 20% more favorable than the ordinary Marketplace rate. |
-| Advanced | **Estate Network** | At the start of each week, gain +1 Wood and +1 Ore for every three owned towns, rounded down, minimum 1 if at least one town is owned. |
-| Expert | **Financier** | At the start of each week, gain 1% of the current Gold treasury as interest, capped at 1,000 Gold. |
-| Expert | **Magnate** | At the start of each week, the most recently visited owned town from the previous week produces +500 Gold per day for the next 7 days. If no owned town was visited, the perk has no effect that week. |
+| Basic | **Tax Collector** | Gain 100 Gold daily per owned town, up to 500 Gold. |
+| Basic | **Land Surveyor** | The first mine captured by this hero each week immediately produces three days of normal output. |
+| Basic | **Prosperity** | While active, this hero grants 1 Wood and 1 Ore daily. |
+| Basic | **Merchant Prince** | A town where this hero resides trades as though you owned two extra Marketplaces. |
+| Advanced | **Stewardship** | While stationed in an owned town, this hero grants 250 extra Gold daily. |
+| Advanced | **Conscription** | Creatures recruited directly into this hero’s army cost 10% fewer resources. |
+| Advanced | **Architect** | Buildings in owned towns where this hero resides cost 20% less Gold, Wood and Ore. |
+| Advanced | **Mercenary Company** | Each week, every owned mine gains Rogues equal to this hero’s current level. |
+| Expert | **Banking** | Each week, gain 1% of your Gold treasury, up to 1,000 Gold. |
+| Expert | **Alchemist** | While active, this hero grants 1 Mercury, Sulfur, Crystal and Gems daily. |
+
+Active economic holders are owned map heroes, including garrisoned heroes; tavern, pool, dead and non-owned heroes do not count. Tax Collector's 500-Gold daily cap is per holder. Merchant Prince adds two virtual Marketplaces once per owned town, even with two holders; Stewardship adds 250 Gold per qualifying visiting or garrison hero separately.
+
+**Conscription** follows the hero who actually receives the recruits, including field dwellings and War Machine purchases. Town upper-army recruitment uses its garrison hero; a visitor cannot discount an army with no garrison hero. Charge **ceil(unit price × count × 0.90)** for each resource. Ten creatures priced at 1 Gold each cost 9 Gold, rather than rounding every unit separately.
+
+**Architect** requires a qualifying visiting or garrison holder in an owned town. Charge **ceil(ordinary cost × 0.80)** for Gold, Wood and Ore only, preserving zero costs and all precious-resource costs. Two holders do not double the discount. Ordinary building requirements and daily limits remain.
+
+At week start, **Mercenary Company** grants each owned mine Rogues equal to its active holders' current levels, adding their contributions. Merge with Rogues or use a free garrison slot; when all seven slots are occupied without Rogues, undelivered guards wait in reserve instead of replacing troops. Native mine-garrison collection and hero Leadership limits remain. Pending entitlement clears on ownership loss; recapture does not create a second grant for that mine in the same week.
+
+**Banking** pays each holder from the same pre-income Gold treasury snapshot: **floor(treasury / 100)**, capped at 1,000 Gold per holder, without compounding the holders' awards. Prosperity and Alchemist add daily resources independently of retained hero specialties. Saurug, Sephinroth, Rissa, Calid and Grindan start with **Prosperity** in place of Prospector; their existing resource specialties and other starting choices remain.
 
 ## Learning
 
 **Availability:** All heroes.
 
-**Ranks:** Experience gained increases by **10% / 20% / 30%**.
+**Ranks:** Gain **+10% / +20% / +30% Experience**. Philosopher adds 25 percentage points, producing **+35% / +45% / +55%** before other independent modifiers.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Scholar** | When allied heroes meet, each teaches the other the highest-level unknown spell the recipient can legally learn. Ties follow spellbook order. Once per hero pair per week. |
-| Basic | **Eagle Eye** | After combat, automatically learn the highest-level Level 1-3 spell cast by the enemy hero during that combat that this hero does not know and could legally learn. If several qualify at the same highest level, learn the one cast earliest in the combat. |
+| Basic | **Scholar** | Meeting allied heroes teach each other all eligible unknown spells. |
 | Basic | **Historian** | Adventure-map objects whose primary reward is Experience grant 50% more Experience. |
-| Basic | **Mentor** | The first lower-level allied hero met each week automatically gains Experience equal to 250 times the mentor's level. |
-| Advanced | **Academic Study** | The first time the hero visits each town, gain 250 Experience for each Mage Guild level already constructed in that town. |
-| Advanced | **Quick Study** | At every fifth hero level, the initial level-up offer is automatically rerolled once before the choices are shown to the player. |
-| Advanced | **Field Study** | Gain +25% additional Experience from defeating enemy heroes or wandering armies whose Army Value exceeded your army's at battle start. |
-| Advanced | **Archivist** | When the hero acquires a spell scroll, permanently learn its spell immediately if legally eligible. |
-| Expert | **Sage** | On your first visit to a town with a built Mage Guild, learn its highest-level eligible unknown spell, including hidden spells, after ordinary teaching and any Wisdom Sage reveal. Ties follow spellbook order. A first visit without this perk or a spellbook still uses the opportunity; visits before any Guild exists do not. |
-| Expert | **Master Teacher** | Mentor automatically triggers for the first two different lower-level allied heroes met each week and grants Experience equal to 500 times the mentor's level to each. |
+| Basic | **Mentor** | The first lower-level allied hero met each week gains 250 Experience per mentor level. |
+| Basic | **Eagle Eye** | After combat, learn all eligible unknown spells cast by the enemy hero. |
+| Advanced | **Seasoned Adventurer** | Gain 25% more permanent primary Attributes from training locations. |
+| Advanced | **Connoisseur** | At each level-up, reroll one offered secondary Skill once before choosing. |
+| Advanced | **Field Study** | Gain 25% more Experience from all combats. |
+| Advanced | **Duel Lessons** | After defeating an enemy hero, gain 10% of that hero’s total Experience. |
+| Expert | **Prodigy** | Immediately gain three normal hero levels when this perk is acquired. |
+| Expert | **Philosopher** | Learning grants an additional 25% Experience. |
+
+**Spell learning:** When either allied meeting hero has Scholar, both teach all eligible permanently known spells to each other. No one-spell or weekly-pair limit remains. Eagle Eye learns all distinct eligible spells cast by the enemy hero, highest level first; its old separate Level 1–3 cap is removed. Normal School and permanent-learning restrictions still apply.
+
+Mentor remains the first lower-level allied hero met each week, for **250 × mentor level** raw Experience before the recipient's normal XP modifiers. Oris keeps his Mentor award bonus. Philosopher does not increase Mentor's award or number of recipients. Historian applies to primary-XP adventure objects; Field Study covers all combat XP without a stronger-opponent requirement.
+
+Seasoned Adventurer improves only permanent primary Attribute rewards from training locations. Apply **floor(reward × 1.25)** to each positive reward; temporary bonuses, resources and XP do not qualify. **Connoisseur** lets you replace one offered secondary Skill once at every normal level-up, when a legal replacement exists. The other Skill and perk choices stay unchanged; there is no whole-offer or every-third-level reroll.
+
+**Duel Lessons:** After defeating an enemy hero, gain **floor(10% of that hero's total accumulated XP)**. An enemy hero with **20,000 XP grants 2,000 bonus XP**. Snapshot that total before defeat cleanup or removal. Add the raw bonus after ordinary combat XP calculation, without multiplying it again. Your own level cost or remaining gap is irrelevant.
+
+**Prodigy** grants three ordinary level-ups once on acquisition, subject to the normal level cap. Normal stats, choices and level-triggered specialties apply; XP multipliers do not enlarge the grant. Thane's Sage of the Ages therefore keeps its normal Spell Power and Knowledge gains. Nimbus, Sanya and Geon retain their Learning XP scaling; their extra-spell-count bonuses are removed now that Scholar and Eagle Eye learn all eligible spells.
 
 ## Luck
 

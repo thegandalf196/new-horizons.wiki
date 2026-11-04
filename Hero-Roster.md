@@ -59,9 +59,9 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Neela** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Armorer](Skills-Martial#armorer) | Iron Discipline ([Armorer](Skills-Martial#armorer)) |
 | **Torosar** | Battle Mage | Basic [War Machines](Skills-Martial#war-machines); Basic [Metamagic](Skills-Faction#metamagic) | Master Gunner ([War Machines](Skills-Martial#war-machines)) |
 | **Fafner** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Spellward ([Warcasting](Skills-Magic#warcasting)) |
-| **Rissa** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Estates](Skills-Adventure#estates) | Prospector ([Estates](Skills-Adventure#estates)) |
+| **Rissa** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Estates](Skills-Adventure#estates) | Prosperity ([Estates](Skills-Adventure#estates)) |
 | **Iona** | Battle Mage | Basic [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Scholar ([Learning](Skills-Adventure#learning)) |
-| **Halon** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Battle Meditation ([Warcasting](Skills-Magic#warcasting)) |
+| **Halon** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Arcane Valor ([Warcasting](Skills-Magic#warcasting)) |
 | **Thane** | Wizard | Advanced [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Historian ([Learning](Skills-Adventure#learning)) |
 | **Astral** | Wizard | Basic [Spellcraft](Skills-Magic#spellcraft); Advanced [Metamagic](Skills-Faction#metamagic) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
 | **Serena** | Wizard | Basic [Wisdom](Skills-Magic#wisdom); Basic [Metamagic](Skills-Faction#metamagic) | Intelligence ([Wisdom](Skills-Magic#wisdom)) |
@@ -87,7 +87,7 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Xyron** | Cultist | Basic [Havoc Magic](Skills-Magic#havoc-magic); Basic [Demonic Gating](Skills-Faction#demonic-gating) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Axsis** | Cultist | Basic [Wisdom](Skills-Magic#wisdom); Basic [Demonic Gating](Skills-Faction#demonic-gating) | Mysticism ([Wisdom](Skills-Magic#wisdom)) |
 | **Olema** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Spellcraft](Skills-Magic#spellcraft) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
-| **Calid** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Estates](Skills-Adventure#estates) | Prospector ([Estates](Skills-Adventure#estates)) |
+| **Calid** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Estates](Skills-Adventure#estates) | Prosperity ([Estates](Skills-Adventure#estates)) |
 | **Ash** | Cultist | Basic [Chaos Magic](Skills-Magic#chaos-magic); Basic [Demonic Gating](Skills-Faction#demonic-gating) | Frenzied Curse ([Chaos Magic](Skills-Magic#chaos-magic)) |
 | **Zydar** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Spellcraft](Skills-Magic#spellcraft) | Spell Penetration ([Spellcraft](Skills-Magic#spellcraft)) |
 | **Xarfax** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
@@ -131,7 +131,7 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Jeddite** | Warlock | Basic [Spellcraft](Skills-Magic#spellcraft); Advanced [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
 | **Geon** | Warlock | Basic [Learning](Skills-Adventure#learning); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Eagle Eye ([Learning](Skills-Adventure#learning)) |
 | **Deemer** | Warlock | Advanced [Logistics](Skills-Adventure#logistics); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Scouting ([Logistics](Skills-Adventure#logistics)) |
-| **Sephinroth** | Warlock | Basic [Estates](Skills-Adventure#estates); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Prospector ([Estates](Skills-Adventure#estates)) |
+| **Sephinroth** | Warlock | Basic [Estates](Skills-Adventure#estates); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Prosperity ([Estates](Skills-Adventure#estates)) |
 | **Darkstorn** | Warlock | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Wisdom](Skills-Magic#wisdom) | Intelligence ([Wisdom](Skills-Magic#wisdom)) |
 
 ## Stronghold
@@ -150,10 +150,10 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Vey** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Discipline](Skills-Martial#discipline) | Inspirational Leader ([Discipline](Skills-Martial#discipline)) |
 | **Dessa** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Logistics](Skills-Adventure#logistics) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
 | **Terek** | Shaman | Basic [Battlecraft](Skills-Martial#battlecraft); Basic [Bloodrage](Skills-Faction#bloodrage) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
-| **Zubin** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Archery](Skills-Martial#archery) | Target Caller ([Archery](Skills-Martial#archery)) |
+| **Zubin** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Gundula** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
 | **Oris** | Shaman | Basic [Learning](Skills-Adventure#learning); Basic [Bloodrage](Skills-Faction#bloodrage) | Eagle Eye ([Learning](Skills-Adventure#learning)) |
-| **Saurug** | Shaman | Basic [Estates](Skills-Adventure#estates); Basic [Bloodrage](Skills-Faction#bloodrage) | Prospector ([Estates](Skills-Adventure#estates)) |
+| **Saurug** | Shaman | Basic [Estates](Skills-Adventure#estates); Basic [Bloodrage](Skills-Faction#bloodrage) | Prosperity ([Estates](Skills-Adventure#estates)) |
 
 ## Fortress
 
@@ -195,6 +195,6 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Inteus** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Aenain** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Nature Magic](Skills-Magic#nature-magic) | Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
 | **Gelare** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Estates](Skills-Adventure#estates) | Merchant Prince ([Estates](Skills-Adventure#estates)) |
-| **Grindan** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Estates](Skills-Adventure#estates) | Prospector ([Estates](Skills-Adventure#estates)) |
+| **Grindan** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Estates](Skills-Adventure#estates) | Prosperity ([Estates](Skills-Adventure#estates)) |
 
 Class-base starting attributes and fixed growth are listed in [Classes](Classes). A starting perk is a separate choice from its parent Skill rank; it does not imply that all alternatives from that tier are learned.

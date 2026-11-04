@@ -4,20 +4,15 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**0.88.1 Early Access.** These pages describe the included new-game
-rules in [source revision 415c6fb](https://github.com/thegandalf196/new-horizons/tree/415c6fbdb2d7684ea07a438dfc8e1e9acfa861fd).
-[Download 0.88.1 and read its installation instructions](https://github.com/thegandalf196/new-horizons/releases/tag/v0.88.1).
-Existing saves can retain earlier captured rules; balance and selected artwork
-remain provisional. Combat performance remains a known unresolved issue.
-Linux gameplay checks passed for selected scenarios and interface flows.
-Windows build and static package checks passed; native Windows startup, gameplay,
-audio and save/reload have not been tested for this release.
+**0.88.2 Early Access.** [Release notes and installation instructions](https://github.com/thegandalf196/new-horizons/releases/tag/v0.88.2). [SHA-256 checksums](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/SHA256SUMS.txt). **A new game is required:** saves from 0.88.1 and older development builds cannot be loaded. Keep backups and the matching older version for those games.
 
-Current changes include [revised Sorcery spells](Spells-Sorcery),
-[Sylvan Tactics and Necromancy](Skills-Faction),
-[34 creature-specialist reworks and selected bespoke heroes](Heroes), and
-[new-game army pacing](Progression#development-after-0871). Further proposed
-specialty replacements are not enabled by these descriptions.
+**Linux x64:** [download the archive](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-0.88.2-Linux-x64.tar.gz), built from [6d22271d](https://github.com/thegandalf196/new-horizons/tree/6d22271d78b076dbd0039ee1411de1dd05a58348). Its [exact engine/packaging sources](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-source-6d22271d78b076dbd0039ee1411de1dd05a58348.tar.gz) and [dependency sources](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-Linux-declared-provider-sources.tar.gz) accompany the package.
+
+**Windows x64:** [download the complete ZIP](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-Windows-x64-e779bf9837cd.zip), built from [e779bf98](https://github.com/thegandalf196/new-horizons/tree/e779bf9837cdc0d46ef24e0e46a076fd6af700e0). Use its matching [engine/packaging sources](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-Windows-x64-e779bf9837cd-source.tar.gz) and [dependency sources](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-Windows-x64-e779bf9837cd-dependency-sources.tar.gz). Keep each platform package paired with its own source archives.
+
+Linux gameplay checks cover selected scenarios and interface flows; its archive uses Ubuntu 26.04 system libraries. The Windows full-client build, five CPU helper checks and final package audits passed. Native Windows startup, gameplay, audio and save/reload have not been tested interactively. Some battles and AI turns remain slow. Balance and selected artwork remain provisional.
+
+Current changes include the [Wisdom, Warcasting, Learning and Estates reworks](Skills), [round-point Metamagic and revised faction Skills](Skills-Faction), [affected hero starts and specialties](Heroes#affected-starts-and-specialties-in-0882), and [Leadership-calibrated neutral armies](Progression#development-after-0871). Neutral size defaults to 100% of calibrated counts, while independent recruitment growth remains 50%.
 
 Read the [short gameplay and artwork overview](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md) for the broad comparison. [Downloads and installation instructions](https://github.com/thegandalf196/new-horizons/releases) are supplied with the releases. Your own Heroes III Complete installation is required; original game assets are not included.
 
@@ -49,6 +44,8 @@ The spellbook shows spell names, Mana costs and hero-adjusted effect summaries;
 right-click descriptions explain requirements and formulas. Dedicated quick-save
 and quick-load controls complement the existing shortcuts.
 
+Skill, perk, spell, Order and specialty help begins with a plain-language effect summary. An **i** control in persistent help opens formulas and interactions. The hero screen’s hourglass opens **Temporary Effects**, showing active temporary bonuses, their sources and expiry. Spell readouts remain adjusted for the hero; spell help includes the level and schools.
+
 The Adventure Map beetle button and settings **Report a bug** action prepare an
 editable GitHub issue draft. Optional sanitized logs and unexpected-exit reports
 require review and consent; the game does not submit an issue for you. Read the
@@ -56,8 +53,18 @@ require review and consent; the game does not submit an issue for you. Read the
 before sharing files. Optional release notifications link to newer Windows or
 Linux player downloads; downloading and installing remain your choice.
 
+## Save compatibility
+
+**0.88.2 requires a new game.** Saves from 0.88.1 and older development builds cannot be loaded. Keep backups and the matching older version for those games.
+
+## Known issues
+
+Some battles and AI turns remain slow. Updated AI handling covers the revised Skills, payments, recipients and effects; calculation reuse establishes no measured speedup or whole-game decision-quality guarantee.
+
 ## Artwork and future systems
 
 Academy's desert setting, Cabirs, turbaned Magi and Wisps accompany the gameplay changes. The interface adds Order controls, six-school spellbook presentation, perk choices and specialty icons. Selected new artwork remains provisional; the [short changelog](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md) summarizes the visual changes.
 
 Governors, regional administration and Caravans are future systems. They are not active mechanics described by this guide.
+
+Thanks to Matrix4767 for feedback on Leadership, Necromancy and perks.

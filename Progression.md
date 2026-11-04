@@ -49,6 +49,14 @@ Existing saves retain their captured class Leadership values and Necromancy perk
 
 ### Development after 0.87.1
 
+#### Current 0.88.2 calibration
+
+New 0.88.2 scenarios capture a fixed **Leadership and recruitment reference** when the scenario is created, then apply the **1–100% neutral army size** setting, default **100%** unless overridden. It does not follow your current hero, army or later recruitment. **100% need not reproduce original map counts.** Protected, scripted and unsupported encounters retain their existing percentage policy.
+
+Recruitment growth is a separate setting, default **50%**. Newly generated recruitment uses its configured percentage, rounded up after ordinary modifiers; existing stock retains its count. **0% disables real recruitment growth.** For neutral calibration alone, zero uses a positive 100% reference so generation remains defined; it does not restore recruitment. Independent per-slot Leadership limits remain. [Mercenary Company](Skills-Adventure#estates)'s Rogues use the provisional Leadership requirement **90**. These are functional calibration values, not evidence of final balance.
+
+#### Historical 0.88.1 pacing
+
 New 0.88.1 scenarios restore the earlier starting Leadership bases shown above. The new-game neutral army size slider selects neutral counts independently of recruitment growth. With the default 50% setting, newly generated neutral encounter armies use **50% counts**, rounded up separately for each positive stack, and new town/external-dwelling recruitment supply uses **50%**, rounded up once after its ordinary growth calculation. Recruitment scaling includes generated initial stock; it does not halve troops already owned or recruitment stock already stored.
 
 For example, a newly generated neutral stack of 43 becomes 22; a one-creature stack remains one. This does not halve hero armies, creature rewards or every scripted troop creation. Ordinary wandering weekly growth operates on its adjusted population without applying the initial reduction again. Saved worlds retain their captured percentages, and loading a save does not rescale existing populations.
@@ -79,6 +87,8 @@ An external teacher or reward may advance a Skill rank when its rules permit it,
 
 A level-up offers **up to two Skill choices and two perk choices**. Choose **one** option overall. A Skill with an occupied perk tier cannot offer another perk until it reaches the next needed rank. An exhausted or otherwise illegal Skill does not occupy a perk slot merely to fill the screen.
 
+With [Connoisseur](Skills-Adventure#learning), one offered secondary Skill can be rerolled once before choosing, when a legal replacement exists.
+
 ### How perk offers are weighted
 
 Ordinary Skill offers keep the full class preference weights. Perk offers soften those preferences: the most favored eligible parent Skill has at most **twice** the weight of the least favored one. The reference range comes from the class's complete positive Skill-weight table, not just the Skills currently eligible for perks. Learning another Skill or finishing one does not rescale the remaining Skills against each other.
@@ -108,7 +118,7 @@ Alongside normal class growth, these learned Skills each independently have a **
 | Spellcraft | +1 Spell Power |
 | Wisdom | +1 Knowledge |
 
-Offense and Archery roll independently. Deep Knowledge adds 10 percentage points to Wisdom's chance. Hero Attack and Defense still do not become passive additions to every creature's Attack and Defense.
+Offense and Archery roll independently. Hero Attack and Defense still do not become passive additions to every creature's Attack and Defense.
 
 ## Adventure movement
 

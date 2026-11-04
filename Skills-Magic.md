@@ -99,7 +99,7 @@ For all six magic-school Skills, **Basic permits ordinary learning of Level 3 sp
 | Advanced | **Illusionist** | Phantom Army receives 25% more phantom integrity. |
 | Advanced | **Temporal Field** | Grants Mass Slow. |
 | Expert | **Chronomancer** | Time Stop's maximum radius increases by 1. |
-| Expert | **Spellbinder** | Spell Lock's ordinary duration lasts 1 additional round, to a maximum of 4 rounds. Echoed Duration is then applied separately to an eligible Metamagic cast, so both perks together may produce a 5-round Spell Lock. |
+| Expert | **Spellbinder** | Spell Lock lasts 1 extra round before other duration modifiers. See [Metamagic](Skills-Faction#metamagic) for current Lingering Magic. |
 
 ## Chaos Magic
 
@@ -143,38 +143,54 @@ For all six magic-school Skills, **Basic permits ordinary learning of Level 3 sp
 
 **Availability:** Magic-exclusive.
 
-**Ranks:** Listed spell Mana costs fall by **10% / 20% / 30%**.
+**Ranks:** Ordinary combat-spell Mana costs fall by **10% / 20% / 30%**. Wisdom also gives a **10% / 20% / 30%** chance of +1 Knowledge on level-up. Magic School Skills govern learning higher-level spells; Wisdom does not unlock them.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Intelligence** | Maximum Normal Spell Points equal floor(1.30 × effective Knowledge). Intelligence is the sole general multiplicative capacity effect. |
-| Basic | **Mysticism** | At the start of each day, recover Mana equal to the greater of 5 or 10% of maximum Mana. |
-| Basic | **Arcane Memory** | After completing a cast using a scroll, permanently learn the spell if you meet its normal learning and School requirements. This does not bypass paid Adventure Guild unlocks. A cast from your book or Tome takes priority and does not count as a scroll cast; merely carrying a scroll teaches nothing. Reusable scrolls take priority over charged artifacts and remain reusable. |
-| Basic | **Prepared Caster** | After Wisdom calculates the spell's percentage discount, the first spell cast in each combat costs 2 additional Mana less, to a minimum of 1. |
-| Advanced | **Sage** | On your first visit to a town with a built Mage Guild, reveal one eligible hidden spell from that Guild's school list and built levels: choose the highest level, then spellbook order for ties. Everyone can see the extra spell in a separate row. A first visit without this perk or a spellbook still uses the opportunity; visits before any Guild exists do not. |
-| Advanced | **Meditation** | If the hero ends the day with at least 25% of maximum Movement unspent, recover an additional 15% of maximum Mana. |
-| Advanced | **Mana Conservation** | After combat, recover 20% of the Mana spent during that combat, up to 20 Mana. |
-| Advanced | **Deep Knowledge** | Wisdom's chance to grant +1 Knowledge at level-up increases by 10 percentage points. |
-| Expert | **Archmage** | After Wisdom calculates its percentage discount, the first Level 4 or Level 5 spell cast in each combat costs 3 additional Mana less, to a minimum of 1. |
-| Expert | **Arcane Reservoir** | Maximum Mana increases by a flat 25 in addition to Knowledge and other modifiers. |
+| Basic | **Intelligence** | Increase maximum Mana by 30% through effective Knowledge. |
+| Basic | **Mysticism** | Recover 5 Mana or 10% of maximum Mana daily, whichever is greater, up to maximum Mana. |
+| Basic | **Spell Familiarity** | Repeated casts of the same spell cost less Mana during combat. |
+| Basic | **Arcane Momentum** | Casting in consecutive combat rounds builds spell effectiveness, up to 20%. |
+| Advanced | **Spell Scholar** | Pay 25% less for Adventure spells purchased during Mage Guild visits. |
+| Advanced | **Mana Fasting** | Recover 10% of maximum Mana after winning combat without casting a hero spell. |
+| Advanced | **Mana Conservation** | After combat, recover 20% of Mana spent, up to 20 Mana and maximum Mana. |
+| Advanced | **Arcane Insight** | The first cast of each distinct spell in combat gains 25% effectiveness. |
+| Expert | **Archmage** | Level 4 and 5 spells gain 20% effectiveness and 10% Spell Penetration. |
+| Expert | **Sage** | Gain 50 effective Knowledge while this perk is owned. |
+
+**Casting and Mana:** Spell Familiarity adds a five-percentage-point repeat discount for each earlier accepted cast of the same spell. Apply it to the already rounded Wisdom-discounted cost, round up again, and keep a minimum of 1 Mana. Distinct spell entries, including mass variants, have separate counts; each combat starts fresh. Accepted casts count for Wisdom even if free or their effects are negated; rejected casts and Echo repeats do not.
+
+Arcane Momentum starts at 0%. A round's first accepted cast earns +5% for subsequent casts, including another cast that round. Gain at most once per consecutive casting round, up to +20%; a missed round resets it. Arcane Insight separately strengthens the first cast of each distinct spell. These effectiveness bonuses combine with applicable Metamagic effectiveness before ordinary rounding.
+
+Spell Scholar discounts only Adventure-spell purchases made while the owning hero visits the Mage Guild. Charge 75% of each resource component, rounded up; normal learning requirements and the shared town unlock remain. It does not discount Adventure-spell Mana costs. Mysticism recovers **max(5, floor(maximum normal Mana / 10))** daily, compared with stronger applicable regeneration rather than added to it. Mysticism, Mana Fasting and Mana Conservation restore normal Mana only, up to its current maximum; they do not create Buffer. Conservation uses actual combat spending, capped at 20 Mana.
+
+Sage adds 50 effective Knowledge once while owned, without changing base Knowledge. Intelligence then gives maximum normal Mana of **floor(1.30 × effective Knowledge)**. More capacity does not refill it. Wisdom's Sage is separate from Thane's **Sage of the Ages** specialty; Learning's former Guild-learning Sage is replaced by Prodigy.
 
 ## Warcasting
 
 **Availability:** All heroes.
 
-**Ranks:** Alternate your ordinary Hero Actions. After a Spell, your next Order this round or next gains **+10 / +20 / +30 percentage points** of efficiency on its attribute-based portions. After an Order, your next Spell within that window gains **+10% / +20% / +30%** to its Spell Power-based effect. This improves the next action; it does not itself grant an extra action.
+**Ranks:** After a successful hero combat spell, friendly stacks gain **Arcane Inspiration**: **+5% / +10% / +15% attack and retaliation damage**, ending at the start of the next combat round. Refreshing replaces the effect without stacking. It strengthens neither creature abilities nor damage over time, and grants no extra Hero Action.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Martial Channeling** | The Spell-to-Order Warcasting bonus gains an additional +10 percentage points of efficiency. |
-| Basic | **Arcane Channeling** | The Order-to-Spell Warcasting bonus gains an additional +10% to the spell's Spell Power-based part. |
-| Basic | **Spellward** | Friendly stacks receive 10% less magical damage. This is the successor to the old Resistance secondary skill. |
-| Basic | **Battle Meditation** | Once per round, after an Order-to-Spell Warcasting bonus is consumed, recover 3 Mana. |
-| Advanced | **Enchanted Command** | A friendly stack affected by an Order empowered by Warcasting gains +1 Morale until its next activation. Vanguard grants this only to its captured recipients; Second Wind grants it only to its selected stack, not the entire army. Native Morale immunity still applies. |
-| Advanced | **Combat Casting** | A hostile spell empowered by Warcasting ignores 15% of the target's Magical Damage Reduction. |
-| Advanced | **Tactical Weaving** | An armed Warcasting bonus remains available for two rounds instead of expiring at the end of the next round. |
-| Advanced | **Reactive Weave** | After an enemy hero casts a spell that affects your army, your next Order before the end of the next round receives half your normal Spell-to-Order Warcasting bonus. |
-| Expert | **Perfect Rhythm** | If the hero's last three Hero Actions alternate Spell / Order / Spell or Order / Spell / Order, the third action receives double the normal Warcasting bonus. |
-| Expert | **Master Synthesis** | The first Warcasting bonus consumed each combat is automatically treated as +50% / +50 percentage points instead of its normal value. |
+| Basic | **Spellward** | Friendly stacks take 10% less magical damage. |
+| Basic | **Arcane Valor** | Inspired friendly stacks gain +1 Morale. |
+| Basic | **Spellshock** | Enemies damaged by hero combat spells deal 10% less damage until the next round. |
+| Basic | **Battle Focus** | Inspired friendly retaliations deal an additional 15% damage. |
+| Advanced | **Arcane Bulwark** | Inspired friendly stacks take 10% less physical damage. |
+| Advanced | **Enchanted Weapons** | Inspired friendly attacks ignore 15% of enemy Defense. |
+| Advanced | **Lingering Inspiration** | Each spell preserves Inspiration’s damage bonus for one attack beyond its duration, unless used earlier. |
+| Advanced | **Arcane Reprisal** | Inspired friendly stacks reflect 10% of incoming attack damage as magical damage. |
+| Expert | **Grand Inspiration** | Arcane Inspiration grants an additional 10% attack and retaliation damage. |
+| Expert | **Arcane Supremacy** | Inspired friendly attacks ignore 20% of applicable physical and magical damage reduction. |
+
+Recipients are captured after the spell's effects, including friendly creatures that spell summons. Later arrivals wait for another spell. Successful automatic hero spells qualify; canceled, rejected or explicitly negated casts and Echo damage repetitions do not. Spellward remains passive even without inspiration. Normal Morale immunity still applies to Arcane Valor.
+
+**Lingering Inspiration:** Each spell grants one retained core charge per inspired stack. The next accepted attack strike consumes it, including a retaliation, **even while normal inspiration is active**. Normal inspiration still continues until its usual expiry. Active and retained core bonuses never double. Only an unused charge survives expiry; a stack that already spent it gains no fresh charge then. A multistrike sequence is not one retained strike. Recasting refreshes one charge without stacking. Retained inspiration includes Grand Inspiration, with none of the other perk benefits.
+
+Battle Focus adds 15 percentage points to retaliation damage while active. Enchanted Weapons ignores a percentage of Defense; Arcane Supremacy instead ignores a percentage of applicable damage reduction during inspired attacks, not hero spells. Arcane Reprisal reflects 10% of incoming attack damage **remaining after temporary shields** as mitigated magical damage. A fully absorbed hit reflects nothing; a lethal hit may still qualify. Reflection cannot recurse or grant another attack. Spellshock weakens the attacks and retaliations of enemies actually damaged by the hero's spell, not their abilities or damage over time.
+
+Halon's starting perk is **Arcane Valor**, replacing Battle Meditation. His Metamagic Adept specialty and other starting choices remain. The other five authored Spellward starts are unchanged.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)

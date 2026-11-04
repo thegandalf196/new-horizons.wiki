@@ -52,7 +52,7 @@
 | --- | --- | --- |
 | Basic | **Target Caller** | While Focus Fire! is active, friendly shooters gain an additional +5 percentage points of damage against the designated target and ignore all obstacle penalties. |
 | Basic | **Skirmisher** | A shooter may move up to half its Speed and then make a ranged attack at 75% normal damage during the same activation. |
-| Basic | **Point-Blank Shot** | Shooters may use their ranged attack against adjacent enemies without the ordinary adjacent-target ranged penalty. |
+| Basic | **Point-Blank Shot** | Shooters may use their ranged attack against adjacent enemies without the ordinary adjacent-target ranged penalty, including while Focus Fire! is active. Distant-shot damage is unchanged. |
 | Basic | **Counterfire** | Once per round, after a shooter suffers ranged creature damage, it automatically makes a ranged attack against the attacker at 50% normal damage if the attacker is a legal target. |
 | Advanced | **Armor-Piercing Shot** | Ranged attacks ignore 20% of the target's Creature Defense. |
 | Advanced | **Suppression** | The first ranged hit made by a stack during its activation reduces the target's Speed by 1 until the target's next activation. |

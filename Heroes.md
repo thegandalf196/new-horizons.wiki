@@ -67,6 +67,12 @@ The following 34 ordinary creature-specialist reworks are enabled for new 0.88.1
 
 Hero-specific replacements follow revised captured profiles; historical Dark Reclaimer heroes retain their Zombie conversion. **Intrinsic Soul Harvest counts enemy creatures killed by every actual Ghost, including Ghosts already present in an older save.** Existing saved quantities and temporary growth are not recalculated retroactively. Vidomina’s exclusive upgrade and specialty replacement still depend on her captured profile. Ordinary starting classes, Skills and spellbooks are separate from these effects.
 
+## Affected starts and specialties in 0.88.2
+
+Default Haste starting spells become **Focus Magic**, including Fafner and Cyra. Haste is excluded from current hero spell access; explicit map-authored spellbooks remain authored inventories. **Cyra, Brissa and Terek** specialize in Focus Magic instead of Haste’s Speed effect. **Zubin** specializes in Havoc Fireball and starts with Fireball, Basic Havoc Magic, Bloodrage and Pyromancer.
+
+**Nimbus** retains Learning XP scaling; his former extra-spell-count bonus is removed. **Thane’s Sage of the Ages** remains distinct from [Wisdom’s Sage](Skills-Magic#wisdom), and applies normally to Prodigy level-ups. Economic starting perks appear in the [hero roster](Hero-Roster); their [resource specialties](Skills-Adventure#estates) remain. Other unfinished ordinary hero-specialty reworks are reserved for **0.88.3**.
+
 ## Documented specialty examples
 
 Individual specialties are separate from the faction Skill shared by a town's heroes. These examples show how heroes now develop distinct strengths. A specialty that improves a Skill or perk does not automatically grant it unless explicitly stated.
@@ -79,12 +85,12 @@ Individual specialties are separate from the faction Skill shared by a town's he
 | **Inteus** | **Fervor** | Starts with The Chosen. The Chosen lasts 1 additional round, added after its nominal four-round cap. Does not multiply the granted abilities. |
 | **Daremyth** | **Fortune's Child** | +1 Luck for every five hero levels: +1 at level 5, +2 at level 10, and so on, subject to ordinary Luck limits. |
 | **Serena** | **Arcane Preparation** | With Intelligence active, begins combat with temporary Mana Buffer equal to **25% + 5% per level**, capped at 100%, of Intelligence's extra maximum Mana. Round down, with a minimum of one when positive. Unused Buffer expires after combat; it does not raise Normal Mana capacity. |
-| **Halon** | **Metamagic Adept** | **One additional Metamagic use per combat** when Metamagic is learned. This is an extra use, not an extra Skill rank. |
+| **Halon** | **Metamagic Adept** | Gain one additional Metamagic point after each manual spell resolves, within the normal twelve-point cap. Starts with [Arcane Valor](Skills-Magic#warcasting). |
 | **Rion** | **Field Physician** | Improves **Cure healing, including its fixed healing, and First Aid Tent creature healing by 5% per level**, capped at +100%. Does not add repair, resurrection or extra affliction removal. With default equipment, starts with a First Aid Tent. |
 | **Malekith** | **Warlock's Formula** | Improves **Spellcraft's Spell Power bonus to direct magical damage by 5% per level**, capped at +100% of that bonus. It does not double the whole spell or improve fixed damage, healing or duration. |
 | **Tiva** | **Swamp Seer** | Improves Learning's core XP bonus by **5% per level**, capped at +100% of that bonus. With Learning active, also gains **250 raw XP for each permanent Knowledge or Spell Power point actually received** from a Garden of Revelation, Star Axis, Library of Enlightenment or School of Magic, before ordinary Learning bonuses. Artifacts, temporary effects and level-up gains do not count. |
 | **Vidomina — historical captures** | **Dark Reclaimer** | Earlier captured rules only: after ordinary Necromancy conversions, can turn **5% per level of the remaining Skeleton-equivalent value**, capped at 100%, into Zombies at **three equivalents per Zombie**. Requires an owned Necropolis with a built Walking Dead or Zombie dwelling; no dwelling stock is spent. A complete ordinary raise is retained if the enhanced batch cannot fit. |
-| **Sanya / Geon** | **Ecumenical Scholar / Occult Scholar** | Both improve Learning's core XP bonus by **5% per level**, capped at +100% of that bonus. Sanya can teach **one additional eligible Scholar spell**; Geon can receive one. Ordinary Scholar meeting and spell restrictions still apply. |
+| **Sanya / Geon** | **Ecumenical Scholar / Occult Scholar** | Both improve Learning's core XP bonus by **5% per level**, capped at +100% of that bonus. Their former extra-spell-count bonuses are removed; [Scholar and Eagle Eye](Skills-Adventure#learning) now learn all eligible spells. |
 
 Percentage increases to a Skill's contribution are not the same as percentage increases to the final result. If Learning normally adds 10 XP, a +50% specialty improvement makes that contribution 15 XP; it does not increase the whole experience award by 50%.
 
