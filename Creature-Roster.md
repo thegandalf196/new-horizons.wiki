@@ -1,6 +1,6 @@
 # Town creature roster
 
-[Wiki home](Home) · [Creature abilities and changes](Creatures) · [Combat](Combat) · [Leadership](Progression#leadership-and-stack-capacity) · [Towns](Towns)
+[Wiki home](Home) · [Creature abilities and changes](Creatures) · [Combat](Combat) · [Command slots](Progression#command-and-army-slots) · [Towns](Towns)
 
 The **126 creatures in the nine ordinary town rosters** form 63 base/upgrade lines: **52 Core, 56 Elite and 18 Champion** creatures. Each town has seven recruitment lines. Neutral, campaign-only and other special creatures outside those lines are not listed here.
 
@@ -12,8 +12,8 @@ These are current ordinary base values, before terrain, hero, spell, Order, arti
 - **Speed** determines movement; **Initiative** determines activation order. **†** marks a legacy Speed-based Initiative default. For those creatures, Speed changes can also affect Initiative; unmarked entries have a separately defined base Initiative.
 - **Shots:** ordinary ammunition. Zero means no ordinary ranged shots; creature spells and activated abilities have their own rules.
 - **Gold and other resources:** the recruitment price **per creature**, before discounts. A dash means no additional resource is required.
-- **Growth/week:** the unscaled base recruitment pool before Citadel/Castle, horde buildings, Grail, external-dwelling, week/event and hero modifiers. Development after 0.87.1 applies a final 50% factor to newly generated recruitment supply, rounded up; see [generation and saved-stock boundaries](Progression#development-after-0871). Base and upgraded forms share **one pool**: repeating growth on both rows does not grant it twice. Academy's relevant growth building adds to Mage growth separately from this base.
-- **Leadership:** requirement per creature, applied independently in every army slot. Each ordinary upgrade retains its base form's requirement. These are base requirements; [Necromancy reduces both Skeleton forms' requirements](Progression#necromancy-and-skeletons) for an eligible hero.
+- **Growth/week:** the unscaled base recruitment pool before Citadel/Castle, horde buildings, Grail, external-dwelling, week/event and hero modifiers. Development after 0.87.1 applies a final 50% factor to newly generated recruitment supply, rounded up; see [generation and saved-stock boundaries](Progression#neutral-strength-and-recruitment-stock). Base and upgraded forms share **one pool**: repeating growth on both rows does not grant it twice. Academy's relevant growth building adds to Mage growth separately from this base.
+- **Command placement:** creature-count Leadership costs are retired. Use the Category column and the hero's unlocked slot permissions; [Assimilation and specialty exceptions](Progression#command-and-army-slots) can change placement eligibility without changing actual tier.
 - **↳** marks the upgraded form of the preceding creature. Town rows follow the actual recruitment-line order, not a hidden numerical-tier ranking.
 
 Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) · [Academy](Creature-Roster#academy) · [Inferno](Creature-Roster#inferno) · [Necropolis](Creature-Roster#necropolis) · [Dungeon](Creature-Roster#dungeon) · [Stronghold](Creature-Roster#stronghold) · [Fortress](Creature-Roster#fortress) · [Conflux](Creature-Roster#conflux).
@@ -41,22 +41,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Pikeman | 60 | — | 14 | 60 |
-| ↳ Halberdier | 75 | — | 14 | 60 |
-| Archer | 100 | — | 10 | 90 |
-| ↳ Marksman | 150 | — | 10 | 90 |
-| Griffin | 300 | — | 5 | 220 |
-| ↳ Royal Griffin | 450 | — | 5 | 220 |
-| Swordsman | 250 | — | 7 | 150 |
-| ↳ Crusader | 350 | — | 7 | 150 |
-| Monk | 400 | — | 4 | 320 |
-| ↳ Zealot | 450 | — | 4 | 320 |
-| Cavalier | 1,000 | — | 3 | 450 |
-| ↳ Champion | 1,200 | — | 3 | 450 |
-| Angel | 3,000 | 1 Gem | 1 | 650 |
-| ↳ Archangel | 5,000 | 3 Gems | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Pikeman | 60 | — | 14 |
+| ↳ Halberdier | 75 | — | 14 |
+| Archer | 100 | — | 10 |
+| ↳ Marksman | 150 | — | 10 |
+| Griffin | 300 | — | 5 |
+| ↳ Royal Griffin | 450 | — | 5 |
+| Swordsman | 250 | — | 7 |
+| ↳ Crusader | 350 | — | 7 |
+| Monk | 400 | — | 4 |
+| ↳ Zealot | 450 | — | 4 |
+| Cavalier | 1,000 | — | 3 |
+| ↳ Champion | 1,200 | — | 3 |
+| Angel | 3,000 | 1 Gem | 1 |
+| ↳ Archangel | 5,000 | 3 Gems | 1 |
 
 ## Rampart
 
@@ -81,22 +81,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Centaur | 70 | — | 14 | 60 |
-| ↳ Centaur Captain | 90 | — | 14 | 60 |
-| Dwarf | 120 | — | 8 | 90 |
-| ↳ Battle Dwarf | 150 | — | 8 | 90 |
-| Wood Elf | 200 | — | 7 | 140 |
-| ↳ Grand Elf | 225 | — | 7 | 140 |
-| Pegasus | 250 | — | 5 | 210 |
-| ↳ Silver Pegasus | 275 | — | 5 | 210 |
-| Dendroid Guard | 350 | — | 3 | 280 |
-| ↳ Dendroid Soldier | 425 | — | 3 | 280 |
-| Unicorn | 850 | — | 3 | 420 |
-| ↳ War Unicorn | 950 | — | 3 | 420 |
-| Green Dragon | 2,400 | 1 Crystal | 1 | 650 |
-| ↳ Gold Dragon | 4,000 | 2 Crystals | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Centaur | 70 | — | 14 |
+| ↳ Centaur Captain | 90 | — | 14 |
+| Dwarf | 120 | — | 8 |
+| ↳ Battle Dwarf | 150 | — | 8 |
+| Wood Elf | 200 | — | 7 |
+| ↳ Grand Elf | 225 | — | 7 |
+| Pegasus | 250 | — | 5 |
+| ↳ Silver Pegasus | 275 | — | 5 |
+| Dendroid Guard | 350 | — | 3 |
+| ↳ Dendroid Soldier | 425 | — | 3 |
+| Unicorn | 850 | — | 3 |
+| ↳ War Unicorn | 950 | — | 3 |
+| Green Dragon | 2,400 | 1 Crystal | 1 |
+| ↳ Gold Dragon | 4,000 | 2 Crystals | 1 |
 
 ## Academy
 
@@ -121,22 +121,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Cabir | 30 | — | 16 | 50 |
-| ↳ Cabir Master | 40 | — | 16 | 50 |
-| Stone Gargoyle | 130 | — | 9 | 80 |
-| ↳ Obsidian Gargoyle | 160 | — | 9 | 80 |
-| Stone Golem | 150 | — | 6 | 140 |
-| ↳ Iron Golem | 200 | — | 6 | 140 |
-| Genie | 450 | — | 4 | 240 |
-| ↳ Master Genie | 550 | — | 4 | 240 |
-| Mage | 600 | — | 3 | 300 |
-| ↳ Arch Mage | 800 | — | 3 | 300 |
-| Naga | 1,100 | — | 3 | 450 |
-| ↳ Naga Queen | 1,600 | — | 3 | 450 |
-| Giant | 2,000 | 1 Gem | 1 | 650 |
-| ↳ Titan | 5,000 | 2 Gems | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Cabir | 30 | — | 16 |
+| ↳ Cabir Master | 40 | — | 16 |
+| Stone Gargoyle | 130 | — | 9 |
+| ↳ Obsidian Gargoyle | 160 | — | 9 |
+| Stone Golem | 150 | — | 6 |
+| ↳ Iron Golem | 200 | — | 6 |
+| Genie | 450 | — | 4 |
+| ↳ Master Genie | 550 | — | 4 |
+| Mage | 600 | — | 3 |
+| ↳ Arch Mage | 800 | — | 3 |
+| Naga | 1,100 | — | 3 |
+| ↳ Naga Queen | 1,600 | — | 3 |
+| Giant | 2,000 | 1 Gem | 1 |
+| ↳ Titan | 5,000 | 2 Gems | 1 |
 
 ## Inferno
 
@@ -161,22 +161,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Imp | 50 | — | 15 | 50 |
-| ↳ Familiar | 60 | — | 15 | 50 |
-| Gog | 125 | — | 8 | 90 |
-| ↳ Magog | 175 | — | 8 | 90 |
-| Hell Hound | 200 | — | 5 | 150 |
-| ↳ Cerberus | 250 | — | 5 | 150 |
-| Demon | 250 | — | 4 | 220 |
-| ↳ Horned Demon | 270 | — | 4 | 220 |
-| Pit Fiend | 500 | — | 3 | 320 |
-| ↳ Pit Lord | 700 | — | 3 | 320 |
-| Efreeti | 900 | — | 2 | 430 |
-| ↳ Efreet Sultan | 1,100 | — | 2 | 430 |
-| Devil | 2,700 | 1 Mercury | 1 | 650 |
-| ↳ Arch Devil | 4,500 | 2 Mercury | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Imp | 50 | — | 15 |
+| ↳ Familiar | 60 | — | 15 |
+| Gog | 125 | — | 8 |
+| ↳ Magog | 175 | — | 8 |
+| Hell Hound | 200 | — | 5 |
+| ↳ Cerberus | 250 | — | 5 |
+| Demon | 250 | — | 4 |
+| ↳ Horned Demon | 270 | — | 4 |
+| Pit Fiend | 500 | — | 3 |
+| ↳ Pit Lord | 700 | — | 3 |
+| Efreeti | 900 | — | 2 |
+| ↳ Efreet Sultan | 1,100 | — | 2 |
+| Devil | 2,700 | 1 Mercury | 1 |
+| ↳ Arch Devil | 4,500 | 2 Mercury | 1 |
 
 ## Necropolis
 
@@ -201,22 +201,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Skeleton | 60 | — | 18 | 45 |
-| ↳ Skeleton Warrior | 70 | — | 18 | 45 |
-| Walking Dead | 100 | — | 8 | 80 |
-| ↳ Zombie | 125 | — | 8 | 80 |
-| Wight | 200 | — | 7 | 130 |
-| ↳ Wraith | 230 | — | 7 | 130 |
-| Vampire | 360 | — | 4 | 230 |
-| ↳ Vampire Lord | 500 | — | 4 | 230 |
-| Lich | 550 | — | 3 | 330 |
-| ↳ Power Lich | 600 | — | 3 | 330 |
-| Black Knight | 1,200 | — | 2 | 470 |
-| ↳ Dread Knight | 1,500 | — | 2 | 470 |
-| Bone Dragon | 1,800 | — | 1 | 650 |
-| ↳ Ghost Dragon | 3,000 | 1 Mercury | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Skeleton | 60 | — | 18 |
+| ↳ Skeleton Warrior | 70 | — | 18 |
+| Walking Dead | 100 | — | 8 |
+| ↳ Zombie | 125 | — | 8 |
+| Wight | 200 | — | 7 |
+| ↳ Wraith | 230 | — | 7 |
+| Vampire | 360 | — | 4 |
+| ↳ Vampire Lord | 500 | — | 4 |
+| Lich | 550 | — | 3 |
+| ↳ Power Lich | 600 | — | 3 |
+| Black Knight | 1,200 | — | 2 |
+| ↳ Dread Knight | 1,500 | — | 2 |
+| Bone Dragon | 1,800 | — | 1 |
+| ↳ Ghost Dragon | 3,000 | 1 Mercury | 1 |
 
 ## Dungeon
 
@@ -241,22 +241,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Troglodyte | 50 | — | 14 | 55 |
-| ↳ Infernal Troglodyte | 65 | — | 14 | 55 |
-| Harpy | 130 | — | 8 | 90 |
-| ↳ Harpy Hag | 170 | — | 8 | 90 |
-| Beholder | 250 | — | 7 | 140 |
-| ↳ Evil Eye | 280 | — | 7 | 140 |
-| Medusa | 300 | — | 4 | 230 |
-| ↳ Medusa Queen | 330 | — | 4 | 230 |
-| Minotaur | 500 | — | 3 | 330 |
-| ↳ Minotaur King | 575 | — | 3 | 330 |
-| Manticore | 850 | — | 2 | 430 |
-| ↳ Scorpicore | 1,050 | — | 2 | 430 |
-| Red Dragon | 2,500 | 1 Sulfur | 1 | 650 |
-| ↳ Black Dragon | 4,000 | 2 Sulfur | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Troglodyte | 50 | — | 14 |
+| ↳ Infernal Troglodyte | 65 | — | 14 |
+| Harpy | 130 | — | 8 |
+| ↳ Harpy Hag | 170 | — | 8 |
+| Beholder | 250 | — | 7 |
+| ↳ Evil Eye | 280 | — | 7 |
+| Medusa | 300 | — | 4 |
+| ↳ Medusa Queen | 330 | — | 4 |
+| Minotaur | 500 | — | 3 |
+| ↳ Minotaur King | 575 | — | 3 |
+| Manticore | 850 | — | 2 |
+| ↳ Scorpicore | 1,050 | — | 2 |
+| Red Dragon | 2,500 | 1 Sulfur | 1 |
+| ↳ Black Dragon | 4,000 | 2 Sulfur | 1 |
 
 ## Stronghold
 
@@ -281,22 +281,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Goblin | 40 | — | 15 | 50 |
-| ↳ Hobgoblin | 50 | — | 15 | 50 |
-| Wolf Rider | 100 | — | 8 | 90 |
-| ↳ Wolf Raider | 140 | — | 8 | 90 |
-| Orc | 150 | — | 7 | 140 |
-| ↳ Orc Chieftain | 165 | — | 7 | 140 |
-| Ogre | 300 | — | 4 | 250 |
-| ↳ Ogre Mage | 400 | — | 4 | 250 |
-| Roc | 600 | — | 3 | 300 |
-| ↳ Thunderbird | 700 | — | 3 | 300 |
-| Cyclops | 750 | — | 2 | 450 |
-| ↳ Cyclops King | 1,100 | — | 2 | 450 |
-| Behemoth | 1,500 | — | 1 | 650 |
-| ↳ Ancient Behemoth | 3,000 | 1 Crystal | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Goblin | 40 | — | 15 |
+| ↳ Hobgoblin | 50 | — | 15 |
+| Wolf Rider | 100 | — | 8 |
+| ↳ Wolf Raider | 140 | — | 8 |
+| Orc | 150 | — | 7 |
+| ↳ Orc Chieftain | 165 | — | 7 |
+| Ogre | 300 | — | 4 |
+| ↳ Ogre Mage | 400 | — | 4 |
+| Roc | 600 | — | 3 |
+| ↳ Thunderbird | 700 | — | 3 |
+| Cyclops | 750 | — | 2 |
+| ↳ Cyclops King | 1,100 | — | 2 |
+| Behemoth | 1,500 | — | 1 |
+| ↳ Ancient Behemoth | 3,000 | 1 Crystal | 1 |
 
 ## Fortress
 
@@ -321,22 +321,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Gnoll | 50 | — | 14 | 55 |
-| ↳ Gnoll Marauder | 70 | — | 14 | 55 |
-| Lizardman | 110 | — | 9 | 90 |
-| ↳ Lizard Warrior | 140 | — | 9 | 90 |
-| Serpent Fly | 220 | — | 8 | 140 |
-| ↳ Dragon Fly | 240 | — | 8 | 140 |
-| Basilisk | 325 | — | 4 | 230 |
-| ↳ Greater Basilisk | 400 | — | 4 | 230 |
-| Gorgon | 525 | — | 3 | 340 |
-| ↳ Mighty Gorgon | 600 | — | 3 | 340 |
-| Wyvern | 800 | — | 2 | 430 |
-| ↳ Wyvern Monarch | 1,100 | — | 2 | 430 |
-| Hydra | 2,200 | — | 1 | 650 |
-| ↳ Chaos Hydra | 3,500 | 1 Sulfur | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Gnoll | 50 | — | 14 |
+| ↳ Gnoll Marauder | 70 | — | 14 |
+| Lizardman | 110 | — | 9 |
+| ↳ Lizard Warrior | 140 | — | 9 |
+| Serpent Fly | 220 | — | 8 |
+| ↳ Dragon Fly | 240 | — | 8 |
+| Basilisk | 325 | — | 4 |
+| ↳ Greater Basilisk | 400 | — | 4 |
+| Gorgon | 525 | — | 3 |
+| ↳ Mighty Gorgon | 600 | — | 3 |
+| Wyvern | 800 | — | 2 |
+| ↳ Wyvern Monarch | 1,100 | — | 2 |
+| Hydra | 2,200 | — | 1 |
+| ↳ Chaos Hydra | 3,500 | 1 Sulfur | 1 |
 
 ## Conflux
 
@@ -361,22 +361,22 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 
 ### Recruitment
 
-| Creature | Gold | Other resources | Growth/week | Leadership |
-| --- | --- | --- | --- | --- |
-| Pixie | 25 | — | 14 | 45 |
-| ↳ Sprite | 30 | — | 14 | 45 |
-| Air Elemental | 550 | — | 4 | 250 |
-| ↳ Storm Elemental | 750 | — | 4 | 250 |
-| Water Elemental | 550 | — | 4 | 250 |
-| ↳ Ice Elemental | 750 | — | 4 | 250 |
-| Fire Elemental | 550 | — | 4 | 250 |
-| ↳ Energy Elemental | 750 | — | 4 | 250 |
-| Earth Elemental | 550 | — | 4 | 250 |
-| ↳ Magma Elemental | 750 | — | 4 | 250 |
-| Wisp | 160 | — | 8 | 140 |
-| ↳ Greater Wisp | 240 | — | 8 | 140 |
-| Firebird | 1,500 | — | 1 | 650 |
-| ↳ Phoenix | 2,000 | 1 Mercury | 1 | 650 |
+| Creature | Gold | Other resources | Growth/week |
+| --- | --- | --- | --- |
+| Pixie | 25 | — | 14 |
+| ↳ Sprite | 30 | — | 14 |
+| Air Elemental | 550 | — | 4 |
+| ↳ Storm Elemental | 750 | — | 4 |
+| Water Elemental | 550 | — | 4 |
+| ↳ Ice Elemental | 750 | — | 4 |
+| Fire Elemental | 550 | — | 4 |
+| ↳ Energy Elemental | 750 | — | 4 |
+| Earth Elemental | 550 | — | 4 |
+| ↳ Magma Elemental | 750 | — | 4 |
+| Wisp | 160 | — | 8 |
+| ↳ Greater Wisp | 240 | — | 8 |
+| Firebird | 1,500 | — | 1 |
+| ↳ Phoenix | 2,000 | 1 Mercury | 1 |
 
 ## Recruitment-line notes
 

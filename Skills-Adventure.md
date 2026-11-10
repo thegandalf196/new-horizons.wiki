@@ -25,7 +25,7 @@
 
 **Availability:** All heroes.
 
-**Ranks:** Eligible neutral stacks may offer to join if their Army Value is no more than **25% / 50% / 75%** of your current army's value. Joining normally costs their ordinary recruitment Gold; army-slot and Leadership limits still apply.
+**Ranks:** Eligible neutral stacks may offer to join if their Army Value is no more than **25% / 50% / 75%** of your current army's value. Joining normally costs their ordinary recruitment Gold; unlocked Command slots and tier permissions still apply.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ Active economic holders are owned map heroes, including garrisoned heroes; taver
 
 **Architect** requires a qualifying visiting or garrison holder in an owned town. Charge **ceil(ordinary cost × 0.80)** for Gold, Wood and Ore only, preserving zero costs and all precious-resource costs. Two holders do not double the discount. Ordinary building requirements and daily limits remain.
 
-At week start, **Mercenary Company** grants each owned mine Rogues equal to its active holders' current levels, adding their contributions. Merge with Rogues or use a free garrison slot; when all seven slots are occupied without Rogues, undelivered guards wait in reserve instead of replacing troops. Native mine-garrison collection and hero Leadership limits remain. Pending entitlement clears on ownership loss; recapture does not create a second grant for that mine in the same week.
+At week start, **Mercenary Company** grants each owned mine Rogues equal to its active holders' current levels, adding their contributions. Merge with Rogues or use a free garrison slot; when all seven slots are occupied without Rogues, undelivered guards wait in reserve instead of replacing troops. Native mine-garrison collection and hero Command-slot permissions remain. Pending entitlement clears on ownership loss; recapture does not create a second grant for that mine in the same week.
 
 **Banking** pays each holder from the same pre-income Gold treasury snapshot: **floor(treasury / 100)**, capped at 1,000 Gold per holder, without compounding the holders' awards. Prosperity and Alchemist add daily resources independently of retained hero specialties. Saurug, Sephinroth, Rissa, Calid and Grindan start with **Prosperity** in place of Prospector; their existing resource specialties and other starting choices remain.
 
@@ -104,7 +104,7 @@ Seasoned Adventurer improves only permanent primary Attribute rewards from train
 
 **Ranks:** Your army gains **+1 / +2 / +3 Luck** in total.
 
-Hero Luck checks the original action once. Mirrors and reflections follow that result rather than earning fresh rolls or Mana refunds; later damage from the same spell keeps its original result. Nonpositive hero Luck cannot trigger these hero perks. Heroic Spirit uses positive Morale instead, as described under Discipline.
+Hero Luck checks the original action once. Mirrors and reflections follow that result rather than earning fresh rolls or Mana refunds; later damage from the same spell keeps its original result. Nonpositive hero Luck cannot trigger these hero perks. Heroic Spirit uses positive Morale instead, as described under [Leadership](Skills-Martial#leadership).
 
 | Tier | Perk | Effect |
 | --- | --- | --- |

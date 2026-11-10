@@ -33,4 +33,6 @@ Academy's former Alchemist class is named **Battle Mage**. Stronghold's former B
 
 **Halon is a Battle Mage and Thane is a Wizard.** The [hero roster](Hero-Roster#academy) places them with their current classes, rather than leaving them in their old class groups.
 
-Might classes can develop Command, while Magic classes can develop Wisdom. Neither that eligibility nor a class name adds an unlisted Skill to a hero's [authored ordinary start](Hero-Roster). Hero Attack and Defense do not automatically add to creature Attack and Defense; see [Hero attributes](Progression#hero-attributes).
+Might classes can develop Warfare, while Magic classes can develop Wisdom. Neither that eligibility nor a class name adds an unlisted Skill to a hero's [authored ordinary start](Hero-Roster). Hero Attack and Defense do not automatically add to creature Attack and Defense; see [Hero attributes](Progression#hero-attributes).
+
+Both kinds can learn Authority. All start with 1 base Command; Might classes gain another every three levels and Magic classes every four, measured after level 1. See [Command progression](Progression#command-and-army-slots).

@@ -2,13 +2,13 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-The current roster contains **31 Skills and 310 perk alternatives**. Each Skill has four Basic, four Advanced and two Expert alternatives. A fully developed Skill has one chosen perk from each tier.
+The current roster contains **32 Skills and 320 perk alternatives**. Each Skill has four Basic, four Advanced and two Expert alternatives. A fully developed Skill has one chosen perk from each tier.
 
 See [Hero progression](Progression#skills-and-perk-tiers) for the eight-Skill capacity, alternating advancement, external teachers and class-weighted offers. All rank bonuses and individual perk effects appear once in the chapter pages below.
 
 ### Martial Skills
 
-[Offense](Skills-Martial#offense) · [Armorer](Skills-Martial#armorer) · [Archery](Skills-Martial#archery) · [Battlecraft](Skills-Martial#battlecraft) · [War Machines](Skills-Martial#war-machines) · [Discipline](Skills-Martial#discipline) · [Recruitment](Skills-Martial#recruitment) · [Command](Skills-Martial#command)
+[Offense](Skills-Martial#offense) · [Armorer](Skills-Martial#armorer) · [Archery](Skills-Martial#archery) · [Battlecraft](Skills-Martial#battlecraft) · [War Machines](Skills-Martial#war-machines) · [Leadership](Skills-Martial#leadership) · [Recruitment](Skills-Martial#recruitment) · [Warfare](Skills-Martial#warfare) · [Authority](Skills-Martial#authority)
 
 ### Magic Skills
 
@@ -20,7 +20,7 @@ See [Hero progression](Progression#skills-and-perk-tiers) for the eight-Skill ca
 
 ### Faction Skills
 
-[Divine Mandate](Skills-Faction#divine-mandate) · [Sylvan Tactics](Skills-Faction#sylvan-tactics) · [Metamagic](Skills-Faction#metamagic) · [Shroud of Nighon](Skills-Faction#shroud-of-nighon) · [Demonic Gating](Skills-Faction#demonic-gating) · [Necromancy](Skills-Faction#necromancy) · [Bloodrage](Skills-Faction#bloodrage) · [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire) · [Elemental Rebirth](Skills-Faction#elemental-rebirth)
+[Divine Mandate](Skills-Faction#divine-mandate) · [Sylvan Tactics](Skills-Faction#sylvan-tactics) · [Metamagic](Skills-Faction#metamagic) · [Shroud of Nighon](Skills-Faction#shroud-of-nighon) · [Demonic Gating](Skills-Faction#demonic-gating) · [Necromancy](Skills-Faction#necromancy) · [Bloodrage](Skills-Faction#bloodrage) · [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire) · [Elemental Attunement](Skills-Faction#elemental-attunement)
 
 ## Reading the Skill tables
 

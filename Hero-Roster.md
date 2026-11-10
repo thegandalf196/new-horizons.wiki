@@ -10,6 +10,8 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 
 ## Castle
 
+**Generated default Castle armies:** Griffin rows become Swordsmen and Royal Griffin rows become Crusaders, retaining the original count ranges and selection chances. A hero whose resolved creature specialty covers the Griffin line keeps that line. Scenario-authored armies and troops already present are not rewritten.
+
 | Hero | Class | Starting Skills | Starting perk |
 | --- | --- | --- | --- |
 | **Orrin** | Knight | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Archery](Skills-Martial#archery) | Target Caller ([Archery](Skills-Martial#archery)) |
@@ -143,11 +145,11 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Jabarkas** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Archery](Skills-Martial#archery) | Target Caller ([Archery](Skills-Martial#archery)) |
 | **Shiva** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
 | **Gretchin** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Logistics](Skills-Adventure#logistics) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
-| **Krellion** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Discipline](Skills-Martial#discipline) | Steadfast ([Discipline](Skills-Martial#discipline)) |
+| **Krellion** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Leadership](Skills-Martial#leadership) | Steadfast ([Leadership](Skills-Martial#leadership)) |
 | **Crag Hack** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Offense](Skills-Martial#offense) | Shock Assault ([Offense](Skills-Martial#offense)) |
 | **Tyraxor** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Battlecraft](Skills-Martial#battlecraft) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
 | **Gird** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Spellcraft](Skills-Magic#spellcraft) | Arcane Focus ([Spellcraft](Skills-Magic#spellcraft)) |
-| **Vey** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Discipline](Skills-Martial#discipline) | Inspirational Leader ([Discipline](Skills-Martial#discipline)) |
+| **Vey** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Leadership](Skills-Martial#leadership) | Inspirational Leader ([Leadership](Skills-Martial#leadership)) |
 | **Dessa** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Logistics](Skills-Adventure#logistics) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
 | **Terek** | Shaman | Basic [Battlecraft](Skills-Martial#battlecraft); Basic [Bloodrage](Skills-Faction#bloodrage) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
 | **Zubin** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
@@ -160,7 +162,7 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | Hero | Class | Starting Skills | Starting perk |
 | --- | --- | --- | --- |
 | **Bron** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Armorer](Skills-Martial#armorer) | Countercharge ([Armorer](Skills-Martial#armorer)) |
-| **Drakon** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Discipline](Skills-Martial#discipline) | Steadfast ([Discipline](Skills-Martial#discipline)) |
+| **Drakon** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Leadership](Skills-Martial#leadership) | Steadfast ([Leadership](Skills-Martial#leadership)) |
 | **Wystan** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Archery](Skills-Martial#archery) | Target Caller ([Archery](Skills-Martial#archery)) |
 | **Tazar** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Armorer](Skills-Martial#armorer) | Pavise ([Armorer](Skills-Martial#armorer)) |
 | **Alkin** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
@@ -180,21 +182,21 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 
 | Hero | Class | Starting Skills | Starting perk |
 | --- | --- | --- | --- |
-| **Pasis** | Planeswalker | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
-| **Thunar** | Planeswalker | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Armorer](Skills-Martial#armorer) | Pavise ([Armorer](Skills-Martial#armorer)) |
-| **Ignissa** | Planeswalker | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Offense](Skills-Martial#offense) | Shock Assault ([Offense](Skills-Martial#offense)) |
-| **Lacus** | Planeswalker | Advanced [Battlecraft](Skills-Martial#battlecraft); Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
-| **Monere** | Planeswalker | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
-| **Erdamon** | Planeswalker | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Armorer](Skills-Martial#armorer) | Countercharge ([Armorer](Skills-Martial#armorer)) |
-| **Fiur** | Planeswalker | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
-| **Kalt** | Planeswalker | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Discipline](Skills-Martial#discipline) | Steadfast ([Discipline](Skills-Martial#discipline)) |
-| **Luna** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
-| **Brissa** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Nature Magic](Skills-Magic#nature-magic) | Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
-| **Ciele** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Stormcaller ([Havoc Magic](Skills-Magic#havoc-magic)) |
-| **Labetha** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Nature Magic](Skills-Magic#nature-magic) | Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
-| **Inteus** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
-| **Aenain** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Nature Magic](Skills-Magic#nature-magic) | Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
-| **Gelare** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Estates](Skills-Adventure#estates) | Merchant Prince ([Estates](Skills-Adventure#estates)) |
-| **Grindan** | Elementalist | Basic [Elemental Rebirth](Skills-Faction#elemental-rebirth); Basic [Estates](Skills-Adventure#estates) | Prosperity ([Estates](Skills-Adventure#estates)) |
+| **Pasis** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
+| **Thunar** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Armorer](Skills-Martial#armorer) | Pavise ([Armorer](Skills-Martial#armorer)) |
+| **Ignissa** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Shock Assault ([Offense](Skills-Martial#offense)) |
+| **Lacus** | Planeswalker | Advanced [Battlecraft](Skills-Martial#battlecraft); Basic [Elemental Attunement](Skills-Faction#elemental-attunement) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
+| **Monere** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
+| **Erdamon** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Armorer](Skills-Martial#armorer) | Countercharge ([Armorer](Skills-Martial#armorer)) |
+| **Fiur** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
+| **Kalt** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Leadership](Skills-Martial#leadership) | Steadfast ([Leadership](Skills-Martial#leadership)) |
+| **Luna** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
+| **Brissa** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Nature Magic](Skills-Magic#nature-magic) | Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
+| **Ciele** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Stormcaller ([Havoc Magic](Skills-Magic#havoc-magic)) |
+| **Labetha** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Nature Magic](Skills-Magic#nature-magic) | Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
+| **Inteus** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
+| **Aenain** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Nature Magic](Skills-Magic#nature-magic) | Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
+| **Gelare** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Merchant Prince ([Estates](Skills-Adventure#estates)) |
+| **Grindan** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Prosperity ([Estates](Skills-Adventure#estates)) |
 
 Class-base starting attributes and fixed growth are listed in [Classes](Classes). A starting perk is a separate choice from its parent Skill rank; it does not imply that all alternatives from that tier are learned.

@@ -4,7 +4,11 @@
 
 ## Hero actions and creature activations
 
-A hero normally has **one Hero Action each combat round**, spent on either a Spell or an Order. Orders cost no Mana. Particular perks and faction abilities can grant additional opportunities with their own restrictions. See the [Order reference](Orders), [spellcasting rules](Spells#learning-and-casting) and [faction Skills](Skills-Faction).
+A hero normally has **one Hero Action each combat round**, spent on either a Spell or an Order. Orders cost no Mana. Command is unspent; Warfare and Heroic Spirit grant no extra Hero Action. Automatic faction spells retain their own rules. See the [Order reference](Orders), [spellcasting rules](Spells#learning-and-casting) and [faction Skills](Skills-Faction).
+
+## Quick combat AI
+
+**Settings → Battle → Quick combat AI → Fast / Full** selects the search used for human Quick Combat and AI-versus-AI auto-resolved battles. **Fast** is the default introduced in 0.89.1; reduced search can change actions and casualties. **Full** uses the reference search and may take longer. Manual battles and visible Autofight retain their ordinary controller choices. This is not a universal speedup guarantee.
 
 ## Speed and Initiative
 

@@ -111,13 +111,11 @@ Choose an empty legal deployment position. Arrivals use normal control and their
 
 ## Necromancy
 
-**Development after 0.87.1:** Grave Knowledge restores **35%**, Soul Harvester is renamed **Soul Drinker** and restores at most **30 Mana** per battle, and Bone Collector adds **25%** fresh raising. The table below uses these development values. The published 0.87.1 profile used 50% recovery, the Soul Harvester name with a 50-Mana cap, and +50% fresh raising; saved profiles retain their captured effects.
-
 **Availability:** Necropolis heroes only.
 
 **Ranks:** After victory, raise Skeletons equal to **10% / 20% / 30%** of eligible living enemy casualties, rounded down. Ordinary physical and magical casualties count; destroyed or invalid remains, summons and clones do not. Raising does not use a Hero Action.
 
-Necromancy also reduces the Leadership required by both Skeleton forms by **50% / 60% / 70%**. See [Skeleton capacity and rounding](Progression#necromancy-and-skeletons), including Lord of the Dead's replacement discount.
+Necromancy no longer discounts a numerical creature Leadership requirement. Raised troops use the same unlocked, tier-permitted [Command slots](Progression#command-and-army-slots) as other recruits.
 
 Choose **one perk from each tier**. The pool contains **four Basic, four Advanced and two Expert alternatives**.
 
@@ -132,11 +130,11 @@ Choose **one perk from each tier**. The pool contains **four Basic, four Advance
 | Advanced | **Graveplate** | Skeletons and Skeleton Warriors commanded by this hero take 20% less physical damage. |
 | Advanced | **Dead Man's Luck** | Skeletons and Skeleton Warriors commanded by this hero gain +3 Luck, subject to the normal Luck limit. |
 | Expert | **Tomb Guard** | Skeletons and Skeleton Warriors commanded by this hero strike twice when making a normal melee attack. Retaliations are unchanged. Multiple Double Strike effects do not add more strikes. |
-| Expert | **Lord of the Dead** | Skeletons and Skeleton Warriors commanded by this hero require 90% less Leadership. This replaces Necromancy's rank-based reduction; round the discounted requirement up to a whole point, minimum 1. |
+| Expert | **Lord of the Dead** | Your Skeletons and Skeleton Warriors gain +25% maximum HP. It grants no creatures, healing, Command or additional slots. |
 
 Grave Knowledge returns the original Skeleton or Skeleton Warrior form; Bone and Steel does not upgrade recovered Skeletons. Its recovery is separate from fresh raising and grants no Soul Drinker Mana.
 
-These perks no longer raise Zombies, Wights or Bone Dragons. New Vidomina captures instead use the [exclusive Ghost upgrade](Heroes#creature-specialties-in-development-after-0871); her historical Dark Reclaimer captures retain their independent Zombie conversion. Older saved games retain their original Necromancy rules and perk effects.
+These perks no longer raise Zombies, Wights or Bone Dragons. New Vidomina captures instead use the [exclusive Ghost upgrade](Heroes#creature-specialties); her historical Dark Reclaimer captures retain their independent Zombie conversion. Older games must be continued with their matching version; 0.89.2 does not convert them.
 
 ## Bloodrage
 
@@ -176,23 +174,29 @@ These perks no longer raise Zombies, Wights or Bone Dragons. New Vidomina captur
 | Expert | **Immovable** | While Defending, the first physical creature attack against each Bulwark stack each round deals an additional 25% less final damage. |
 | Expert | **Vengeful Mire** | Increase Bulwark's melee damage-reflection percentage by +25 percentage points, to a maximum of 75%. |
 
-## Elemental Rebirth
+## Elemental Attunement
 
 **Availability:** Conflux heroes only.
 
-**Ranks:** When an eligible non-summoned allied stack is destroyed, summon a random Elite Elemental at its position with **25% / 40% / 50%** of the destroyed stack's maximum total HP.
+Successfully casting a Fire-, Water-, Air- or Earth-tagged **hero spell** Attunes the matching Elemental family for the rest of combat. The families are Fire/Energy, Water/Ice, Air/Storm and Earth/Magma. Firebirds and Phoenixes qualify after **any** element is activated, once rather than once per element. These tags are separate from the six spell schools; an untagged spell does not activate Attunement. Beneficial and control spells can qualify without dealing damage. Creature spells, automatic secondary casts and Echo do not activate it.
+
+**Ranks:** Attuned creatures deal **+20% / +30% / +40% attack and retaliation damage**. Repeating an element does not stack the bonus or refill retaliation; eligible later arrivals inherit the active element. The Skill creates no death-replacement creatures or extra activations.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Elemental Attunement** | A reborn Elemental that matches the current battlefield terrain receives +20% total HP. |
-| Basic | **Swift Rebirth** | A newly reborn Elemental is inserted into the current Initiative cycle immediately after the current creature activation, but cannot receive more than one activation in the round. |
-| Basic | **Elemental Conduit** | Your hero deals +15% spell damage per living friendly Reborn stack, including Rebirth Chain summons. |
-| Basic | **Primal Burst** | When a reborn Elemental appears, adjacent enemies suffer elemental damage equal to 10% of the reborn stack's total HP, divided evenly among them. |
-| Advanced | **Greater Essence** | Elemental Rebirth creates an additional +15 percentage points of the destroyed stack's maximum HP. |
-| Advanced | **Elemental Cataclysm** | Destroyed Reborn stacks split magical damage equal to 20% of their maximum total HP evenly among adjacent enemies. |
-| Advanced | **Adaptive Element** | Instead of a fully random Elemental, Rebirth selects from Elemental types appropriate to the current battlefield terrain. |
-| Advanced | **Rebirth Chain** | Once per combat, when a reborn Elemental is destroyed, summon a second random Elite Elemental with 25% of that reborn stack's original HP. This second Elemental cannot trigger Rebirth. |
-| Expert | **Perfect Convergence** | Every Rebirth uses the primary Elemental type associated with the current battlefield terrain by the Elemental Convergence terrain mapping instead of a random Elemental. |
-| Expert | **Phoenix Spark** | Once per combat, the first eligible original friendly Champion destroyed produces a temporary Phoenix instead of an Elite Elemental, with 25% of its battle-start maximum total HP. This replaces normal Rebirth and Greater Essence scaling. The use is spent even if placement fails. Elemental Cataclysm, Primal Burst, Elemental Conduit and Swift Rebirth still apply; terrain-matching bonuses, Rebirth Chain and recursive Rebirth do not. The Phoenix's own rebirth ability remains separate. |
+| Basic | **Magma Weapons** | Attuned creatures deal an additional +20 percentage points of melee attack and retaliation damage. |
+| Basic | **Storm Bolts** | Attuned creatures deal an additional +20 percentage points of ranged attack damage. |
+| Basic | **Elemental Conduit** | Your hero's damaging spells deal 15% more damage. |
+| Basic | **Water Veil** | Attuned creatures take 20% less magical damage from spells. |
+| Advanced | **Greater Essence** | Your Elementals, Firebirds and Phoenixes gain 25% maximum HP. |
+| Advanced | **Stonebound Magic** | All friendly creatures take 0.25% less physical damage per point of your hero's final Spell Power, capped at 15%. |
+| Advanced | **Primal Vigilance** | Attuned creatures gain one additional retaliation per round. |
+| Advanced | **Elemental Cataclysm** | Your hero's elemental area-damage spells deal 25% more damage. |
+| Expert | **Primordial Host** | Your Elementals, Firebirds and Phoenixes deal +15% direct creature-attack and retaliation damage. |
+| Expert | **Perfect Convergence** | Increase your hero's actual Spell Power by 25%. |
+
+Magma Weapons and Storm Bolts add to rank damage: at Expert, the matching attack type gains +60% in total. Water Veil is spell-damage protection, not a resistance chance. Greater Essence and Primordial Host work without Attunement. **Primordial Host is now +15% direct creature-attack damage**, replacing its former Leadership discount; it does not grant Assimilation to Firebirds or Phoenixes. Its qualifying families are the four Elemental lines and those two birds, not Wisps or every non-living creature.
+
+Stonebound Magic uses final hero Spell Power: 20 gives 5% physical reduction; 60 reaches the 15% cap. It combines multiplicatively with independent protection. Primal Vigilance adds one ordinary retaliation without restoring already spent opportunities. Elemental Cataclysm requires an elemental **area-damage** spell; chains or multiple targets alone do not qualify. Conduit and Cataclysm add to +40% where both apply. Perfect Convergence raises actual Spell Power once, so ordinary Spell Power calculations, including Stonebound Magic, see the increase.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)

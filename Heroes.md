@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-Specialties follow the hero's captured rules. The Chosen specialties for Inteus and Loynis use their revised profiles; older saves can retain earlier identities. The section below identifies the additional development changes after 0.87.1.
+These are the current new-game specialties. The 32-entry revision introduced in 0.89 includes 25 mechanical changes, six reaffirmed effects and Erdamon's rename; the table below also retains Wystan and Dace. **0.89.2 requires a new game**, including when upgrading from 0.89.1. Historical descriptions below are reference notes, not a promise that older saves load in this version.
 
 Find every standard hero's starting Skills and perk in the [144-hero roster](Hero-Roster), and compare all 18 classes' base attributes and growth in [Classes](Classes). Selected individual specialties are described below.
 
@@ -10,46 +10,46 @@ Find every standard hero's starting Skills and perk in the [144-hero roster](Her
 
 **Halon is a Battle Mage; Thane is a Wizard.** Academy uses the original Tower faction slot. Class progression and individual specialties are distinct from the [faction Skill](Skills-Faction) shared by the town's heroes.
 
-## Creature specialties in development after 0.87.1
+## Creature specialties
 
-The following 34 ordinary creature-specialist reworks are enabled for new 0.88.1 profiles. They are separate from the selected bespoke specialties below and do not complete the wider proposed roster. Historical profiles keep their captured specialties; selected artwork remains provisional.
+These 34 ordinary creature-specialist entries are distinct from the bespoke specialties below. A creature specialty's family also receives a placement exception: that hero may place the family and its upgrades in any unlocked Command slot. This does not change the creatures' actual tier; slot-based training follows the occupied slot. Selected artwork remains provisional.
 
 | Hero | Specialty | New-profile effect |
 | --- | --- | --- |
-| **Valeska** | **Close-Quarters Drill** | Archers and Marksmen deal full ordinary melee damage. Adjacent enemies still prevent ordinary shooting. |
+| **Valeska** | **Relentless Barrage** | Archers and Marksmen repeat their normal ranged attack sequence at 50% damage if that sequence kills at least one enemy creature. The repeat uses the same legal target and normal ammunition, never retargets, and cannot trigger another repeat. |
 | **Wystan** | **Marsh Sharpshooter** | Lizardmen and Lizard Warriors ignore the ordinary long-range shooting penalty. Wall penalties and adjacent-enemy shooting restrictions still apply. |
 | **Dace** | **Unbroken Challenge** | Minotaurs and Minotaur Kings deal +25% final damage with ordinary physical melee retaliation. This grants no additional retaliation and does not strengthen pre-emptive or collateral attacks. |
-| **Thunar** | **Earthshaper** | Earth and Magma Elementals gain +3 additional Defense when they Defend, until their next activation. Other Defend effects retain their ordinary rules. |
-| **Erdamon** | **Stonecaller** | Earth and Magma Elementals gain +20% base maximum HP, including legally summoned or Rebirth-created stacks. This grants no creatures, healing or refill. |
+| **Thunar** | **Stonecaller** | Earth and Magma Elementals become shooters with 12 shots and no melee penalty. Ordinary distance, wall and blocked-shooting rules remain. |
+| **Erdamon** | **Earthshaper** | Earth and Magma Elementals gain +20% base maximum HP, including independently and legally summoned stacks. This grants no creatures, healing or refill. |
 | **Clancy** | **Unicorn Sanctuary** | Unicorns and War Unicorns add 10 percentage points to their native adjacent spell-resistance aura. Multiple aura sources still use the strongest aura; total resistance still caps at 75%. |
 | **Shakti** | **Massed Spears** | Troglodytes and Infernal Troglodytes deal +20% final primary melee damage when their current creature count exceeds the victim's. No bonus is granted at equal counts. |
-| **Fiona** | **Pack Pursuit** | Hell Hounds and Cerberi deal +20% final primary melee damage while another friendly ordinary stack is adjacent to the victim. Other Cerberus victims receive no premium. |
-| **Vokial** | **Blood Scent** | Vampires and Vampire Lords deal +20% final primary melee damage to living targets whose current top creature is wounded. Casualties alone and nonliving targets do not qualify; native life drain is unchanged. |
-| **Ryland** | **Living Bastion** | Stacks adjacent to a Dendroid Guard or Dendroid Soldier from the same army gain +3 physical Defense. Multiple sources do not stack. Mind control does not transfer this passive aura's army affiliation. |
-| **Charna** | **Chilling Presence** | Stacks adjacent to opposing-army Wights or Wraiths deal 10% less melee attack damage. Multiple sources do not stack. Mind control does not transfer this passive aura's army affiliation. |
-| **Galthran** | **Bone Formation** | Skeletons and Skeleton Warriors gain +3 physical Defense while adjacent to a different native-undead stack from the same army. Multiple neighbors do not stack. Mind control does not transfer passive army affiliation. |
+| **Fiona** | **Pack Pursuit** | Hell Hounds and Cerberi gain +5 Speed. |
+| **Vokial** | **Blood Scent** | Vampires and Vampire Lords gain final primary melee damage equal to the living target's percentage of creatures lost from its battle-start native count, capped at +100%. Wounds alone do not qualify; restoration lowers the deficit and native life drain is unchanged. |
+| **Ryland** | **Treantmoot** | Friendly stacks other than Dendroid Guards and Dendroid Soldiers cannot be deliberately targeted by enemy creature attacks while adjacent to a same-army Dendroid. Multiple sources do not stack; mind control does not transfer this aura's army affiliation. Ordinary retaliation and collateral still apply; this does not protect against hero spells. |
+| **Charna** | **Chilling Presence** | Stacks adjacent to opposing-army Wights or Wraiths deal 10% less melee attack damage and suffer -1 Morale and -1 Luck. Multiple sources do not stack; mind control does not transfer this aura's army affiliation. |
+| **Galthran** | **Bone Formation** | Skeletons and Skeleton Warriors gain +1 physical Defense per complete 10 creatures up to 100, +1 per complete additional 20 up to 300, then +1 per complete additional 50. This uses their current stack count. |
 | **Piquedram** | **Stone Sentinel** | Gargoyles and Obsidian Gargoyles gain 20% physical ranged protection during ordinary Defend, until their next activation. This passive protection follows their original army and retains ordinary protection caps and penetration. |
-| **Vey** | **Ogre Warcaller** | Stacks adjacent to same-army Ogres or Ogre Magi gain +10% ordinary melee damage. Multiple sources do not stack; shooting and spell damage are unchanged. Mind control does not transfer the passive aura's army affiliation. |
-| **Lacus** | **Undertow** | Water and Ice Elementals deal +25% final ordinary retaliation damage while adjacent to another friendly ordinary stack. This grants no extra retaliation or pre-emptive damage. |
-| **Broghild** | **Wyvern's Prey** | Wyverns and Wyvern Monarchs deal +20% final primary melee damage against victims adjacent to none of their own ordinary allies. Collateral and pre-emptive damage are unchanged. |
-| **Gretchin** | **Mob Pressure** | Goblins and Hobgoblins deal +20% final primary melee damage when another friendly Goblin or Hobgoblin stack is adjacent to the victim. Multiple neighbors do not stack. |
-| **Aeris** | **Wingbeat** | Damaging primary physical melee hits by Pegasi and Silver Pegasi reduce the victim's Initiative by 15% until its next activation. Ordinary retaliation qualifies; pre-emptive and collateral hits do not. Repeated hits refresh one strongest effect. Cure and Dispel do not remove it. |
-| **Theodorus** | **Measured Volley** | Damaging primary ordinary Mage and Arch Mage physical shots reduce the victim's existing magical damage reduction by 20% relatively until its next activation. Zero reduction remains zero and spell immunity remains intact. Repeated shots refresh one strongest effect. Cure and Dispel do not remove it. |
+| **Vey** | **Archshaman** | Ogre Magi can cast Berserk and Misfortune at Advanced mastery using their existing creature power and three shared spellcasting charges. Ordinary Ogres do not gain these spells. |
+| **Lacus** | **Undertow** | Water and Ice Elementals gain +1 Creature Defense whenever an ordinary creature strike hits them, including zero damage and retaliation. The bonus accumulates for this combat. |
+| **Broghild** | **Wyvern's Prey** | Wyverns gain native Wyvern Monarch Poison. Monarchs use twice the ordinary poison potency: initial 20%, +20 percentage points per activation, capped at 60%, with the normal duration, 30% chance and minimum 1 HP. Monarch poison is shown in red. |
+| **Gretchin** | **Goblin Frenzy** | Each Goblin and Hobgoblin stack deals +50% final damage with its first ordinary attack or retaliation strike in combat. This bonus is consumed once and does not rearm after resurrection. |
+| **Aeris** | **Perfect Mount** | Pegasi and Silver Pegasi are immune to all magical damage. Non-damaging magical effects remain applicable unless another ability prevents them. |
+| **Theodorus** | **Nullifying Shot** | Each successful ranged attack by Magi has a 20% chance to dispel every positive temporary magical effect from its target; Arch Magi have a 40% chance. |
 | **Pasis** | **Prismatic Screen** | Ordinary creature stacks adjacent to same-army Wisps or Greater Wisps take 15% less direct magical damage through the ordinary magical-protection rules. Multiple screens do not stack. Mind control does not transfer this passive aura's army affiliation. |
-| **Korbac** | **Evasive Flight** | Serpent Flies and Dragon Flies gain 20% physical protection against ordinary melee retaliation after their strikes. Pre-emptive and collateral damage are unchanged; native dispel and weakness remain intact. |
+| **Korbac** | **Evasive Flight** | Serpent Flies and Dragon Flies gain 3% physical damage reduction per hex voluntarily traveled immediately before their strike, against only the ordinary melee retaliation from that strike. Pre-emptive and collateral damage are unchanged. |
 | **Tyraxor** | **Rider's Exploit** | Wolf Riders and Wolf Raiders deal +20% final primary ordinary melee damage against targets with no remaining ordinary retaliation allowance. Attack-side retaliation blocking and temporary inability alone do not qualify; no extra strike or retaliation is granted. |
-| **Kalt** | **Tidal Renewal** | Water and Ice Elementals recover up to 10 HP of wounds in their surviving top creature at round start. This restores no casualties and gives no extra regeneration on activations. This passive follows their original army; destroyed, ghost and Time-Stopped stacks do not recover. |
-| **Jabarkas** | **Cruel Volley** | Orcs and Orc Chieftains deal +20% ordinary physical ranged damage against targets currently below their combat-entry creature count. Wounds without casualties do not qualify; restored creatures and battle-form provenance use their current original-species count. |
-| **Christian** | **Rangefinder** | Ballista full-damage distance is 12 hexes. Maximum legal range, wall penalty, fixed damage, shot count and Initiative are unchanged. |
-| **Josephine** | **Field Reassembly** | Stone and Iron Golems repair up to 10 HP of wounds in their surviving top creature when they voluntarily Defend. Forced Defend and casualties are not repaired. |
-| **Gerwulf** | **Field Maintenance** | Ballistae repair up to 25 HP of existing wounds at genuine activation start. Waiting, same-activation continuations and destroyed machines grant no repair. |
-| **Krellion** | **Ogre Bulwark** | Ogres and Ogre Magi gain 1 additional ordinary retaliation opportunity while Defending. Normal retaliation restrictions and spent opportunities remain unchanged. |
-| **Torosar** | **Gunnery Professor** | Ballistae gain +2 Initiative without changing movement. No perk, shot or activation is granted. |
+| **Kalt** | **Rising Tide** | Each native, unborrowed Water and Ice Elemental stack gains 1 temporary creature at the beginning of each combat round. Borrowed forms pause growth with no backpay. Temporary creatures disappear after combat; no new stack or action is created. |
+| **Jabarkas** | **Fury of the Horde** | Orcs and Orc Chieftains become melee creatures with +2 Creature Attack, +2 Creature Defense and +1 minimum and maximum damage. Orc Rage adds final primary melee damage equal to their own casualty percentage against battle-start native count; wounds do not count and restoration lowers the deficit. |
+| **Christian** | **Point-Blank Shot** | His Ballista gains +100% damage to its ordinary physical shot component, doubling it. Ordinary 10-hex distance and wall penalties remain; no range extension or extra proc is granted. The attack cue uses two arrows. |
+| **Josephine** | **Gold Standard** | Can upgrade Iron Golems into Gold Golems through the ordinary paid upgrade transaction. The resulting stack must fit an unlocked, permitted Command slot. |
+| **Gerwulf** | **Trapping Shot** | Ballista hits that damage an enemy apply physical Cripple: -3 Speed for three rounds. Reapplication refreshes one strongest nonstacking effect. Initiative is unchanged. |
+| **Krellion** | **Ogre Bulwark** | Each accepted ordinary primary Ogre or Ogre Magus strike, including normal retaliation, automatically casts Advanced Bloodlust on a uniformly chosen legal current-friendly stack, including itself: +6 melee Creature Attack for three rounds. No charge, Mana or Hero Action is spent; collateral and pre-emptive hits do not trigger it. |
+| **Torosar** | **Fiery Shot** | Each accepted ordinary primary Ballista shot automatically casts Fireball at the saved impact hex using actual hero Spell Power and Havoc mastery. It requires no Mana, knowledge, book or additional Hero Action, and does not activate Elemental Attunement. |
 | **Gurnisson** | **Heavy Battery** | Ballista and Catapult Siege-derived damage terms increase by 25%. Fixed base damage, accuracy, shot count and action budgets are unchanged. |
-| **Sorsha** | **Shield and Sword** | A completed offensive Swordsman or Crusader melee sequence grants 20% physical damage reduction until the next Creature Activation. This grants one protection effect after all strikes and retaliations, not between strikes. |
-| **Straker** | **Sepulchral Grip** | Damaging primary ordinary Walking Dead and Zombie melee hits reduce the victim's Speed by 1 through its next accepted Creature Action. Initiative is unchanged; this is not a root or bind. Repeated hits refresh one strongest effect. |
-| **Yog** | **Cyclopean Breach** | Cyclops and Cyclops Kings ignore 25% of capped physical damage reduction with primary ordinary shots. Creature Defense, range and wall penalties, and fortification attacks retain their normal rules. |
-| **Ufretin** | **Runic Endurance** | Dwarves and Battle Dwarves gain 25% independent physical damage reduction against additional blows within one enemy ordinary attack action, including repeated collateral. New actions, retaliation and pre-emptive strikes do not qualify. |
+| **Sorsha** | **Sword and Shield** | After completing an offensive melee attack sequence, Swordsmen and Crusaders gain 40% physical damage reduction until their next Creature Activation. The protection begins after all strikes and retaliations. |
+| **Straker** | **Undying** | At the beginning of each combat round, surviving Zombie and Plague Zombie stacks restore up to 100 aggregate HP, healing survivors before restoring casualties. They cannot exceed their battle-start creature count; destroyed stacks do not regenerate. |
+| **Yog** | **Concussive Shot** | Successful ranged or melee attacks by Cyclopes and Cyclops Kings have a 25% chance to Stun the target, forfeiting its next Creature Activation. |
+| **Ufretin** | **Runic Endurance** | Dwarves and Battle Dwarves replace their native 20% and 40% Magic Resistance outcomes with equivalent hostile-spell reflection on the ordinary single resistance roll. Normal eligibility and caps apply. Illegal reflection is resisted instead, and reflected spells cannot reflect again. |
 
 ### Selected bespoke creature specialties
 
@@ -71,7 +71,7 @@ Hero-specific replacements follow revised captured profiles; historical Dark Rec
 
 Default Haste starting spells become **Focus Magic**, including Fafner and Cyra. Haste is excluded from current hero spell access; explicit map-authored spellbooks remain authored inventories. **Cyra, Brissa and Terek** specialize in Focus Magic instead of Haste’s Speed effect. **Zubin** specializes in Havoc Fireball and starts with Fireball, Basic Havoc Magic, Bloodrage and Pyromancer.
 
-**Nimbus** retains Learning XP scaling; his former extra-spell-count bonus is removed. **Thane’s Sage of the Ages** remains distinct from [Wisdom’s Sage](Skills-Magic#wisdom), and applies normally to Prodigy level-ups. Economic starting perks appear in the [hero roster](Hero-Roster); their [resource specialties](Skills-Adventure#estates) remain. Other unfinished ordinary hero-specialty reworks are reserved for **0.88.3**.
+**Nimbus** retains Learning XP scaling; his former extra-spell-count bonus is removed. **Thane’s Sage of the Ages** remains distinct from [Wisdom’s Sage](Skills-Magic#wisdom), and applies normally to Prodigy level-ups. Economic starting perks appear in the [hero roster](Hero-Roster); their [resource specialties](Skills-Adventure#estates) remain. The later 32-entry revision is covered in the creature-specialty table above.
 
 ## Documented specialty examples
 

@@ -4,15 +4,11 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**0.88.2 Early Access.** [Release notes and installation instructions](https://github.com/thegandalf196/new-horizons/releases/tag/v0.88.2). [SHA-256 checksums](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/SHA256SUMS.txt). **A new game is required:** saves from 0.88.1 and older development builds cannot be loaded. Keep backups and the matching older version for those games.
+**0.89.2 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required**, including when upgrading from 0.89.1; keep backups and the matching older version to continue older games.
 
-**Linux x64:** [download the archive](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-0.88.2-Linux-x64.tar.gz), built from [6d22271d](https://github.com/thegandalf196/new-horizons/tree/6d22271d78b076dbd0039ee1411de1dd05a58348). Its [exact engine/packaging sources](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-source-6d22271d78b076dbd0039ee1411de1dd05a58348.tar.gz) and [dependency sources](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-Linux-declared-provider-sources.tar.gz) accompany the package.
+Current rules include [Command slots and enhancements](Progression#command-and-army-slots), [Authority, Warfare and Leadership](Skills-Martial), the [32-entry hero-specialty revision](Heroes#creature-specialties), [Magic Arrow Overcharge](Spells-Sorcery#magic-arrow-overcharge), and [Conflux Elemental Attunement](Skills-Faction#elemental-attunement). Neutral size defaults to 100% of ordinary map-generated counts, with no Leadership calibration; independent recruitment growth remains 50%.
 
-**Windows x64:** [download the complete ZIP](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-Windows-x64-e779bf9837cd.zip), built from [e779bf98](https://github.com/thegandalf196/new-horizons/tree/e779bf9837cdc0d46ef24e0e46a076fd6af700e0). Use its matching [engine/packaging sources](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-Windows-x64-e779bf9837cd-source.tar.gz) and [dependency sources](https://github.com/thegandalf196/new-horizons/releases/download/v0.88.2/New-Horizons-Windows-x64-e779bf9837cd-dependency-sources.tar.gz). Keep each platform package paired with its own source archives.
-
-Linux gameplay checks cover selected scenarios and interface flows; its archive uses Ubuntu 26.04 system libraries. The Windows full-client build, five CPU helper checks and final package audits passed. Native Windows startup, gameplay, audio and save/reload have not been tested interactively. Some battles and AI turns remain slow. Balance and selected artwork remain provisional.
-
-Current changes include the [Wisdom, Warcasting, Learning and Estates reworks](Skills), [round-point Metamagic and revised faction Skills](Skills-Faction), [affected hero starts and specialties](Heroes#affected-starts-and-specialties-in-0882), and [Leadership-calibrated neutral armies](Progression#development-after-0871). Neutral size defaults to 100% of calibrated counts, while independent recruitment growth remains 50%.
+The [Fast / Full quick-combat selector](Combat#quick-combat-ai) introduced in 0.89.1 remains a search-quality/performance choice. Some battles and AI turns remain slow. Balance and selected artwork remain provisional.
 
 Read the [short gameplay and artwork overview](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md) for the broad comparison. [Downloads and installation instructions](https://github.com/thegandalf196/new-horizons/releases) are supplied with the releases. Your own Heroes III Complete installation is required; original game assets are not included.
 
@@ -20,16 +16,16 @@ Read the [short gameplay and artwork overview](https://github.com/thegandalf196/
 
 | Topic | What you will find |
 | --- | --- |
-| [Hero progression](Progression) | Attributes, independent per-stack Leadership, Skill ranks, one-per-tier perks and offering probabilities. |
+| [Hero progression](Progression) | Attributes, Command slots/enhancements, Skill ranks, one-per-tier perks and offering probabilities. |
 | [Combat rules](Combat) | Hero actions, creature activations, Speed/Initiative, damage reduction, Frozen and Shatter. |
 | [Orders](Orders) | All eight Orders, formulas, targets and restrictions. |
-| [Town creature roster](Creature-Roster) | All 126 town recruits: combat statistics, costs, growth and Leadership. |
+| [Town creature roster](Creature-Roster) | All 126 town recruits: combat statistics, costs, growth and categories. |
 | [Creature abilities and changes](Creatures) | Selected changes to Cabirs, Wisps, Elementals, Griffins and Genies. |
 | [Standard hero roster](Hero-Roster) | All 144 authored hero profiles: current classes, starting Skill ranks and perks. |
 | [Classes and attributes](Classes) | All 18 classes' starting attributes and fixed per-level growth. |
 | [Hero specialties](Heroes) | Selected individual specialty effects and formulas. |
 | [Towns and adventure magic](Towns) | Mage Guild I–V, preferred schools, adventure spell prices and daily limits. |
-| [Skills and perks](Skills) | All 31 Skills, rank bonuses and all 310 perk alternatives. |
+| [Skills and perks](Skills) | All 32 Skills, rank bonuses and all 320 perk alternatives. |
 | [Combat spells](Spells) | All 68 ordinary combat spells, with Mana costs, effects, formulas and targeting. |
 
 ## Coverage
@@ -55,7 +51,7 @@ Linux player downloads; downloading and installing remain your choice.
 
 ## Save compatibility
 
-**0.88.2 requires a new game.** Saves from 0.88.1 and older development builds cannot be loaded. Keep backups and the matching older version for those games.
+**0.89.2 requires a new game.** Earlier saves, including 0.89.1, are not converted or rewritten. Keep backups and the matching older version for those games.
 
 ## Known issues
 

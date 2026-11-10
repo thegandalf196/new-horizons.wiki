@@ -90,7 +90,7 @@ For all six magic-school Skills, **Basic permits ordinary learning of Level 3 sp
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Overcharger** | Magic Arrow gains +1 maximum Overcharge and each Overcharge point increases base damage by 17.5% instead of 15%. |
+| Basic | **Overcharger** | Magic Arrow gains one additional maximum Overcharge level. Damage uses the same level-based formula; there is no separate 17.5% multiplier. See the [Overcharge table](Spells-Sorcery#magic-arrow-overcharge). |
 | Basic | **Selective Dispel** | Dispel automatically removes only hostile temporary magical effects from a friendly target and only beneficial temporary magical effects from an enemy target. |
 | Basic | **Temporalist** | Slow lasts 1 additional round. |
 | Basic | **Matter Shaper** | Transfigure Matter creates 25% more Diamond Golem HP. |

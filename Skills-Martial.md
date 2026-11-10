@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**Development build:** Spearhead and the revised Shield Master and Combined Arms effects below apply to new games using the revised rules. They are not part of the public 0.86 release; earlier saves retain their captured perk effects.
+Current new-game rules distinguish **Command** (army progression), **Authority** (a Skill that adds Command), **Warfare** (Order training) and **Leadership** (Morale and cohesion).
 
 ## Offense
 
@@ -99,7 +99,7 @@
 | Expert | **Fortification Engineer** | When defending a fortified town, defensive towers use 125% of the hero's Siege rating and may be manually targeted. |
 | Expert | **Counter-Battery** | Ballistae and defensive towers may target enemy war machines and deal +50% final damage against them. |
 
-## Discipline
+## Leadership
 
 **Availability:** All heroes.
 
@@ -116,7 +116,7 @@
 | Advanced | **Veteran Cohesion** | The first time a friendly stack falls below 50% of its maximum HP during combat, it gains +2 Morale for the rest of that combat. |
 | Advanced | **Hold Fast** | Friendly stacks that Defend or are affected by Hold the Line! treat negative Morale as 0 until their next activation. |
 | Expert | **Unbreakable** | The first negative Morale trigger against the army each round is ignored. |
-| Expert | **Heroic Spirit** | After an ordinary Order, positive hero Morale may grant one additional Order-only Hero Action. Bonus Orders cannot trigger further Morale. Current chance: 3% per positive Morale point, up to 30%. |
+| Expert | **Heroic Spirit** | On accepted Order issuance, each positive point of actual hero Morale adds +5 percentage points of Order Efficiency, capped at +30. Fixed bases are unchanged. Slot-specific Courage is not hero Morale; no additional Hero Action is granted. |
 
 ## Recruitment
 
@@ -137,23 +137,48 @@
 | Expert | **Champion's Call** | When Expert Muster targets a Champion dwelling, add 2 Champions instead of 1. |
 | Expert | **Master Recruiter** | The hero may use Muster twice per week, but never twice in the same town or external dwelling. A town or dwelling may still benefit from Muster only once per week. |
 
-## Command
+## Warfare
 
 **Availability:** Might-exclusive.
 
-**Ranks:** The attribute-based portions of your Orders operate at **110% / 120% / 130% efficiency**. Their fixed base portions are unchanged.
+**Ranks:** Attribute-derived Order components operate at **110% / 120% / 130% Order Efficiency**. Fixed base portions are unchanged. Bonuses add as percentage points; Warfare adds no Command and grants no additional Hero Action.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Aggressive Commander** | Attack-derived components of Orders receive an additional +20 percentage points of Command Efficiency. |
-| Basic | **Defensive Commander** | Defense-derived components of Orders receive an additional +20 percentage points of Command Efficiency. |
-| Basic | **Iron Will** | Friendly stacks affected by an Order that normally expires at the end of the round retain that Order through their next creature activation. |
-| Basic | **Battle Plan** | Once per combat, immediately before the first creature activation of round 1, issue one Order without consuming the hero's Hero Action for that round. |
-| Advanced | **Veteran Commander** | Leadership-derived components of Orders receive an additional +25 percentage points of Command Efficiency. |
-| Advanced | **Combined Arms** | Focus Fire! grants friendly melee attacks 50% of its damage bonus against the designated target. Feint! grants an additional +5 percentage points of retaliation damage reduction, up to its final 60% cap. |
-| Advanced | **Commanding Presence** | Stacks currently benefiting from your Order treat negative Morale as 0. The floor ends as soon as that stack's benefit is consumed or broken—for example, after Charge is used, Vanguard expires, or Second Wind's extra activation ends. |
-| Advanced | **Crisis Command** | Once per combat, when a friendly stack is completely destroyed, immediately issue one Order without consuming the Hero Action. |
-| Expert | **Double Command** | The first time each combat the hero uses the Hero Action to issue an Order, immediately issue one additional different Order. The same Order cannot be issued twice in that sequence. |
-| Expert | **Seize Initiative** | The first time each combat the hero uses the Hero Action to issue an Order, the friendly stack scheduled latest in the current initiative order among those that have not completed their normal creature activation becomes the next friendly stack to activate after the current activation ends. |
+| Basic | **Aggressive Commander** | Attack-derived components of Orders receive an additional +20 percentage points of Order Efficiency. |
+| Basic | **Defensive Commander** | Defense-derived components of Orders receive an additional +20 percentage points of Order Efficiency. |
+| Basic | **Iron Will** | Friendly stacks affected by an Order that normally expires at the end of the round retain that Order through their next Creature Activation. |
+| Basic | **Battle Plan** | The first successfully issued Order each combat gains +20 percentage points of efficiency on its attribute-derived components. |
+| Advanced | **Veteran Commander** | Friendly stacks currently benefiting from your Orders gain +2 Creature Attack and +2 Creature Defense. |
+| Advanced | **Combined Arms** | Focus Fire grants melee attacks half its damage bonus; Feint reduces retaliation damage by 5 additional percentage points, capped at 60%. |
+| Advanced | **Commanding Presence** | Friendly stacks benefiting from your Orders treat negative Morale as 0 until their Order benefit is spent or broken. |
+| Advanced | **Unbroken Ranks** | Friendly stacks currently benefiting from your Orders take 20% less damage from attacks and spells. |
+| Expert | **Master Commander** | All attribute-derived Order components receive an additional +15 percentage points of Order Efficiency. Fixed base portions are unchanged. |
+| Expert | **Decisive Orders** | Friendly stacks currently benefiting from your Orders deal +10% direct creature-attack damage. |
+
+Battle Plan improves the first successfully accepted Order; that Order still spends the ordinary Hero Action. Veteran Commander, Commanding Presence, Unbroken Ranks and Decisive Orders require an actual remaining Order benefit on the recipient. Several Orders do not stack these passives. They end when the last qualifying benefit expires, is used or is broken. Unbroken Ranks multiplies remaining attack/spell damage by 0.8; independent protection keeps its normal combination rules. Decisive Orders includes ordinary magical creature attacks and retaliations, but not hero spells, healing, reflection or damage-over-time.
+
+The former extra-Order and activation-reordering perks are replaced by passive effects. **Decisive Orders** is Warfare's Expert damage perk; **Grand Marshal** below belongs to Authority.
+
+## Authority
+
+**Availability:** All heroes, with class-weighted offers.
+
+**Ranks:** **+1 / +2 / +3 Command in total**, added to class progression. These are not cumulative rank awards. See [Command and army slots](Progression#command-and-army-slots) for unlocks and enhancement choices.
+
+| Tier | Perk | Effect |
+| --- | --- | --- |
+| Basic | **Offensive Drills** | Creatures occupying Core slots gain +2 Creature Attack. |
+| Basic | **Defensive Drills** | Creatures occupying Core slots gain +2 Creature Defense. |
+| Basic | **Conditioning** | Creatures occupying Core slots gain +10% maximum HP. |
+| Basic | **Battle Readiness** | Creatures occupying Core slots gain +1 Initiative. |
+| Advanced | **Officer Corps** | Creatures occupying Elite slots gain +2 Creature Attack and +2 Creature Defense. |
+| Advanced | **Maneuver Training** | Creatures occupying any army slot gain +1 battlefield Speed; adventure Movement is unchanged. |
+| Advanced | **Counterattack Training** | Creatures occupying any army slot gain +1 ordinary retaliation per round. |
+| Advanced | **Protective Training** | Creatures occupying any army slot take 10% less magical damage. |
+| Expert | **Veteran Corps** | Creatures occupying Core slots deal +15% direct creature-attack damage. |
+| Expert | **Grand Marshal** | Creatures occupying Elite and Champion slots deal +10% direct creature-attack damage. |
+
+Authority perks apply by the **occupied slot's grade**, including to a creature using Assimilation or its specialist's placement exception. They are standing bonuses, separate from the Command enhancement chosen at each milestone. Maneuver Training changes battlefield movement only. Counterattack Training retains normal retaliation eligibility and cannot improve unlimited retaliation. Protective Training and Warding are independent magical mitigation sources, subject to ordinary penetration and the final 95% reduction limit. The two Expert damage perks include magical creature attacks and retaliations; hero spells, healing, reflection and damage-over-time are excluded.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)
