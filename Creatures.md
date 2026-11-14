@@ -6,6 +6,22 @@ The [town creature roster](Creature-Roster) lists combat statistics, recruitment
 
 Creatures are grouped into **Core, Elite and Champion** categories. [Speed and Initiative](Combat#speed-and-initiative) have separate jobs. See the [town creature roster](Creature-Roster) for the current combat and recruitment values before battle modifiers.
 
+## Creature information
+
+Creature information shows **Retaliations**, **Physical Resistance** and **Magical Resistance** directly below Initiative.
+
+| Field | Meaning |
+| --- | --- |
+| **Retaliations** | The current remaining/total allowance in battle, or the ordinary allowance outside battle. Unlimited retaliation is shown as ∞. |
+| **Physical Resistance** | The stack's general physical damage reduction before attacker-specific penetration. Tooltips distinguish conditional melee, ranged and other protection. |
+| **Magical Resistance** | The chance to reject a hostile spell. This is separate from magical damage reduction; casting-side penetration and special reflection rules can affect the outcome. |
+
+Physical-only Defense bonuses are included in **Defense Skill**, while the tooltip distinguishes Defense against physical and magical creature attacks. For example, Galthran's 60 Skeletons receive +6 physical Defense from Bone Formation: base Defense 4 becomes **4 (10)** before unrelated bonuses. This changes the readout rather than granting a new combat bonus.
+
+## Recruitment dialogs
+
+The ordinary recruitment dialog keeps the creature name, portrait, quantity and prices without repeating its category in the title or around the portrait, or showing a destination-slot caption. Right-click creature information still shows **Core**, **Elite** or **Champion**. Ordinary seven-slot admission and recruitment pricing are unchanged.
+
 ## Academy: Cabirs and repair
 
 Tower becomes the desert-themed **Academy**. Gremlins become **Cabirs** and **Cabir Masters**, with new creature artwork and projectiles. **Both forms shoot and carry eight shots.** Both take 50% less Fire-element spell damage and 25% more Water-element spell damage; these elemental interactions are separate from the six hero spell schools.
@@ -14,15 +30,21 @@ A Cabir Master stack can use **Repair once per battle**, without spending hero M
 
 ## Conflux: Wisps
 
-Conflux gains the **Wisp → Greater Wisp** Core line. Pasis and Monere's creature specialties now follow Wisps rather than Psychic/Magic Elementals.
+Conflux gains the **Wisp → Greater Wisp** Core line. Both forms use updated creature portraits. Pasis and Monere's creature specialties now follow Wisps rather than Psychic/Magic Elementals.
 
 Their [recruitment and statistics](Creature-Roster#conflux) appear in the Conflux roster. They can pass through occupied creature hexes and use **long-reach melee attacks without retaliation**. They are not shooters. Both have an intrinsic **95% spell-damage reduction**; this protects against damage rather than making them immune to every spell. Their attack uses the Magic Arrow sound.
 
+**Reach 6** is their maximum melee target distance: the stored Reach bonus allows five intervening hexes. The attack needs a clear straight corridor; intermediate stacks, solid obstacles and intact walls can block it. Pass-through movement does not bypass this requirement. The lance cursor shows the effective maximum Reach, rather than the distance to the hovered target. Reach remains a melee attack; the Wisps' separate no-retaliation ability retains its normal effect.
+
+The Conflux Fort overview fits complete creature animations inside both portrait layouts, preserving wings and other extremities previously cropped by the viewport.
+
 ## The four Elemental lines become Elite
 
-Air, Water, Fire and Earth Elementals and their upgrades share the same base weekly growth and have **Assimilation**, permitting them in any unlocked Command slot. Each basic line has the same recruitment price, as does each upgraded line; see the [Conflux tables](Creature-Roster#conflux).
+Air, Water, Fire and Earth Elementals and their upgrades share the same base weekly growth. All seven hero army slots are now unrestricted, so retired Assimilation tier permissions are unnecessary. Each basic line has the same recruitment price, as does each upgraded line; see the [Conflux tables](Creature-Roster#conflux).
 
-Air emphasizes movement and Initiative; Water favors durability and control; Fire emphasizes offense; Earth favors HP and Defense. Energy Elementals fly. The other base forms and Ice/Magma Elementals move on the ground.
+Air emphasizes movement and Initiative; Water favors durability and control; Fire emphasizes offense; Earth favors HP and Defense. Plasma Elementals fly. The other base forms and Ice/Magma Elementals move on the ground.
+
+**Water Elementals and Ice Elementals each occupy one battlefield hex.**
 
 Storm Elementals remain shooters with **16 shots**, ignoring ordinary ranged obstacle penalties while retaining ordinary distance and adjacent-enemy shooting penalties. **Ice Elementals have zero shots and fight in melee.**
 
@@ -30,7 +52,7 @@ Ice Elementals' Freezing Touch and its 20% trigger are explained in [Frozen and 
 
 ## Griffins gain Elite statistics
 
-Griffins and Royal Griffins are now **Elite**, with increased combat statistics. See their [Castle roster entries](Creature-Roster#castle) for attributes, recruitment prices, growth and categories.
+Griffins and Royal Griffins are now **Elite**, with increased combat statistics. See their [Castle roster entries](Creature-Roster#castle) for attributes, recruitment prices, growth and categories. The [Castle construction progression](Towns#castle-core-barracks-and-elite-griffin-tower) puts the Core Barracks before the Elite Griffin Tower.
 
 ## Genies grant three wishes
 
@@ -40,4 +62,28 @@ The enemy pool contains **Curse, Weakness, Slow, Misfortune, Sorrow and Forgetfu
 
 Both are Elite; their attributes and recruitment values appear in the [Academy tables](Creature-Roster#academy).
 
-Command unlocks tier-permitted army slots without per-creature count costs; see [Command and army slots](Progression#command-and-army-slots). Firebirds and Phoenixes do not gain Assimilation from Primordial Host; a hero's specialty family has its own placement exception. Full town recruitment statistics and prices are collected in the [creature roster](Creature-Roster). Dwelling construction costs are separate from those recruitment prices.
+Leadership never prohibits a creature count or tier from an ordinary army slot.
+It affects direct-attack efficiency above each stack's capacity; see
+[Leadership](Progression#leadership-and-unrestricted-army-slots). Creature-specialty
+bonuses and actual categories remain unchanged. Full recruitment statistics and
+prices are in the [creature roster](Creature-Roster), separately from building costs.
+
+## Mummies and Royal Mummies
+
+[Seth's Ancient Oaths](Heroes) provides recruitment alternatives in an owned
+Necropolis Tomb of Souls while he visits or garrisons that town. Mummies share
+Wight stock; the upgraded Tomb also offers Royal Mummies alongside Wraiths.
+Recruiting one alternative reduces the same available count for all of them.
+Other heroes can own, trade and use these creatures normally.
+
+Both are Core Undead with the ordinary Mummy profile: 30 HP, Attack/Defense 7,
+damage 3–5, Speed/Initiative 5 and the normal 25% Curse-on-attack ability. Royal
+Mummies add shooting, 12 shots and no melee damage penalty; ordinary blocking,
+range and wall penalties remain. Mummies cost 200 Gold, Royal Mummies 230, matching
+Wight/Wraith prices. Canonical growth 7 enters the ordinary 50% growth pipeline
+once, for effective weekly growth 4. Their base Leadership requirement remains 50.
+
+The ordinary Mummy-to-Royal upgrade uses the price difference. Local Seth plus an
+upgraded Tomb enables town upgrading, independently of available recruitment
+stock; ordinary Hill Fort upgrades remain available. No extra unit, recruitment
+pool, raising conversion or action is created.

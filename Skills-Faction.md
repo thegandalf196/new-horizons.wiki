@@ -113,9 +113,9 @@ Choose an empty legal deployment position. Arrivals use normal control and their
 
 **Availability:** Necropolis heroes only.
 
-**Ranks:** After victory, raise Skeletons equal to **10% / 20% / 30%** of eligible living enemy casualties, rounded down. Ordinary physical and magical casualties count; destroyed or invalid remains, summons and clones do not. Raising does not use a Hero Action.
+**Ranks:** Raise permanent Skeletons from **10% / 20% / 30%** of eligible enemy casualties after victory. Commanded Skeletons and Skeleton Warriors require **50% / 60% / 70% less Leadership**; all other raising eligibility remains unchanged.
 
-Necromancy no longer discounts a numerical creature Leadership requirement. Raised troops use the same unlocked, tier-permitted [Command slots](Progression#command-and-army-slots) as other recruits.
+Necromancy discounts apply to every commanded Skeleton-family stack. Requirements round upward with a minimum of one; base45 becomes23/18/14 by rank, or5 with Lord of the Dead. Authority and Necromancy feed the same Leadership-efficiency formula. Raising retains the ordinary seven-slot destination rules and legitimate overflow handling.
 
 Choose **one perk from each tier**. The pool contains **four Basic, four Advanced and two Expert alternatives**.
 
@@ -130,7 +130,7 @@ Choose **one perk from each tier**. The pool contains **four Basic, four Advance
 | Advanced | **Graveplate** | Skeletons and Skeleton Warriors commanded by this hero take 20% less physical damage. |
 | Advanced | **Dead Man's Luck** | Skeletons and Skeleton Warriors commanded by this hero gain +3 Luck, subject to the normal Luck limit. |
 | Expert | **Tomb Guard** | Skeletons and Skeleton Warriors commanded by this hero strike twice when making a normal melee attack. Retaliations are unchanged. Multiple Double Strike effects do not add more strikes. |
-| Expert | **Lord of the Dead** | Your Skeletons and Skeleton Warriors gain +25% maximum HP. It grants no creatures, healing, Command or additional slots. |
+| Expert | **Lord of the Dead** | Skeletons and Skeleton Warriors receive a 90% total Leadership Requirement reduction, replacing the rank discount. Round upward, minimum one; no maximum-HP bonus. |
 
 Grave Knowledge returns the original Skeleton or Skeleton Warrior form; Bone and Steel does not upgrade recovered Skeletons. Its recovery is separate from fresh raising and grants no Soul Drinker Mana.
 

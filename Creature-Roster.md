@@ -1,6 +1,6 @@
 # Town creature roster
 
-[Wiki home](Home) · [Creature abilities and changes](Creatures) · [Combat](Combat) · [Command slots](Progression#command-and-army-slots) · [Towns](Towns)
+[Wiki home](Home) · [Creature abilities and changes](Creatures) · [Combat](Combat) · [Leadership](Progression#leadership-and-unrestricted-army-slots) · [Towns](Towns)
 
 The **126 creatures in the nine ordinary town rosters** form 63 base/upgrade lines: **52 Core, 56 Elite and 18 Champion** creatures. Each town has seven recruitment lines. Neutral, campaign-only and other special creatures outside those lines are not listed here.
 
@@ -13,7 +13,7 @@ These are current ordinary base values, before terrain, hero, spell, Order, arti
 - **Shots:** ordinary ammunition. Zero means no ordinary ranged shots; creature spells and activated abilities have their own rules.
 - **Gold and other resources:** the recruitment price **per creature**, before discounts. A dash means no additional resource is required.
 - **Growth/week:** the unscaled base recruitment pool before Citadel/Castle, horde buildings, Grail, external-dwelling, week/event and hero modifiers. Development after 0.87.1 applies a final 50% factor to newly generated recruitment supply, rounded up; see [generation and saved-stock boundaries](Progression#neutral-strength-and-recruitment-stock). Base and upgraded forms share **one pool**: repeating growth on both rows does not grant it twice. Academy's relevant growth building adds to Mage growth separately from this base.
-- **Command placement:** creature-count Leadership costs are retired. Use the Category column and the hero's unlocked slot permissions; [Assimilation and specialty exceptions](Progression#command-and-army-slots) can change placement eligibility without changing actual tier.
+- **Leadership:** every ordinary hero slot accepts any legal creature type and count. Creature Requirements determine full attack-efficiency capacity, not permission to recruit or carry troops. Categories retain their other uses; see [Leadership efficiency](Progression#leadership-and-unrestricted-army-slots).
 - **↳** marks the upgraded form of the preceding creature. Town rows follow the actual recruitment-line order, not a hidden numerical-tier ranking.
 
 Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) · [Academy](Creature-Roster#academy) · [Inferno](Creature-Roster#inferno) · [Necropolis](Creature-Roster#necropolis) · [Dungeon](Creature-Roster#dungeon) · [Stronghold](Creature-Roster#stronghold) · [Fortress](Creature-Roster#fortress) · [Conflux](Creature-Roster#conflux).
@@ -351,7 +351,7 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 | Water Elemental | Elite | 11 / 12 | 7–10 | 50 | 6 | 9 | 0 |
 | ↳ Ice Elemental | Elite | 12 / 14 | 9–12 | 60 | 6 | 10 | 0 |
 | Fire Elemental | Elite | 14 / 9 | 9–12 | 40 | 8 | 12 | 0 |
-| ↳ Energy Elemental | Elite | 15 / 10 | 11–14 | 45 | 10 | 13 | 0 |
+| ↳ Plasma Elemental | Elite | 15 / 10 | 11–14 | 45 | 10 | 13 | 0 |
 | Earth Elemental | Elite | 10 / 14 | 8–11 | 55 | 4 | 6 | 0 |
 | ↳ Magma Elemental | Elite | 11 / 16 | 10–13 | 65 | 5 | 7 | 0 |
 | Wisp | Core | 7 / 4 | 2–3 | 12 | 5 | 6 | 0 |
@@ -370,7 +370,7 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 | Water Elemental | 550 | — | 4 |
 | ↳ Ice Elemental | 750 | — | 4 |
 | Fire Elemental | 550 | — | 4 |
-| ↳ Energy Elemental | 750 | — | 4 |
+| ↳ Plasma Elemental | 750 | — | 4 |
 | Earth Elemental | 550 | — | 4 |
 | ↳ Magma Elemental | 750 | — | 4 |
 | Wisp | 160 | — | 8 |
@@ -385,3 +385,5 @@ Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) �
 - Storm Elementals have 16 shots; Ice Elementals have zero and fight in melee. Their special control mechanic is explained under [Frozen and Shatter](Combat#frozen-and-shatter).
 
 These tables do not describe every creature ability or the resources needed to construct its dwelling. The [town guide](Towns) and [ability overview](Creatures) cover their respective topics.
+
+The [Mummy line](Creatures#mummies-and-royal-mummies) is an additional shared-stock recruitment alternative through Seth; it does not replace the Wight/Wraith roster row.

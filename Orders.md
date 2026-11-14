@@ -2,11 +2,11 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These are the current new-game rules. Command is an unspent [army-progression attribute](Progression#command-and-army-slots); Orders consume the ordinary Hero Action and cost neither Mana nor consumable Command.
+These are the current new-game rules. Persistent army Command is retired. Orders consume the ordinary Hero Action and cost neither Mana nor finite Command.
 
 A hero normally spends **one Hero Action per round**, choosing a Spell or an Order. Orders cost no Mana. Most effects end with the round; Vanguard can last several rounds; specific perks and faction abilities can alter their duration or strength. War machines do not receive ordinary Order benefits.
 
-The table gives ordinary effects **before Warfare, perks and other special bonuses**. **A** and **D** are current hero Attack and Defense; **C** is effective Command. The provisional **Formation Rating** is `F = floor((max(0,A) + max(0,D)) / 2) + 10 × C`. It replaces retired Leadership only for Second Wind damage, Feint potency and Vanguard duration. For orientation, a starting Knight has 30 Attack and 45 Defense. Round percentage results to the nearest whole number.
+The table gives ordinary effects **before Warfare, perks and other special bonuses**. **A** and **D** are current hero Attack and Defense; the **Formation Rating** is `F = floor((max(0,A) + max(0,D)) / 2)`. It replaces retired Leadership only for Second Wind damage, Feint potency and Vanguard duration. For orientation, a starting Knight has 30 Attack and 45 Defense. Round percentage results to the nearest whole number.
 
 | Order | What it does | Ordinary strength |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ The table gives ordinary effects **before Warfare, perks and other special bonus
 | **Vanguard!** | Grants eligible friendly stacks present when issued native Attack, Defense, Morale and percentage Initiative bonuses. | Attack, Defense and Morale each `+min(3, 1 + floor(min(A,D) / 75))`; Initiative `+min(18, round(5 + 0.05 × min(A,D)))`%. |
 | **Second Wind!** | Gives a friendly stack that has completed its activation another activation this round, with reduced damage. | Retains `min(100, 50 + round(0.10 × F))`% damage. |
 
-**Second Wind's percentage is damage, not the chance of receiving the activation.** With 40 Attack, 60 Defense and 3 Command, F is 80 and the additional activation deals 58% damage before efficiency bonuses.
+**Second Wind's percentage is damage, not the chance of receiving the activation.** With 40 Attack and 60 Defense, F is 50 and the additional activation deals 55% damage before efficiency bonuses.
 
 Warfare increases the attribute-derived part of Order strength by **10% / 20% / 30%** at Basic / Advanced / Expert. It does not multiply the flat starting value. For example, Charge! with 40 Attack gives +18% damage without Warfare, or +20% with Expert Warfare after rounding. Perks can specialize this further. [Divine Mandate](Skills-Faction#divine-mandate) adds its rank bonus to attribute-derived Order effects and can supply a free useful Light blessing after an Order.
 

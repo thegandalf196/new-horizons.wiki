@@ -35,4 +35,27 @@ Academy's former Alchemist class is named **Battle Mage**. Stronghold's former B
 
 Might classes can develop Warfare, while Magic classes can develop Wisdom. Neither that eligibility nor a class name adds an unlisted Skill to a hero's [authored ordinary start](Hero-Roster). Hero Attack and Defense do not automatically add to creature Attack and Defense; see [Hero attributes](Progression#hero-attributes).
 
-Both kinds can learn Authority. All start with 1 base Command; Might classes gain another every three levels and Magic classes every four, measured after level 1. See [Command progression](Progression#command-and-army-slots).
+Both kinds can learn Authority. Leadership uses actual martial class growth M = Attack growth + Defense growth: starting500 + 75M and growth20 + 5M. See [Leadership efficiency](Progression#leadership-and-unrestricted-army-slots).
+
+## Leadership progression
+
+| Class | Starting Leadership | Per level |
+| --- | ---: | ---: |
+| Knight | 1,625 | 95 |
+| Cleric | 875 | 45 |
+| Ranger | 1,550 | 90 |
+| Druid | 725 | 35 |
+| Battle Mage (Tower) | 1,250 | 70 |
+| Wizard | 650 | 30 |
+| Tyrant | 1,625 | 95 |
+| Cultist | 875 | 45 |
+| Death Knight | 1,475 | 85 |
+| Necromancer | 875 | 45 |
+| Overlord | 1,625 | 95 |
+| Warlock | 800 | 40 |
+| Barbarian | 1,850 | 110 |
+| Shaman (Stronghold) | 1,250 | 70 |
+| Beastmaster | 1,850 | 110 |
+| Witch | 800 | 40 |
+| Planeswalker | 1,325 | 75 |
+| Elementalist | 650 | 30 |

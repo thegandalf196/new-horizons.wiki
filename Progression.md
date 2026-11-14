@@ -2,106 +2,107 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
+These are the 0.91 Leadership-efficiency rules. They require a new game
+in format 1159; older 0.90 Command saves are not converted.
+
 ## Experience and levels
 
-Experience is cumulative and currently uses the inherited level thresholds: **1,000 total XP for level 2**, **4,600 for level 5**, **14,700 for level 10** and **81,961 for level 20**.
-
-Learning and relevant specialties modify XP awards. Scenario level caps can limit further advancement.
+The native Heroes III/VCMI cumulative curve is unchanged: level 2 requires
+**1,000 XP**, level 5 **4,600**, level 10 **14,700**, level 15 **34,140**,
+level 16 **40,567**, level 20 **81,961**, and level 30 **496,963**.
+Learning, specialties and other established XP awards retain their current rules.
+Prodigy's three levels are ordinary level-ups with the same Skill/perk choices.
 
 ## Hero attributes
 
-In Heroes III Complete, a hero's Attack and Defense are added to the army's creature statistics. In New Horizons, creature Attack and Defense remain intrinsic combat values. Hero Attack and Defense contribute through Orders and effects that explicitly use them. A high-Attack hero therefore has a reason to issue an offensive Order, rather than receiving the same passive benefit on every attack.
+Hero Attack and Defense act through Orders and explicitly defined effects; they
+are not universally added to creature Attack and Defense. The [class table](Classes)
+lists the 18 deterministic primary growth vectors and Leadership profiles.
+Might heroes can develop Warfare; Magic heroes can develop Wisdom; both can learn
+Authority. Discipline is the Morale Skill, distinct from the Leadership attribute.
 
-Class attribute growth follows a fixed class pattern. The [class table](Classes) lists all 18 starting attribute vectors and per-level gains; the [hero roster](Hero-Roster) lists every standard hero's starting Skills and perk. Spell Power and Knowledge remain important to magic, while Might and Magic heroes have different starting development and class-specific opportunities. Might heroes can develop **Warfare**, which strengthens Orders; Magic heroes can develop **Wisdom**, which improves spell efficiency. **Authority** is available to both and increases the separate Command attribute.
+## Leadership and unrestricted army slots
 
-## Command and army slots
+Every hero may use all seven ordinary slots with any legal creature type and
+positive count within engine limits. There are no Command unlocks, tier-permitted
+slots, specialist placement exceptions or repeating enhancement choices.
+Core/Elite/Champion still classify creatures for their other mechanics.
 
-**Command is a persistent, unspent hero attribute.** It unlocks army slots and their enhancements; it is not an Order payment or a creature-count budget. Leadership is now the Morale/cohesion [Skill](Skills-Martial#leadership).
+Leadership is independent for each stack, never a shared army budget. With actual
+Attack-plus-Defense class growth M, starting Leadership is **500 + 75M** and
+per-level growth is **20 + 5M**. Level L has starting Leadership plus L−1 growth
+increments, followed by applicable modifiers. Upgrades retain the same family
+Requirement as base creatures.
 
-All standard heroes begin with **1 base Command**. At level `L`, base Command is `1 + floor((L - 1) / interval)`: the interval is **3 for Might classes** and **4 for Magic classes**. Thus Might classes gain points at levels 4, 7, 10… and Magic classes at 5, 9, 13…. [Authority](Skills-Martial#authority) adds +1 / +2 / +3 in total. The [class table](Classes) identifies each class's kind.
+For effective Leadership L and effective creature Requirement R, full-efficiency
+capacity is **C = max(1, floor(L / R))**. Up to C creatures deal unrestricted
+damage. Above C, effective damage-contributing creatures are:
 
-| Command | Newly available slot | Permitted ordinary tiers |
-| --- | --- | --- |
-| 1 | Slots 1–3: Core | Core |
-| 2 | Slot 4: first Elite | Core or Elite |
-| 3 | Slot 5: second Elite | Core or Elite |
-| 4 | Slot 6: third Elite | Core or Elite |
-| 5 | Slot 7: Champion | Core, Elite or Champion |
+`C + (N − C) × sqrt(C / N)`
 
-The seven slot positions persist. An unlocked slot can hold any ordinary count of a permitted creature; filling one does not spend Command. Recruitment, transfers, upgrades and rewards must still fit a legal slot. Garrison and neutral containers do not acquire hero unlock restrictions.
+Divide by actual count N to obtain Leadership Efficiency. At capacity 100:
 
-**Assimilation** lets a creature occupy any unlocked slot. The four Elite Elemental families and their upgrades have it; Firebirds and Phoenixes do not gain it from Primordial Host. A hero's resolved creature-specialty family and its upgrades also have a placement exception for that hero. Neither exception changes the creature's actual tier. Enhancements and Authority perks use the occupied slot's grade, rather than reclassifying the creature.
+| Actual count | Effective creatures | Efficiency |
+| ---: | ---: | ---: |
+| 100 | 100.0 | 100.0% |
+| 150 | 140.8 | 93.9% |
+| 200 | 170.7 | 85.4% |
+| 300 | 215.5 | 71.8% |
+| 500 | 278.9 | 55.8% |
+| 1,000 | 384.6 | 38.5% |
 
-### Command enhancements
+Every added creature increases damage and retains full HP. Leadership modifies
+ordinary melee, ranged and retaliation damage, including magical creature attacks.
+It does not modify hero spells, war machines, healing, independent spell-like
+abilities, reflection, damage-over-time, Defense, Initiative, Speed, Morale, Luck
+or adventure Movement. Neutral and hero-less armies retain 100% efficiency.
 
-At each newly reached Command point from **6 onward**, choose one of nine enhancements for the designated recipient. The five-point cycle is:
+Authority increases the full-efficiency threshold, not a separate damage bonus.
+Its rank and applicable tier bonuses add before one final Leadership rounding.
+Composition-sensitive perks use the permanent battle-start army; casualties and
+temporary summons cannot switch them. Adventure army changes update eligibility.
 
-| First milestone | Recipient | Repeats at |
-| --- | --- | --- |
-| 6 | All three Core slots together | 11, 16, 21… |
-| 7 | Slot 4 | 12, 17, 22… |
-| 8 | Slot 5 | 13, 18, 23… |
-| 9 | Slot 6 | 14, 19, 24… |
-| 10 | Slot 7 | 15, 20, 25… |
-
-The choice belongs to the **slot**, not the current creatures. Repeated choices add their captured contributions. If several milestones are reached together, resolve each in order. Values use the hero level **when the milestone was earned**, even if the choice is resolved later; later levels do not rescale earlier awards.
-
-Let `n10 = 1 + floor((acquisition level - 1) / 10)` and `n20 = 1 + floor((acquisition level - 1) / 20)`.
-
-| Enhancement | Contribution for that award |
-| --- | --- |
-| Readiness | +n20 Initiative |
-| Mobility | +n20 battlefield Speed |
-| Counterattack | +n20 ordinary retaliations per round |
-| Weapon Drill | +n10 Creature Attack |
-| Guard Drill | +n10 Creature Defense |
-| Fortune | +n10 Luck |
-| Courage | +n10 creature Morale |
-| Endurance | +(5 × n10)% maximum HP |
-| Warding | (5 × n10)% magical damage reduction |
-
-Normal immunities, stat limits and retaliation restrictions remain. Mobility does not change adventure Movement; Courage does not increase actual hero Morale for Heroic Spirit. Authority's ten standing perks are separate from these nine milestone choices.
+Below 100%, small red broken-sword indicators identify reduced efficiency on
+portraits and below battlefield creature counts. The default-enabled battle
+setting hides only battlefield indicators. Right-click information always shows
+actual count, Leadership, Requirement, capacity, efficiency and effective strength.
 
 ### Neutral strength and recruitment stock
 
-Fresh Command worlds use **ordinary map-generated neutral counts**, without the retired Leadership/recruitment calibration curve. The independent **neutral army size** setting then applies: **1–100%, default 100%**, rounded up separately for each positive stack. At 100% it leaves ordinary generated counts unchanged; at 50%, 43 becomes 22 and a singleton stays one. It does not scale hero armies, creature rewards or every scripted troop creation. Ordinary weekly wandering growth uses the existing population rather than applying the initial factor again.
-
-**Recruitment growth remains separate, default 50%.** Apply its percentage once to newly generated town/external-dwelling supply after ordinary modifiers, rounding up. This includes generated initial stock. Existing stock is not rebased by capture or load; ordinary weekly replacement and calendar events retain their own rules. At 0%, new recruitment growth stops; existing stock and its separate event updates are not erased. Saved percentages remain captured and loading does not rescale existing populations. Lower recruitment growth does not lower neutral counts through a replacement calibration curve.
+Fresh neutrals use ordinary map-generated counts without Leadership calibration.
+The independent neutral-size setting remains 1–100%, default 100%, rounded upward
+per positive stack. Recruitment growth remains independently 50% and applies once
+to newly generated town/external supply, including initial stock. Loading does not
+rescale populations; normal wandering growth remains separate.
 
 ### Necromancy and Skeletons
 
-Necromancy still raises Skeleton-family troops, but no longer provides numerical Leadership discounts. [Lord of the Dead](Skills-Faction#necromancy) now grants +25% maximum HP to both Skeleton forms. Ordinary Command placement remains in force.
+[Necromancy](Skills-Faction#necromancy) reduces Skeleton and Skeleton Warrior
+Requirements by **50% / 60% / 70%**. Lord of the Dead replaces that discount with
+**90% total**, with no HP bonus. Requirements round upward, minimum one; base 45
+becomes 23/18/14 by rank, or 5 with Lord of the Dead. Authority and Necromancy feed
+the same capacity formula. Raising still obeys ordinary seven-slot destination
+rules and does not silently discard overflow.
 
 ## Skills and perk tiers
 
-A hero normally has room for **eight Skills**. Each Skill has Basic, Advanced and Expert ranks and **ten alternative perks: four Basic, four Advanced and two Expert**. You choose at most **one perk from each tier**, for three perks in a fully developed Skill. Choosing a perk permanently closes the other choices from that tier for that hero.
+Heroes retain eight Skill slots. Each Skill has four Basic, four Advanced and two
+Expert alternatives, with exactly one selected perk from each acquired rank.
 
-Ordinary progression alternates:
+**Basic Skill + Basic perk → Advanced Skill + Advanced perk → Expert Skill + Expert perk.**
 
-**Basic Skill → Basic perk → Advanced Skill → Advanced perk → Expert Skill → Expert perk.**
+A level-up offers class-weighted secondary Skills. Confirm one, then immediately
+choose one perk from the complete eligible pool for its new rank in a separate
+mandatory modal. Perks are not randomly narrowed to two, and there are no
+independent ordinary perk-only level-ups. Connoisseur retains its optional
+one-Skill reroll where a valid replacement exists.
 
-An external teacher or reward may advance a Skill rank when its rules permit it, but does not grant perks or skip their order. For example, a hero exceptionally taught Expert Offense without any Offense perks must still choose a Basic perk first, then Advanced, then Expert. Class, faction and other learning restrictions still apply.
-
-A level-up offers **up to two Skill choices and two perk choices**. Choose **one** option overall. A Skill with an occupied perk tier cannot offer another perk until it reaches the next needed rank. An exhausted or otherwise illegal Skill does not occupy a perk slot merely to fill the screen.
-
-With [Connoisseur](Skills-Adventure#learning), one offered secondary Skill can be rerolled once before choosing, when a legal replacement exists.
-
-### How perk offers are weighted
-
-Ordinary Skill offers keep the full class preference weights. Perk offers soften those preferences: the most favored eligible parent Skill has at most **twice** the weight of the least favored one. The reference range comes from the class's complete positive Skill-weight table, not just the Skills currently eligible for perks. Learning another Skill or finishing one does not rescale the remaining Skills against each other.
-
-The game first picks an eligible **parent Skill**, then picks one of that Skill's legal unlearned perks with equal chances. Having more available perks does not increase a Skill's chance to be picked. The second perk offer uses a different parent. With exactly two eligible parents, both appear when there are two offer slots; with only one eligible parent, only **one** perk is offered. No eligible parent means no perk offer.
-
-A legitimately learned zero-weight Skill receives the minimum perk weight once it is eligible; this does not make a normally forbidden Skill available for ordinary acquisition. For a class whose positive weights range from 1 to 10, illustrative perk weights are:
-
-| Ordinary Skill weight | Perk-parent weight |
-| --- | --- |
-| 1 | 1.000 |
-| 2 | 1.232 |
-| 5 | 1.623 |
-| 10 | 2.000 |
-
-These are relative weights, not fixed percentages of level-ups or guaranteed appearances.
+Witch Huts, Scholars, map/quest/script rewards and other legitimate rank grants
+use the same progression. Multiple ranks grant their missing tiers in order;
+unchanged ranks grant nothing. Starting, predefined and recruited heroes also
+resolve missing tiers, preserving valid authored starting perks. AI chooses
+without a human modal. Pending selections survive interruptions and save/load;
+mandatory choices cannot be canceled away or granted twice.
 
 ### Skill-based attribute growth
 
@@ -123,4 +124,4 @@ Adventure movement belongs to the hero and no longer falls simply because the ar
 
 [Adventure Magic](Adventure-Magic) explains the five travel spells, how to unlock them at Mage Guilds, their costs and the shared limit of one adventure spell per hero each day.
 
-For the complete set of alternatives, browse the [Skill roster](Skills). Creature categories and placement exceptions are summarized in [Creatures](Creatures).
+For the complete set of alternatives, browse the [Skill roster](Skills). Creature categories and ordinary recruitment are summarized in [Creatures](Creatures).

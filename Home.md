@@ -4,9 +4,9 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**0.89.2 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required**, including when upgrading from 0.89.1; keep backups and the matching older version to continue older games.
+**0.91 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required**, including when upgrading from 0.90; keep backups and the matching older version to continue older games.
 
-Current rules include [Command slots and enhancements](Progression#command-and-army-slots), [Authority, Warfare and Leadership](Skills-Martial), the [32-entry hero-specialty revision](Heroes#creature-specialties), [Magic Arrow Overcharge](Spells-Sorcery#magic-arrow-overcharge), and [Conflux Elemental Attunement](Skills-Faction#elemental-attunement). Neutral size defaults to 100% of ordinary map-generated counts, with no Leadership calibration; independent recruitment growth remains 50%.
+Current rules include [Leadership efficiency and unrestricted slots](Progression#leadership-and-unrestricted-army-slots), [Authority, Warfare and Discipline](Skills-Martial), the [32-entry hero-specialty revision](Heroes#creature-specialties), [Magic Arrow Overcharge](Spells-Sorcery#magic-arrow-overcharge), and [Conflux Elemental Attunement](Skills-Faction#elemental-attunement). Neutral size defaults to 100% of ordinary map-generated counts, with no Leadership calibration; independent recruitment growth remains 50%.
 
 The [Fast / Full quick-combat selector](Combat#quick-combat-ai) introduced in 0.89.1 remains a search-quality/performance choice. Some battles and AI turns remain slow. Balance and selected artwork remain provisional.
 
@@ -16,7 +16,7 @@ Read the [short gameplay and artwork overview](https://github.com/thegandalf196/
 
 | Topic | What you will find |
 | --- | --- |
-| [Hero progression](Progression) | Attributes, Command slots/enhancements, Skill ranks, one-per-tier perks and offering probabilities. |
+| [Hero progression](Progression) | Attributes, Leadership efficiency, unrestricted slots and immediate rank-and-perk progression. |
 | [Combat rules](Combat) | Hero actions, creature activations, Speed/Initiative, damage reduction, Frozen and Shatter. |
 | [Orders](Orders) | All eight Orders, formulas, targets and restrictions. |
 | [Town creature roster](Creature-Roster) | All 126 town recruits: combat statistics, costs, growth and categories. |
@@ -49,9 +49,13 @@ require review and consent; the game does not submit an issue for you. Read the
 before sharing files. Optional release notifications link to newer Windows or
 Linux player downloads; downloading and installing remain your choice.
 
+Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), adding [Mummy alternatives](Creatures#mummies-and-royal-mummies) to an attended Necropolis Tomb's shared stock. Castle's [construction progression](Towns#castle-core-barracks-and-elite-griffin-tower) places the Core Barracks before the Elite Griffin Tower with exchanged building prices.
+
 ## Save compatibility
 
-**0.89.2 requires a new game.** Earlier saves, including 0.89.1, are not converted or rewritten. Keep backups and the matching older version for those games.
+These pages describe 0.91. Earlier 0.90 packages use their persistent Command rules. Use the documentation matching your installed version.
+
+**0.91 requires a new game in format 1159.** Earlier saves, including 0.90, are not converted or rewritten. Keep backups and the matching older version for those games.
 
 ## Known issues
 

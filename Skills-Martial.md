@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-Current new-game rules distinguish **Command** (army progression), **Authority** (a Skill that adds Command), **Warfare** (Order training) and **Leadership** (Morale and cohesion).
+Version 0.91 distinguishes **Leadership** (stack damage efficiency), **Authority** (Leadership specialization), **Warfare** (Order training) and **Discipline** (Morale and cohesion).
 
 ## Offense
 
@@ -99,7 +99,7 @@ Current new-game rules distinguish **Command** (army progression), **Authority**
 | Expert | **Fortification Engineer** | When defending a fortified town, defensive towers use 125% of the hero's Siege rating and may be manually targeted. |
 | Expert | **Counter-Battery** | Ballistae and defensive towers may target enemy war machines and deal +50% final damage against them. |
 
-## Leadership
+## Discipline
 
 **Availability:** All heroes.
 
@@ -116,7 +116,7 @@ Current new-game rules distinguish **Command** (army progression), **Authority**
 | Advanced | **Veteran Cohesion** | The first time a friendly stack falls below 50% of its maximum HP during combat, it gains +2 Morale for the rest of that combat. |
 | Advanced | **Hold Fast** | Friendly stacks that Defend or are affected by Hold the Line! treat negative Morale as 0 until their next activation. |
 | Expert | **Unbreakable** | The first negative Morale trigger against the army each round is ignored. |
-| Expert | **Heroic Spirit** | On accepted Order issuance, each positive point of actual hero Morale adds +5 percentage points of Order Efficiency, capped at +30. Fixed bases are unchanged. Slot-specific Courage is not hero Morale; no additional Hero Action is granted. |
+| Expert | **Heroic Spirit** | On accepted Order issuance, each positive point of actual hero Morale adds +5 percentage points of Order Efficiency, capped at +30. Fixed bases are unchanged; no additional Hero Action is granted. |
 
 ## Recruitment
 
@@ -162,23 +162,30 @@ The former extra-Order and activation-reordering perks are replaced by passive e
 
 ## Authority
 
-**Availability:** All heroes, with class-weighted offers.
+**Availability:** All heroes, with the retained class-weighted offers.
 
-**Ranks:** **+1 / +2 / +3 Command in total**, added to class progression. These are not cumulative rank awards. See [Command and army slots](Progression#command-and-army-slots) for unlocks and enhancement choices.
+**Ranks:** **+15% / +30% / +45% effective Leadership total**. Ranks replace one
+another. Stacks already at full efficiency gain no independent damage increase.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Offensive Drills** | Creatures occupying Core slots gain +2 Creature Attack. |
-| Basic | **Defensive Drills** | Creatures occupying Core slots gain +2 Creature Defense. |
-| Basic | **Conditioning** | Creatures occupying Core slots gain +10% maximum HP. |
-| Basic | **Battle Readiness** | Creatures occupying Core slots gain +1 Initiative. |
-| Advanced | **Officer Corps** | Creatures occupying Elite slots gain +2 Creature Attack and +2 Creature Defense. |
-| Advanced | **Maneuver Training** | Creatures occupying any army slot gain +1 battlefield Speed; adventure Movement is unchanged. |
-| Advanced | **Counterattack Training** | Creatures occupying any army slot gain +1 ordinary retaliation per round. |
-| Advanced | **Protective Training** | Creatures occupying any army slot take 10% less magical damage. |
-| Expert | **Veteran Corps** | Creatures occupying Core slots deal +15% direct creature-attack damage. |
-| Expert | **Grand Marshal** | Creatures occupying Elite and Champion slots deal +10% direct creature-attack damage. |
+| Basic | **Massed Ranks** | Increases effective Leadership by +25% when calculating capacity for Core creatures. |
+| Basic | **Veteran Cadre** | Increases effective Leadership by +25% when calculating capacity for Elite and Champion creatures. |
+| Basic | **Familiar Standards** | Increases effective Leadership by +20% when calculating capacity for creatures belonging to the hero's native faction. |
+| Basic | **Foreign Legion** | Increases effective Leadership by +30% when calculating capacity for creatures not belonging to the hero's native faction. |
+| Advanced | **Officer Corps** | Increases effective Leadership by +25% for creatures without an intrinsic ranged attack. |
+| Advanced | **Missile Command** | Increases effective Leadership by +25% for creatures with an intrinsic ranged attack. |
+| Advanced | **Regimental Organization** | Increases effective Leadership by +25% for all stacks when the battle-start army has at least three distinct creature lines and no repeated lines. Upgrades belong to their base creature line. |
+| Advanced | **Combined Arms** | Increases effective Leadership by +35% for all stacks when the battle-start army includes Core, Elite and Champion creature lines. Temporary summons do not change eligibility. |
+| Expert | **Grand Marshal** | Increases effective Leadership by +25% for all stacks. |
+| Expert | **Master of Legions** | Increases effective Leadership by +50% when calculating capacity for Core creatures. |
 
-Authority perks apply by the **occupied slot's grade**, including to a creature using Assimilation or its specialist's placement exception. They are standing bonuses, separate from the Command enhancement chosen at each milestone. Maneuver Training changes battlefield movement only. Counterattack Training retains normal retaliation eligibility and cannot improve unlimited retaliation. Protective Training and Warding are independent magical mitigation sources, subject to ordinary penetration and the final 95% reduction limit. The two Expert damage perks include magical creature attacks and retaliations; hero spells, healing, reflection and damage-over-time are excluded.
+Rank and applicable Basic/Advanced/Expert percentages add before a single final
+rounding: `floor(hero Leadership × (1 + rank + Basic + Advanced + Expert))`.
+Creature tiers are their actual categories. Shooter perks use intrinsic ranged
+capability, irrespective of the current action. Base and upgraded forms are one
+line for Regimental Organization. Composition conditions use the permanent
+battle-start army, excluding temporary summons, and remain fixed during combat.
+These perks grant no unrelated creature-stat, slot or Command enhancement.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)

@@ -4,11 +4,25 @@
 
 ## Hero actions and creature activations
 
-A hero normally has **one Hero Action each combat round**, spent on either a Spell or an Order. Orders cost no Mana. Command is unspent; Warfare and Heroic Spirit grant no extra Hero Action. Automatic faction spells retain their own rules. See the [Order reference](Orders), [spellcasting rules](Spells#learning-and-casting) and [faction Skills](Skills-Faction).
+A hero normally has **one Hero Action each combat round**, spent on either a Spell or an Order. Orders cost no Mana. Persistent army Command is retired; Warfare and Heroic Spirit grant no extra Hero Action. Automatic faction spells retain their own rules. See the [Order reference](Orders), [spellcasting rules](Spells#learning-and-casting) and [faction Skills](Skills-Faction).
 
 ## Quick combat AI
 
 **Settings → Battle → Quick combat AI → Fast / Full** selects the search used for human Quick Combat and AI-versus-AI auto-resolved battles. **Fast** is the default introduced in 0.89.1; reduced search can change actions and casualties. **Full** uses the reference search and may take longer. Manual battles and visible Autofight retain their ordinary controller choices. This is not a universal speedup guarantee.
+
+## Leadership Efficiency
+
+[Leadership](Progression#leadership-and-unrestricted-army-slots) independently
+reduces ordinary direct creature-attack damage above each stack's full-efficiency
+capacity. Melee, ranged and retaliations include the same modifier, including
+magical creature attacks. HP and unrelated stats remain intact. Hero spells,
+war machines, independent spell abilities, reflection, healing and damage-over-time
+are excluded. Damage previews use the same calculation. The battlefield setting
+changes badge visibility only; right-click detail remains available.
+
+## Reach attacks
+
+Reach is a melee attack across a clear straight corridor. Its lance cursor and ability help show the attacker's effective maximum hex distance, not the distance to the hovered target. Wisps' five intervening hexes give a maximum distance of **6**. Ordinary attack legality and damage classification still apply; Reach is not shooting or a spell.
 
 ## Speed and Initiative
 

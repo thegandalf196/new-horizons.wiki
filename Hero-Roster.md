@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Heroes and specialties](Heroes) · [Hero roster](Hero-Roster) · [Classes](Classes) · [Progression](Progression) · [Skills](Skills)
 
-These are the ordinary new-game development starts for **all 144 heroes with authored New Horizons starting profiles**. Each row lists the hero's current class, both starting Skills with their ranks, and the starting perk. The faction Skill is included in the Skill column. Map and campaign availability rules still apply.
+These are the ordinary new-game development starts for **all 144 heroes with authored New Horizons starting profiles**. Each row lists the hero's current class, both starting Skills with their ranks, and the explicitly authored starting perk. Any additional missing perk tiers are resolved through the mandatory starting-rank choices described under [Progression](Progression#skills-and-perk-tiers). The faction Skill is included in the Skill column. Map and campaign availability rules still apply.
 
 Scenario-authored starts and older saved campaigns can differ. This roster does not list starting armies, spellbooks/equipment, biographies or every specialty; see [Heroes and specialties](Heroes) for the currently documented individual effects. Campaign-only and special heroes are outside this standard roster.
 
@@ -109,7 +109,7 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Septienna** | Necromancer | Basic [Spellcraft](Skills-Magic#spellcraft); Basic [Necromancy](Skills-Faction#necromancy) | Arcane Focus ([Spellcraft](Skills-Magic#spellcraft)) |
 | **Aislinn** | Necromancer | Basic [Necromancy](Skills-Faction#necromancy); Basic [Spellcraft](Skills-Magic#spellcraft) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
 | **Sandro** | Necromancer | Basic [Necromancy](Skills-Faction#necromancy); Basic [Spellcraft](Skills-Magic#spellcraft) | Spell Penetration ([Spellcraft](Skills-Magic#spellcraft)) |
-| **Nimbus** | Necromancer | Basic [Learning](Skills-Adventure#learning); Basic [Necromancy](Skills-Faction#necromancy) | Eagle Eye ([Learning](Skills-Adventure#learning)) |
+| **Seth** | Necromancer | Basic [Learning](Skills-Adventure#learning); Basic [Necromancy](Skills-Faction#necromancy) | Eagle Eye ([Learning](Skills-Adventure#learning)) |
 | **Thant** | Necromancer | Basic [Wisdom](Skills-Magic#wisdom); Basic [Necromancy](Skills-Faction#necromancy) | Mysticism ([Wisdom](Skills-Magic#wisdom)) |
 | **Xsi** | Necromancer | Basic [Necromancy](Skills-Faction#necromancy); Basic [Shadow Magic](Skills-Magic#shadow-magic) | Withering Touch ([Shadow Magic](Skills-Magic#shadow-magic)) |
 | **Vidomina** | Necromancer | Basic [Learning](Skills-Adventure#learning); Advanced [Necromancy](Skills-Faction#necromancy) | Scholar ([Learning](Skills-Adventure#learning)) |
@@ -145,11 +145,11 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Jabarkas** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Archery](Skills-Martial#archery) | Target Caller ([Archery](Skills-Martial#archery)) |
 | **Shiva** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
 | **Gretchin** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Logistics](Skills-Adventure#logistics) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
-| **Krellion** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Leadership](Skills-Martial#leadership) | Steadfast ([Leadership](Skills-Martial#leadership)) |
+| **Krellion** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Discipline](Skills-Martial#discipline) | Steadfast ([Discipline](Skills-Martial#discipline)) |
 | **Crag Hack** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Offense](Skills-Martial#offense) | Shock Assault ([Offense](Skills-Martial#offense)) |
 | **Tyraxor** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Battlecraft](Skills-Martial#battlecraft) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
 | **Gird** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Spellcraft](Skills-Magic#spellcraft) | Arcane Focus ([Spellcraft](Skills-Magic#spellcraft)) |
-| **Vey** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Leadership](Skills-Martial#leadership) | Inspirational Leader ([Leadership](Skills-Martial#leadership)) |
+| **Vey** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Discipline](Skills-Martial#discipline) | Inspirational Leader ([Discipline](Skills-Martial#discipline)) |
 | **Dessa** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Logistics](Skills-Adventure#logistics) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
 | **Terek** | Shaman | Basic [Battlecraft](Skills-Martial#battlecraft); Basic [Bloodrage](Skills-Faction#bloodrage) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
 | **Zubin** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
@@ -162,7 +162,7 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | Hero | Class | Starting Skills | Starting perk |
 | --- | --- | --- | --- |
 | **Bron** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Armorer](Skills-Martial#armorer) | Countercharge ([Armorer](Skills-Martial#armorer)) |
-| **Drakon** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Leadership](Skills-Martial#leadership) | Steadfast ([Leadership](Skills-Martial#leadership)) |
+| **Drakon** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Discipline](Skills-Martial#discipline) | Steadfast ([Discipline](Skills-Martial#discipline)) |
 | **Wystan** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Archery](Skills-Martial#archery) | Target Caller ([Archery](Skills-Martial#archery)) |
 | **Tazar** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Armorer](Skills-Martial#armorer) | Pavise ([Armorer](Skills-Martial#armorer)) |
 | **Alkin** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
@@ -189,7 +189,7 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Monere** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Logistics](Skills-Adventure#logistics) | Scouting ([Logistics](Skills-Adventure#logistics)) |
 | **Erdamon** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Armorer](Skills-Martial#armorer) | Countercharge ([Armorer](Skills-Martial#armorer)) |
 | **Fiur** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Executioner ([Offense](Skills-Martial#offense)) |
-| **Kalt** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Leadership](Skills-Martial#leadership) | Steadfast ([Leadership](Skills-Martial#leadership)) |
+| **Kalt** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Discipline](Skills-Martial#discipline) | Steadfast ([Discipline](Skills-Martial#discipline)) |
 | **Luna** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Brissa** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Nature Magic](Skills-Magic#nature-magic) | Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
 | **Ciele** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Stormcaller ([Havoc Magic](Skills-Magic#havoc-magic)) |
@@ -199,4 +199,4 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Gelare** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Merchant Prince ([Estates](Skills-Adventure#estates)) |
 | **Grindan** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Prosperity ([Estates](Skills-Adventure#estates)) |
 
-Class-base starting attributes and fixed growth are listed in [Classes](Classes). A starting perk is a separate choice from its parent Skill rank; it does not imply that all alternatives from that tier are learned.
+Class-base starting attributes and fixed growth are listed in [Classes](Classes). Each acquired starting Skill rank requires one perk of its tier. Listed authored perks are preserved; missing tiers require a choice. Only one alternative from a tier is learned.

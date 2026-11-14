@@ -25,7 +25,7 @@
 
 **Availability:** All heroes.
 
-**Ranks:** Eligible neutral stacks may offer to join if their Army Value is no more than **25% / 50% / 75%** of your current army's value. Joining normally costs their ordinary recruitment Gold; unlocked Command slots and tier permissions still apply.
+**Ranks:** Eligible neutral stacks may offer to join if their Army Value is no more than **25% / 50% / 75%** of your current army's value. Joining normally costs their ordinary recruitment Gold; the ordinary seven-slot army limit still applies. Leadership affects attack efficiency rather than admission.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
@@ -96,7 +96,7 @@ Seasoned Adventurer improves only permanent primary Attribute rewards from train
 
 **Duel Lessons:** After defeating an enemy hero, gain **floor(10% of that hero's total accumulated XP)**. An enemy hero with **20,000 XP grants 2,000 bonus XP**. Snapshot that total before defeat cleanup or removal. Add the raw bonus after ordinary combat XP calculation, without multiplying it again. Your own level cost or remaining gap is irrelevant.
 
-**Prodigy** grants three ordinary level-ups once on acquisition, subject to the normal level cap. Normal stats, choices and level-triggered specialties apply; XP multipliers do not enlarge the grant. Thane's Sage of the Ages therefore keeps its normal Spell Power and Knowledge gains. Nimbus, Sanya and Geon retain their Learning XP scaling; their extra-spell-count bonuses are removed now that Scholar and Eagle Eye learn all eligible spells.
+**Prodigy** grants three ordinary level-ups once on acquisition, subject to the normal level cap. Normal stats, choices and level-triggered specialties apply; XP multipliers do not enlarge the grant. Thane's Sage of the Ages therefore keeps its normal Spell Power and Knowledge gains. Sanya and Geon retain their Learning XP scaling; their extra-spell-count bonuses are removed now that Scholar and Eagle Eye learn all eligible spells. Seth replaces Nimbus's personal XP specialty with [Ancient Oaths](Heroes), preserving his starting Learning and its ordinary XP bonus.
 
 ## Luck
 
@@ -104,7 +104,7 @@ Seasoned Adventurer improves only permanent primary Attribute rewards from train
 
 **Ranks:** Your army gains **+1 / +2 / +3 Luck** in total.
 
-Hero Luck checks the original action once. Mirrors and reflections follow that result rather than earning fresh rolls or Mana refunds; later damage from the same spell keeps its original result. Nonpositive hero Luck cannot trigger these hero perks. Heroic Spirit uses positive Morale instead, as described under [Leadership](Skills-Martial#leadership).
+Hero Luck checks the original action once. Mirrors and reflections follow that result rather than earning fresh rolls or Mana refunds; later damage from the same spell keeps its original result. Nonpositive hero Luck cannot trigger these hero perks. Heroic Spirit uses positive Morale instead, as described under [Discipline](Skills-Martial#discipline).
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
