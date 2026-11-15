@@ -91,7 +91,7 @@ Expert alternatives, with exactly one selected perk from each acquired rank.
 
 **Basic Skill + Basic perk → Advanced Skill + Advanced perk → Expert Skill + Expert perk.**
 
-A level-up offers class-weighted secondary Skills. Confirm one, then immediately
+A level-up offers class-weighted secondary Skills. The left Skill offer upgrades a learned non-Expert Skill; the right offers a new eligible Skill. Each category uses the existing class weights. If one category has no eligible choice, fill its position from the other eligible category without duplication; restrictions and the eight-Skill limit still apply. Confirm one, then immediately
 choose one perk from the complete eligible pool for its new rank in a separate
 mandatory modal. Perks are not randomly narrowed to two, and there are no
 independent ordinary perk-only level-ups. Connoisseur retains its optional
@@ -99,8 +99,7 @@ one-Skill reroll where a valid replacement exists.
 
 Witch Huts, Scholars, map/quest/script rewards and other legitimate rank grants
 use the same progression. Multiple ranks grant their missing tiers in order;
-unchanged ranks grant nothing. Starting, predefined and recruited heroes also
-resolve missing tiers, preserving valid authored starting perks. AI chooses
+unchanged ranks grant nothing. All configured heroes start new games with one fitting authored perk for every tier of their final normalized starting Skills. Existing valid authored choices take precedence; custom or unsupported initial configurations receive deterministic valid initial completion rather than an opening perk modal. Seth starts with **Grave Knowledge** for Basic Necromancy and **Eagle Eye** for Basic Learning. These defaults never choose perks gained through later level-ups or external advancement. AI chooses
 without a human modal. Pending selections survive interruptions and save/load;
 mandatory choices cannot be canceled away or granted twice.
 
@@ -125,3 +124,7 @@ Adventure movement belongs to the hero and no longer falls simply because the ar
 [Adventure Magic](Adventure-Magic) explains the five travel spells, how to unlock them at Mage Guilds, their costs and the shared limit of one adventure spell per hero each day.
 
 For the complete set of alternatives, browse the [Skill roster](Skills). Creature categories and ordinary recruitment are summarized in [Creatures](Creatures).
+
+## Daily Movement growth
+
+Heroes gain **+1 maximum daily Movement per level gained**, added after percentage bonuses to base Movement (including Logistics) and before percentage bonuses to total Movement. With no other modifiers, level `n` has `200 + (n - 1)` maximum Movement. This applies to both land and sea; creature combat Speed remains unrelated. Historical captured rules without this growth retain their previous allowance.

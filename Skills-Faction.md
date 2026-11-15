@@ -37,16 +37,18 @@ captured Skill and perk effects.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Fleetfoot** | During its first real Creature Activation each combat, each friendly ordinary creature stack gains +1 Speed. Waiting spends this first-activation benefit; the delayed activation does not gain it again. |
-| Basic | **Patient Hunter** | The first actual physical creature attack after a friendly stack Waits deals +15% damage, including an ordinary retaliation if it occurs first. A rejected or unperformed attack does not consume the benefit. |
-| Basic | **Dappled Cover** | While Waiting for its delayed activation, a friendly ordinary creature stack takes 20% less physical ranged damage. The protection ends when its delayed activation begins. |
-| Basic | **Measured Advance** | A primary voluntary melee attack deals +10% physical damage after the attacker actually moves at least 1 hex and no more than half its current movement Speed, rounded down. Stationary attacks, retaliation, collateral, reactions and follow-up attacks do not receive this bonus. |
-| Advanced | **Covering Fire** | After a damaging physical ranged strike, including actual ranged collateral damage, adjacent friendly ordinary creature stacks gain 15% protection against physical ranged damage until their next real activation. Adjacency uses the resolved creature footprints; the guard refreshes without stacking. |
-| Advanced | **Crossfire** | A primary physical ranged attack deals +15% damage against an enemy already damaged by a different friendly shooter this round. Actual physical ranged collateral damage can establish this record, but secondary and collateral hits do not receive the bonus. The record resets each round. |
-| Advanced | **Disruptive Strike** | A damaging primary physical melee attack reduces its enemy victim's Initiative by 15% until that victim's next real activation. Reapplication refreshes the penalty without stacking. |
-| Advanced | **Quick Redeployment** | After genuinely Defending, a friendly ordinary creature stack gains +2 Speed during its next real activation only. This grants neither movement outside that activation nor an additional activation. |
-| Expert | **Perfect Moment** | A positive creature Lucky Strike deals a total of 3.5 times its normal physical damage. This does not add Luck, force a Lucky Strike, or affect hero spell Luck. |
-| Expert | **Wild Hunt** | Once per round, the first enemy ordinary creature stack destroyed by a friendly physical creature attack grants friendly ordinary creatures +2 Speed for the rest of that round. Ordinary retaliation and collateral can qualify; a death prevented by Rebirth does not. No additional activation is granted. |
+| Basic | **Hunting Pack** | Centaurs and Centaur Captains deal +25% attack damage against targets adjacent to another friendly Rampart creature. The attacker does not count as the adjacent supporting creature. The bonus applies to normal attacks and retaliations without granting another action. |
+| Basic | **Dwarven Hardiness** | Negative temporary spells on your Dwarves and Battle Dwarves last at most one combat round. This caps temporary spell duration in combat rounds, not until the next creature activation. It does not grant Poison, Disease or Bleeding immunity and does not shorten beneficial spells. |
+| Basic | **Disarming Shot** | Damaging ranged hits by your Elves and Grand Elves consume one of the enemy target’s remaining finite retaliations. Retaliations cannot fall below zero. Unlimited retaliations remain unlimited. This neither grants an action nor changes normal retaliation restrictions. |
+| Basic | **Briar Grip** | Enemies bound by your Dendroids deal 20% less attack and retaliation damage while that binding remains active. Applies only to victims of your Dendroid Guards’ or Dendroid Soldiers’ binding; ordinary Entangle alone does not qualify. The reduction ends when the binding ends. |
+| Advanced | **Evergreen Blessings** | Your beneficial temporary hero spells last two additional combat rounds on friendly Rampart creatures. Only beneficial hero spell effects with a temporary combat-round duration qualify. Instantaneous, permanent and other duration types are unchanged. |
+| Advanced | **Silver Wings** | Your Pegasi and Silver Pegasi increase their enemy-hero spell-cost penalty by 2 Mana. This enhances their native Magic Damper. Multiple qualifying stacks do not stack this additional Mana penalty. |
+| Advanced | **Sacred Grove** | Your Unicorn aura protects beneficial spells on friendly creatures from enemy Dispel. Unicorns and War Unicorns use their existing aura range. Protection does not prevent normal expiration, consumption or your own Dispel. |
+| Advanced | **Kindred Flame** | Breath attacks by your Green and Gold Dragons do not damage friendly creatures. The attack keeps its normal breath geometry and damage against enemies; it creates neither extra targets nor additional attacks. |
+| Expert | **Perfect Moment** | A positive creature Lucky Strike deals 3.5 times total normal physical damage. This neither adds Luck nor forces a positive trigger and does not affect hero spell Luck. |
+| Expert | **Ancient Accord** | Your beneficial hero spells bypass the native spell-level immunity of friendly Rampart creatures. Bypasses only the creature’s intrinsic spell-level immunity for your beneficial hero spells. Artifact immunities, blanket immunities and protection against hostile spells remain unchanged. |
+
+New games use this creature-family pool. Older captures retain their original perk meanings. None of these perks grants an additional action.
 
 ## Metamagic
 

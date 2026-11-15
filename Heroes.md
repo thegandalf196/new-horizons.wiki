@@ -4,11 +4,30 @@
 
 These are the current new-game specialties. The 32-entry revision introduced in 0.89 includes 25 mechanical changes, six reaffirmed effects and Erdamon's rename; the table below also retains Wystan and Dace. **0.91 requires a new game**, including when upgrading from 0.90. Older saves are not converted or modified; use their matching release to continue them. Historical descriptions below are reference notes.
 
-Find every standard hero's starting Skills and perk in the [144-hero roster](Hero-Roster), and compare all 18 classes' base attributes and growth in [Classes](Classes). Selected individual specialties are described below.
+Find every standard hero's starting Skills and perks in the [144-hero roster](Hero-Roster), and compare all 18 classes' base attributes and growth in [Classes](Classes). Selected individual specialties are described below.
 
 ## Classes
 
 **Halon is a Battle Mage; Thane is a Wizard.** Academy uses the original Tower faction slot. Class progression and individual specialties are distinct from the [faction Skill](Skills-Faction) shared by the town's heroes.
+
+## Conflux identities and portraits
+
+**Veyra** is the new default display name for Pasis, and **Orun** for Monere.
+They remain the same existing heroes, retaining their classes, starting armies,
+Skills and creature specialties. Their selected Wisp portraits and biographies
+change; this adds no hero slots or new gameplay effects. Custom scenario names,
+portraits and biographies keep their ordinary precedence over defaults.
+
+Fiur, Lacus and Kalt also receive their selected new large and small portraits.
+Their names, biographies and gameplay remain unchanged.
+
+### Veyra
+
+For years, travelers crossing the borderlands followed a pale light that passed unhindered through fallen towers and sealed gates. That light was Veyra, a Wisp drawn to the stubborn courage of mortal explorers. She joined the Conflux after guiding a lost elemental host home, and now leads her kind along paths no living scout can follow.
+
+### Orun
+
+Orun spent ages beside a shattered elemental gateway, gathering Wisps scattered by its collapse. He taught them to hold formation and strike together rather than drift alone. When the Conflux called, he brought his silent host, determined that these wandering sparks would never again be left without a guardian.
 
 ## Creature specialties
 
@@ -35,7 +54,7 @@ These 34 ordinary creature-specialist entries are distinct from the bespoke spec
 | **Gretchin** | **Goblin Frenzy** | Each Goblin and Hobgoblin stack deals +50% final damage with its first ordinary attack or retaliation strike in combat. This bonus is consumed once and does not rearm after resurrection. |
 | **Aeris** | **Perfect Mount** | Pegasi and Silver Pegasi are immune to all magical damage. Non-damaging magical effects remain applicable unless another ability prevents them. |
 | **Theodorus** | **Nullifying Shot** | Each successful ranged attack by Magi has a 20% chance to dispel every positive temporary magical effect from its target; Arch Magi have a 40% chance. |
-| **Pasis** | **Prismatic Screen** | Ordinary creature stacks adjacent to same-army Wisps or Greater Wisps take 15% less direct magical damage through the ordinary magical-protection rules. Multiple screens do not stack. Mind control does not transfer this passive aura's army affiliation. |
+| **Veyra** | **Prismatic Screen** | Ordinary creature stacks adjacent to same-army Wisps or Greater Wisps take 15% less direct magical damage through the ordinary magical-protection rules. Multiple screens do not stack. Mind control does not transfer this passive aura's army affiliation. |
 | **Korbac** | **Evasive Flight** | Serpent Flies and Dragon Flies gain 3% physical damage reduction per hex voluntarily traveled immediately before their strike, against only the ordinary melee retaliation from that strike. Pre-emptive and collateral damage are unchanged. |
 | **Tyraxor** | **Rider's Exploit** | Wolf Riders and Wolf Raiders deal +20% final primary ordinary melee damage against targets with no remaining ordinary retaliation allowance. Attack-side retaliation blocking and temporary inability alone do not qualify; no extra strike or retaliation is granted. |
 | **Kalt** | **Rising Tide** | Each native, unborrowed Water and Ice Elemental stack gains 1 temporary creature at the beginning of each combat round. Borrowed forms pause growth with no backpay. Temporary creatures disappear after combat; no new stack or action is created. Positive growth uses the existing First Aid Tent healing visual. |

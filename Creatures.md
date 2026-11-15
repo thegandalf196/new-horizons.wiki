@@ -30,7 +30,7 @@ A Cabir Master stack can use **Repair once per battle**, without spending hero M
 
 ## Conflux: Wisps
 
-Conflux gains the **Wisp → Greater Wisp** Core line. Both forms use updated creature portraits. Pasis and Monere's creature specialties now follow Wisps rather than Psychic/Magic Elementals.
+Conflux gains the **Wisp → Greater Wisp** Core line. Both forms use updated creature portraits. Veyra and Orun's creature specialties follow Wisps rather than Psychic/Magic Elementals; these are the existing Pasis and Monere identities with [updated default names and portraits](Heroes#conflux-identities-and-portraits).
 
 Their [recruitment and statistics](Creature-Roster#conflux) appear in the Conflux roster. They can pass through occupied creature hexes and use **long-reach melee attacks without retaliation**. They are not shooters. Both have an intrinsic **95% spell-damage reduction**; this protects against damage rather than making them immune to every spell. Their attack uses the Magic Arrow sound.
 
@@ -45,6 +45,11 @@ Air, Water, Fire and Earth Elementals and their upgrades share the same base wee
 Air emphasizes movement and Initiative; Water favors durability and control; Fire emphasizes offense; Earth favors HP and Defense. Plasma Elementals fly. The other base forms and Ice/Magma Elementals move on the ground.
 
 **Water Elementals and Ice Elementals each occupy one battlefield hex.**
+
+The 0.91.1 graphical update gives both creatures their selected faceless, eyeless
+water/ice ribbon designs, including combat and adventure animations, map attack
+poses and portraits. Ice projectile artwork and alignment are also updated.
+Their creature identities, names, statistics and abilities remain unchanged.
 
 Storm Elementals remain shooters with **16 shots**, ignoring ordinary ranged obstacle penalties while retaining ordinary distance and adjacent-enemy shooting penalties. **Ice Elementals have zero shots and fight in melee.**
 

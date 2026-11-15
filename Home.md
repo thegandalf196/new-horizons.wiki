@@ -4,13 +4,17 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**0.91 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required**, including when upgrading from 0.90; keep backups and the matching older version to continue older games.
+**0.91.1 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required when upgrading from 0.90 or earlier**; keep backups and the matching older version to continue older games.
+
+This update also adds [authored initial perks and split Skill offers](Progression#skills-and-perk-tiers), [daily Movement growth](Progression#daily-movement-growth), and the revised [Sylvan Tactics creature-family perks](Skills-Faction#sylvan-tactics).
 
 Current rules include [Leadership efficiency and unrestricted slots](Progression#leadership-and-unrestricted-army-slots), [Authority, Warfare and Discipline](Skills-Martial), the [32-entry hero-specialty revision](Heroes#creature-specialties), [Magic Arrow Overcharge](Spells-Sorcery#magic-arrow-overcharge), and [Conflux Elemental Attunement](Skills-Faction#elemental-attunement). Neutral size defaults to 100% of ordinary map-generated counts, with no Leadership calibration; independent recruitment growth remains 50%.
 
 The [Fast / Full quick-combat selector](Combat#quick-combat-ai) introduced in 0.89.1 remains a search-quality/performance choice. Some battles and AI turns remain slow. Balance and selected artwork remain provisional.
 
 Read the [short gameplay and artwork overview](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md) for the broad comparison. [Downloads and installation instructions](https://github.com/thegandalf196/new-horizons/releases) are supplied with the releases. Your own Heroes III Complete installation is required; original game assets are not included.
+
+The 0.91.1 corrective update adds [Veyra/Orun and the five Conflux portrait pairs](Heroes#conflux-identities-and-portraits), alongside the complete [Water/Ice graphical replacements](Creatures#the-four-elemental-lines-become-elite). It retains the 0.91 Leadership system and save format 1159. Existing games retain their captured progression, Movement and Sylvan rules.
 
 ## Browse the wiki
 
@@ -32,7 +36,7 @@ Read the [short gameplay and artwork overview](https://github.com/thegandalf196/
 
 The Skill/perk and ordinary combat spell rosters are covered in full. Starting Skills and perks are listed for all 144 authored hero profiles, alongside all 18 classes' base attributes and growth. Individual specialty descriptions still cover selected heroes. All 126 ordinary town recruits have statistics and recruitment entries; individual ability notes currently focus on selected changed lines. Town coverage explains Guilds and adventure magic, rather than every building and prerequisite.
 
-Still to add: hero armies, spellbooks/equipment, biographies and the remaining individual specialties; further creature ability descriptions and dwelling construction costs; town-building tables; artifacts; and dedicated siege/war-machine and adventure-control guides. Future systems such as Governors and Caravans are distinguished below.
+Still to add: hero armies, spellbooks/equipment, most biographies and the remaining individual specialties; further creature ability descriptions and dwelling construction costs; town-building tables; artifacts; and dedicated siege/war-machine and adventure-control guides. Future systems such as Governors and Caravans are distinguished below.
 
 ## Spellbook, reporting and updates
 
@@ -53,7 +57,7 @@ Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), adding [Mu
 
 ## Save compatibility
 
-These pages describe 0.91. Earlier 0.90 packages use their persistent Command rules. Use the documentation matching your installed version.
+These pages describe 0.91.1. It retains the 0.91 Leadership rules and format 1159; 0.91 saves remain format-compatible. Earlier 0.90 packages use their persistent Command rules. Use the documentation matching your installed version.
 
 **0.91 requires a new game in format 1159.** Earlier saves, including 0.90, are not converted or rewritten. Keep backups and the matching older version for those games.
 
