@@ -33,13 +33,13 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 
 ## Rampart
 
-Sylvan perk names below refer to the next update; published 0.91.2 uses the preceding captured names and effects.
+Sylvan perk names below follow 0.92.0; earlier games retain their captured names and effects.
 
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
 | **Mephala** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Armorer](Skills-Martial#armorer) | Fleetfoot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Pavise ([Armorer](Skills-Martial#armorer)) |
 | **Ufretin** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Warcasting](Skills-Magic#warcasting) | Fleetfoot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Spellward ([Warcasting](Skills-Magic#warcasting)) |
-| **Jenova** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Estates](Skills-Adventure#estates) | Hunting Pack ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Land Surveyor ([Estates](Skills-Adventure#estates)) |
+| **Jenova** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Estates](Skills-Adventure#estates) | Hunting Pack ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Supervisor ([Estates](Skills-Adventure#estates)) |
 | **Ryland** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Diplomacy](Skills-Adventure#diplomacy) | Dappled Cover ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Negotiator ([Diplomacy](Skills-Adventure#diplomacy)) |
 | **Thorgrim** | Ranger | Basic [Warcasting](Skills-Magic#warcasting); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Spellward ([Warcasting](Skills-Magic#warcasting)); Fleetfoot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
 | **Ivor** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Archery](Skills-Martial#archery) | Patient Hunter ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Target Caller ([Archery](Skills-Martial#archery)) |
@@ -63,7 +63,7 @@ Sylvan perk names below refer to the next update; published 0.91.2 uses the prec
 | **Neela** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Armorer](Skills-Martial#armorer) | Arcane Shield ([Metamagic](Skills-Faction#metamagic)); Iron Discipline ([Armorer](Skills-Martial#armorer)) |
 | **Torosar** | Battle Mage | Basic [War Machines](Skills-Martial#war-machines); Basic [Metamagic](Skills-Faction#metamagic) | Master Gunner ([War Machines](Skills-Martial#war-machines)); Arcane Shield ([Metamagic](Skills-Faction#metamagic)) |
 | **Fafner** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Lingering Magic ([Metamagic](Skills-Faction#metamagic)); Spellward ([Warcasting](Skills-Magic#warcasting)) |
-| **Rissa** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Estates](Skills-Adventure#estates) | Mana Conduit ([Metamagic](Skills-Faction#metamagic)); Prosperity ([Estates](Skills-Adventure#estates)) |
+| **Rissa** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Estates](Skills-Adventure#estates) | Mana Conduit ([Metamagic](Skills-Faction#metamagic)); Supervisor ([Estates](Skills-Adventure#estates)) |
 | **Iona** | Battle Mage | Basic [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Scholar ([Learning](Skills-Adventure#learning)); Arcane Catalyst ([Metamagic](Skills-Faction#metamagic)) |
 | **Halon** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Arcane Shield ([Metamagic](Skills-Faction#metamagic)); Arcane Valor ([Warcasting](Skills-Magic#warcasting)) |
 | **Thane** | Wizard | Basic [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Historian ([Learning](Skills-Adventure#learning)); Arcane Catalyst ([Metamagic](Skills-Faction#metamagic)) |
@@ -91,7 +91,7 @@ Sylvan perk names below refer to the next update; published 0.91.2 uses the prec
 | **Xyron** | Cultist | Basic [Havoc Magic](Skills-Magic#havoc-magic); Basic [Demonic Gating](Skills-Faction#demonic-gating) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)); Hellfire Arrival ([Demonic Gating](Skills-Faction#demonic-gating)) |
 | **Axsis** | Cultist | Basic [Wisdom](Skills-Magic#wisdom); Basic [Demonic Gating](Skills-Faction#demonic-gating) | Mysticism ([Wisdom](Skills-Magic#wisdom)); Reinforced Gate ([Demonic Gating](Skills-Faction#demonic-gating)) |
 | **Olema** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Spellcraft](Skills-Magic#spellcraft) | Hellfire Arrival ([Demonic Gating](Skills-Faction#demonic-gating)); Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
-| **Calid** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Estates](Skills-Adventure#estates) | Reinforced Gate ([Demonic Gating](Skills-Faction#demonic-gating)); Prosperity ([Estates](Skills-Adventure#estates)) |
+| **Calid** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Estates](Skills-Adventure#estates) | Reinforced Gate ([Demonic Gating](Skills-Faction#demonic-gating)); Supervisor ([Estates](Skills-Adventure#estates)) |
 | **Ash** | Cultist | Basic [Chaos Magic](Skills-Magic#chaos-magic); Basic [Demonic Gating](Skills-Faction#demonic-gating) | Frenzied Curse ([Chaos Magic](Skills-Magic#chaos-magic)); Wide Gate ([Demonic Gating](Skills-Faction#demonic-gating)) |
 | **Zydar** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Spellcraft](Skills-Magic#spellcraft) | Hellfire Arrival ([Demonic Gating](Skills-Faction#demonic-gating)); Spell Penetration ([Spellcraft](Skills-Magic#spellcraft)) |
 | **Xarfax** | Cultist | Basic [Demonic Gating](Skills-Faction#demonic-gating); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Hellfire Arrival ([Demonic Gating](Skills-Faction#demonic-gating)); Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
@@ -135,7 +135,7 @@ Sylvan perk names below refer to the next update; published 0.91.2 uses the prec
 | **Jeddite** | Warlock | Basic [Spellcraft](Skills-Magic#spellcraft); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Concentration ([Spellcraft](Skills-Magic#spellcraft)); Shadow Hex ([Shroud of Nighon](Skills-Faction#shroud-of-nighon)) |
 | **Geon** | Warlock | Basic [Learning](Skills-Adventure#learning); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Eagle Eye ([Learning](Skills-Adventure#learning)); Shadow Hex ([Shroud of Nighon](Skills-Faction#shroud-of-nighon)) |
 | **Deemer** | Warlock | Basic [Logistics](Skills-Adventure#logistics); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Scouting ([Logistics](Skills-Adventure#logistics)); Veiled Movement ([Shroud of Nighon](Skills-Faction#shroud-of-nighon)) |
-| **Sephinroth** | Warlock | Basic [Estates](Skills-Adventure#estates); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Prosperity ([Estates](Skills-Adventure#estates)); Shadow Hex ([Shroud of Nighon](Skills-Faction#shroud-of-nighon)) |
+| **Sephinroth** | Warlock | Basic [Estates](Skills-Adventure#estates); Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon) | Supervisor ([Estates](Skills-Adventure#estates)); Shadow Hex ([Shroud of Nighon](Skills-Faction#shroud-of-nighon)) |
 | **Darkstorn** | Warlock | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Wisdom](Skills-Magic#wisdom) | Shadow Hex ([Shroud of Nighon](Skills-Faction#shroud-of-nighon)); Intelligence ([Wisdom](Skills-Magic#wisdom)) |
 
 ## Stronghold
@@ -157,7 +157,7 @@ Sylvan perk names below refer to the next update; published 0.91.2 uses the prec
 | **Zubin** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Blood Scent ([Bloodrage](Skills-Faction#bloodrage)); Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Gundula** | Shaman | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [Offense](Skills-Martial#offense) | First Blood ([Bloodrage](Skills-Faction#bloodrage)); Executioner ([Offense](Skills-Martial#offense)) |
 | **Oris** | Shaman | Basic [Learning](Skills-Adventure#learning); Basic [Bloodrage](Skills-Faction#bloodrage) | Eagle Eye ([Learning](Skills-Adventure#learning)); Rage Through Pain ([Bloodrage](Skills-Faction#bloodrage)) |
-| **Saurug** | Shaman | Basic [Estates](Skills-Adventure#estates); Basic [Bloodrage](Skills-Faction#bloodrage) | Prosperity ([Estates](Skills-Adventure#estates)); War Drums ([Bloodrage](Skills-Faction#bloodrage)) |
+| **Saurug** | Shaman | Basic [Estates](Skills-Adventure#estates); Basic [Bloodrage](Skills-Faction#bloodrage) | Supervisor ([Estates](Skills-Adventure#estates)); War Drums ([Bloodrage](Skills-Faction#bloodrage)) |
 
 ## Fortress
 
@@ -202,6 +202,6 @@ Veyra and Orun retain the existing Pasis and Monere hero identities. See their
 | **Inteus** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Elemental Conduit ([Elemental Attunement](Skills-Faction#elemental-attunement)); Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Aenain** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Nature Magic](Skills-Magic#nature-magic) | Water Veil ([Elemental Attunement](Skills-Faction#elemental-attunement)); Rootcaller ([Nature Magic](Skills-Magic#nature-magic)) |
 | **Gelare** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Elemental Conduit ([Elemental Attunement](Skills-Faction#elemental-attunement)); Merchant Prince ([Estates](Skills-Adventure#estates)) |
-| **Grindan** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Water Veil ([Elemental Attunement](Skills-Faction#elemental-attunement)); Prosperity ([Estates](Skills-Adventure#estates)) |
+| **Grindan** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Water Veil ([Elemental Attunement](Skills-Faction#elemental-attunement)); Supervisor ([Estates](Skills-Adventure#estates)) |
 
-Class-base starting attributes and fixed growth are listed in [Classes](Classes). Later Skill ranks require one choice from the complete eligible perk tier, as described in [Progression](Progression#skills-and-perk-tiers).
+Class-base starting attributes and fixed growth are listed in [Classes](Classes). These starting profiles follow 0.92.0. Later ranks and perks use separate advancement choices, as described in [Progression](Progression#skills-and-perk-tiers).

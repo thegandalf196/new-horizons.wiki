@@ -42,32 +42,42 @@
 
 ## Estates
 
+**0.92.0 Early Access:** see the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.0) for packages, matching sources and validation limits.
+
 **Availability:** All heroes.
 
-**Ranks:** Each active hero grants **125 / 250 / 500 Gold daily**. Lord Haart's existing specialty still improves only that core income. Independent resource specialties remain.
+**Ranks:** Each active hero grants **125 / 250 / 500 Gold daily**, total rather than cumulative. Lord Haart's existing specialty improves only this core income; independent resource specialties remain unchanged.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Tax Collector** | Gain 100 Gold daily per owned town, up to 500 Gold. |
-| Basic | **Land Surveyor** | The first mine captured by this hero each week immediately produces three days of normal output. |
-| Basic | **Prosperity** | While active, this hero grants 1 Wood and 1 Ore daily. |
-| Basic | **Merchant Prince** | A town where this hero resides trades as though you owned two extra Marketplaces. |
-| Advanced | **Stewardship** | While stationed in an owned town, this hero grants 250 extra Gold daily. |
-| Advanced | **Conscription** | Creatures recruited directly into this hero’s army cost 10% fewer resources. |
-| Advanced | **Architect** | Buildings in owned towns where this hero resides cost 20% less Gold, Wood and Ore. |
-| Advanced | **Mercenary Company** | Each week, every owned mine gains Rogues equal to this hero’s current level. |
-| Expert | **Banking** | Each week, gain 1% of your Gold treasury, up to 1,000 Gold. |
-| Expert | **Alchemist** | While active, this hero grants 1 Mercury, Sulfur, Crystal and Gems daily. |
+| Basic | **Tax Collector** | This visiting hero's immediate Gold/resource location rewards gain 50%, rounded down separately for each resource bonus. |
+| Basic | **Supervisor** | Owned Sawmills and Ore Pits produce 3 Wood or Ore daily instead of 2; kingdom-wide and nonstacking. |
+| Basic | **Mercenary Company** | Every owned mine gains Rogues each normal week equal to the highest qualifying active hero's level, up to three times that level in Company defenders. |
+| Basic | **Merchant Prince** | The kingdom trades as though it owned two additional Marketplaces, regardless of the holder's location; nonstacking. |
+| Advanced | **Stewardship** | Remotely administer one owned town for +1,000 Gold through normal daily production; one town per hero and one steward per town. |
+| Advanced | **Conscription** | Direct recruitment into this hero's army receives an exact cumulative 10% discount for every resource, with fractions carried forward across the kingdom. |
+| Advanced | **Architect** | Construction in an owned town with this hero physically visiting or garrisoned costs 20% less Gold, Wood and Ore; round each final component up. |
+| Advanced | **Hoarder** | This hero's first eligible successful artifact purchase each normal week costs half its Gold price, rounded up. |
+| Expert | **Decentralization** | While any active qualifying hero remains, the kingdom may build up to two Capitols instead of one; nonstacking. |
+| Expert | **Alchemist** | At each normal weekly production event, the kingdom gains 3 Mercury, 3 Sulfur, 3 Crystal and 3 Gems; nonstacking. |
 
-Active economic holders are owned map heroes, including garrisoned heroes; tavern, pool, dead and non-owned heroes do not count. Tax Collector's 500-Gold daily cap is per holder. Merchant Prince adds two virtual Marketplaces once per owned town, even with two holders; Stewardship adds 250 Gold per qualifying visiting or garrison hero separately.
+Active economic holders are owned map heroes, including garrisoned heroes; tavern, pool, dead and non-owned heroes do not count. Supervisor, Merchant Prince, Decentralization and Alchemist do not stack between holders. Supervisor preserves other production modifiers. Merchant Prince changes ordinary exchange rates without creating buildings; normal access, rate caps and explicitly fixed rates remain.
 
-**Conscription** follows the hero who actually receives the recruits, including field dwellings and War Machine purchases. Town upper-army recruitment uses its garrison hero; a visitor cannot discount an army with no garrison hero. Charge **ceil(unit price × count × 0.90)** for each resource. Ten creatures priced at 1 Gold each cost 9 Gold, rather than rounding every unit separately.
+**Tax Collector** adds **floor(base / 2)** to each positive immediate location reward: 3 becomes 4. On Gold/Experience choices, only chosen Gold qualifies. Mines, daily income, refunds, trades and purchases are excluded; ordinary object visit limits remain.
 
-**Architect** requires a qualifying visiting or garrison holder in an owned town. Charge **ceil(ordinary cost × 0.80)** for Gold, Wood and Ore only, preserving zero costs and all precious-resource costs. Two holders do not double the discount. Ordinary building requirements and daily limits remain.
+**Mercenary Company** uses the highest qualifying level, never the sum of holders' levels. Its Rogues are actual mine defenders in ordinary battles and cannot be collected, transferred, moved to heroes or sold. They remain when qualification ends, but growth stops. Capture removes the previous owner's surviving Company troops. A full mine without room for a Company stack gains no Rogues that week; no replacement troops or collection reserve is created.
 
-At week start, **Mercenary Company** grants each owned mine Rogues equal to its active holders' current levels, adding their contributions. Merge with Rogues or use a free garrison slot; when all seven slots are occupied without Rogues, undelivered guards wait in reserve instead of replacing troops. Native mine-garrison collection and hero Command-slot permissions remain. Pending entitlement clears on ownership loss; recapture does not create a second grant for that mine in the same week.
+**Stewardship** is a remote appointment through [town administration](Towns#estates-and-town-economy), and the hero can continue adventuring. Appoint, replace, reassign or dismiss a steward without immediate income. Capture, hero loss or lost qualification ends the assignment. It is a bounded perk, separate from future Governors.
 
-**Banking** pays each holder from the same pre-income Gold treasury snapshot: **floor(treasury / 100)**, capped at 1,000 Gold per holder, without compounding the holders' awards. Prosperity and Alchemist add daily resources independently of retained hero specialties. Saurug, Sephinroth, Rissa, Calid and Grindan start with **Prosperity** in place of Prospector; their existing resource specialties and other starting choices remain.
+**Conscription** applies normal recruitment prices first, then carries an independent discount remainder for each of the seven resources across all qualifying heroes in the kingdom. For an eligible base transaction B and previously accumulated eligible base cost T, the discount is **floor((T + B) / 10) − floor(T / 10)**. Only successful purchases advance this accounting. Previews, cancellations, failures, transfers, dwelling growth and free recruitment do not. With fresh accounting, a 75-Gold creature costs 68 then 67 Gold; ten cost 675 whether bought together or separately. Ten eligible creatures costing one rare resource each consume nine. Save/load preserves the accounting. Town upper-army recruitment follows its garrison hero; an unaccompanied town army receives no visitor's discount. War Machine artifact purchases do not qualify.
+
+**Architect** checks physical presence when construction is purchased. Remote Stewardship alone grants no discount. Gold, Wood and Ore cost **ceil(normal × 0.80)**; zero costs and precious resources remain unchanged. Multiple present holders do not stack; normal prerequisites and daily limits remain.
+
+**Hoarder** leaves other resource costs unchanged. Later purchases and all sales use normal prices; failed/canceled purchases and purchases with no Gold cost do not consume the benefit. It resets at the normal weekly boundary and usage survives save/load.
+
+**Decentralization** grants no free building and preserves normal prices, prerequisites, town restrictions and daily limits. Losing qualification leaves existing Capitols intact but prevents further construction above the current allowance. Alchemist has no daily output or separate initial map-start grant.
+
+Fresh defaults give **Supervisor** to Jenova, Rissa, Calid, Sephinroth, Saurug and Grindan, plus campaign defaults Mutare and Mutare Drake. Their independent specialties remain unchanged. Supported older saves retain their captured Estates roster, tiers and effects, including retired Land Surveyor, Prosperity and Banking and the earlier Advanced Mercenary Company; loading does not replace acquired perks with this catalogue.
 
 ## Learning
 
@@ -92,7 +102,7 @@ At week start, **Mercenary Company** grants each owned mine Rogues equal to its 
 
 Mentor remains the first lower-level allied hero met each week, for **250 × mentor level** raw Experience before the recipient's normal XP modifiers. Oris keeps his Mentor award bonus. Philosopher does not increase Mentor's award or number of recipients. Historian applies to primary-XP adventure objects; Field Study covers all combat XP without a stronger-opponent requirement.
 
-Seasoned Adventurer improves only permanent primary Attribute rewards from training locations. Apply **floor(reward × 1.25)** to each positive reward; temporary bonuses, resources and XP do not qualify. **Connoisseur** lets you replace one offered secondary Skill once at every normal level-up, when a legal replacement exists. The other Skill and perk choices stay unchanged; there is no whole-offer or every-third-level reroll.
+Seasoned Adventurer improves only permanent primary Attribute rewards from training locations. Apply **floor(reward × 1.25)** to each positive reward; temporary bonuses, resources and XP do not qualify. **Connoisseur** lets you replace one offered secondary Skill once at every normal level-up, when a legal replacement exists in that same Skill slot. Under four-offer progression, the other Skill offer and both perk-parent offers stay unchanged; inspecting a pool does not reroll it or grant another advancement. There is no whole-offer or every-third-level reroll.
 
 **Duel Lessons:** After defeating an enemy hero, gain **floor(10% of that hero's total accumulated XP)**. An enemy hero with **20,000 XP grants 2,000 bonus XP**. Snapshot that total before defeat cleanup or removal. Add the raw bonus after ordinary combat XP calculation, without multiplying it again. Your own level cost or remaining gap is irrelevant.
 

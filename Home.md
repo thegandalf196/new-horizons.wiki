@@ -4,9 +4,9 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**0.91.2 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required when upgrading from 0.90 or earlier**; keep backups and the matching older version to continue older games.
+**0.92.0 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required when upgrading from 0.90 or earlier**; keep backups and the matching older version to continue older games.
 
-This update improves map initialization and rendering, gives every default hero [two Basic Skills and their authored perks](Progression#skills-and-perk-tiers), and adds a Windows `Setup.exe` for choosing the original Heroes III assets. Existing [split Skill offers](Progression#skills-and-perk-tiers), [daily Movement growth](Progression#daily-movement-growth), and [Sylvan Tactics creature-family perks](Skills-Faction#sylvan-tactics) remain.
+This update introduces [four fixed level-up offers with one advancement](Progression#skills-and-perk-tiers), revised [Estates](Skills-Adventure#estates), and a mixed [Sylvan Tactics perk pool](Skills-Faction#sylvan-tactics). Fresh default heroes retain [two Basic Skills and their authored perks](Hero-Roster); [daily Movement growth](Progression#daily-movement-growth) remains. Windows `Setup.exe` remains available for choosing the original Heroes III assets.
 
 Current rules include [Leadership efficiency and unrestricted slots](Progression#leadership-and-unrestricted-army-slots), [Authority, Warfare and Discipline](Skills-Martial), the [32-entry hero-specialty revision](Heroes#creature-specialties), [Magic Arrow Overcharge](Spells-Sorcery#magic-arrow-overcharge), and [Conflux Elemental Attunement](Skills-Faction#elemental-attunement). Neutral size defaults to 100% of ordinary map-generated counts, with no Leadership calibration; independent recruitment growth remains 50%.
 
@@ -16,11 +16,17 @@ Read the [short gameplay and artwork overview](https://github.com/thegandalf196/
 
 The 0.91.1 corrective update adds [Veyra/Orun and the five Conflux portrait pairs](Heroes#conflux-identities-and-portraits), alongside the complete [Water/Ice graphical replacements](Creatures#the-four-elemental-lines-become-elite). It retains the 0.91 Leadership system and save format 1159. Existing games retain their captured progression, Movement and Sylvan rules.
 
+## Progression and Estates
+
+**0.92.0 Early Access:** see the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.0) for packages, matching sources and validation limits.
+
+The 0.92.0 rules separate [four fixed level-up offers and one advancement](Progression#skills-and-perk-tiers), with complete live perk pools for fixed parent Skills and up to three acquired perks per Skill. External teachers grant ranks without automatic perks. Revised [Estates](Skills-Adventure#estates) covers resource rewards, protected mine defenders, remote town stewardship and shared economy pricing. XP, class weights, Leadership and hero specialties retain their existing rules. Supported older saves retain their captured progression and Estates effects.
+
 ## Browse the wiki
 
 | Topic | What you will find |
 | --- | --- |
-| [Hero progression](Progression) | Attributes, Leadership efficiency, unrestricted slots and immediate rank-and-perk progression. |
+| [Hero progression](Progression) | Attributes, Leadership efficiency, unrestricted slots and four-offer progression with captured-history guidance. |
 | [Combat rules](Combat) | Hero actions, creature activations, Speed/Initiative, damage reduction, Frozen and Shatter. |
 | [Orders](Orders) | All eight Orders, formulas, targets and restrictions. |
 | [Town creature roster](Creature-Roster) | All 126 town recruits: combat statistics, costs, growth and categories. |
@@ -57,7 +63,7 @@ Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), offering [
 
 ## Save compatibility
 
-These pages describe 0.91.2. The 0.91 Leadership system and format 1159 are retained; 0.91 and 0.91.1 saves remain format-compatible. Fresh games receive the revised default starts; existing heroes keep their development. Earlier 0.90 packages use their persistent Command rules. Use the documentation matching your installed version.
+The latest published release is 0.92.0. It retains the 0.91 Leadership system, writes format 1161 and accepts supported saves from format 1159; supported historical saves keep their captured progression, pending choices and Estates rules on resave. Fresh defaults do not reset existing heroes. Earlier 0.90 packages use their persistent Command rules. Use the documentation matching your installed version.
 
 **0.91 requires a new game in format 1159.** Earlier saves, including 0.90, are not converted or rewritten. Keep backups and the matching older version for those games.
 

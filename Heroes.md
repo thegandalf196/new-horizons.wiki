@@ -4,6 +4,10 @@
 
 These are the current new-game specialties. The 32-entry revision introduced in 0.89 includes 25 mechanical changes, six reaffirmed effects and Erdamon's rename; the table below also retains Wystan and Dace. **0.91 requires a new game**, including when upgrading from 0.90. Older saves are not converted or modified; use their matching release to continue them. Historical descriptions below are reference notes.
 
+**0.92.0 Early Access:** see the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.0) for packages, matching sources and validation limits.
+
+Fresh revised Estates defaults use Supervisor for Jenova, Rissa, Calid, Sephinroth, Saurug and Grindan. Campaign defaults Mutare and Mutare Drake receive the same replacement; they are outside the standard 144-hero roster. These are starting-perk changes only: specialties remain unchanged. Supported historical heroes retain captured development and Estates identities rather than receiving automatic replacements.
+
 Find every standard hero's starting Skills and perks in the [144-hero roster](Hero-Roster), and compare all 18 classes' base attributes and growth in [Classes](Classes). Selected individual specialties are described below.
 
 ## Classes

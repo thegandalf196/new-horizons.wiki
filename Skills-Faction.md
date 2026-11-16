@@ -35,7 +35,7 @@ Inspiring Leadership follows the issuing Order's scheduled duration on the free 
 This does not increase Luck or Lucky Strike damage. Older saves retain their
 captured Skill and perk effects.
 
-The following mixed pool is for the next update. Published 0.91.2 uses the preceding creature-family pool; existing games retain their captured meanings.
+The following mixed pool is used in 0.92.0. Earlier games retain their captured perk meanings.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |

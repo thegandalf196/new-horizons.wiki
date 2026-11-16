@@ -35,6 +35,20 @@ These are listed construction costs before hero discounts; unlisted resources co
 
 The Monastery retains its Mage Guild I, Barracks and Blacksmith requirements. The Stables retain their Barracks and Blacksmith requirements. Moving the Blacksmith gate out of the early Barracks therefore does not advance those unrelated buildings. This construction graph is an experimental progression interpretation; it grants no army-slot permission or creature-count limit.
 
+## Estates and town economy
+
+**0.92.0 Early Access:** see the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.0) for packages, matching sources and validation limits.
+
+A hero with [Stewardship](Skills-Adventure#estates) can be appointed remotely through town administration to one owned town for **+1,000 Gold per day**, through normal production. Each town has at most one steward and each hero administers at most one town. The hero may continue adventuring. Replacement, reassignment and dismissal grant no immediate income; capture, hero loss or loss of qualification ends the assignment.
+
+Recruitment prices, maximum-affordable counts and purchases use the same [Conscription accounting](Skills-Adventure#estates): direct recruitment into a qualifying hero's army shares the kingdom's cumulative 10% discount remainder for each resource. Town upper-army recruitment uses its garrison hero; a visitor does not discount a town army without one. War Machine artifact purchases do not qualify. Transfers and generated dwelling stock do not receive a recruitment discount.
+
+Architect requires a qualifying hero physically visiting or garrisoned when construction is bought; remote stewardship is insufficient. Gold, Wood and Ore cost **ceil(normal × 0.80)**, with precious resources unchanged. Multiple holders do not stack, and normal prerequisites and daily construction limits apply. Construction previews and payment use the same quote.
+
+Merchant Prince counts two additional Marketplaces for ordinary kingdom exchange rates regardless of hero location. Multiple holders do not stack; normal trade access, rate caps and fixed-rate exceptions remain. Decentralization raises the kingdom's Capitol allowance from **one to two**, preserving all other construction requirements. Losing qualification leaves existing Capitols intact and restricts further construction to the current allowance. No perk grants a free building.
+
+Conflux’s House of Wisdom remains a spell-scroll shop. The [University teaching rules](Progression#skills-and-perk-tiers) describe ordinary University objects.
+
 ## Adventure spells
 
 Build the required Mage Guild level, then buy a permanent adventure-spell unlock for that town. Visiting eligible heroes with spellbooks learn its unlocked spells.
