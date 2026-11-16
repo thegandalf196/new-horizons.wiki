@@ -128,3 +128,5 @@ For the complete set of alternatives, browse the [Skill roster](Skills). Creatur
 ## Daily Movement growth
 
 Heroes gain **+1 maximum daily Movement per level gained**, added after percentage bonuses to base Movement (including Logistics) and before percentage bonuses to total Movement. With no other modifiers, level `n` has `200 + (n - 1)` maximum Movement. This applies to both land and sea; creature combat Speed remains unrelated. Historical captured rules without this growth retain their previous allowance.
+
+In the next update, the hero screen places the captured flat per-level growth, normally a green **+1**, beside current/maximum Movement and centers the complete group. It shows growth per level, not the accumulated level bonus or another award. Captures without that growth show no green increment. The display does not refill Movement or change the land/sea calculation.

@@ -8,15 +8,16 @@ Creatures are grouped into **Core, Elite and Champion** categories. [Speed and I
 
 ## Creature information
 
-Creature information shows **Retaliations**, **Physical Resistance** and **Magical Resistance** directly below Initiative.
+The next update places **Retaliations**, **Physical Protection**, **Magical Protection** and **Magical Resistance** directly below Initiative, in that order. Physical Protection replaces the former Physical Resistance label. These are information readouts; combat effects are unchanged.
 
 | Field | Meaning |
 | --- | --- |
-| **Retaliations** | The current remaining/total allowance in battle, or the ordinary allowance outside battle. Unlimited retaliation is shown as ∞. |
-| **Physical Resistance** | The stack's general physical damage reduction before attacker-specific penetration. Tooltips distinguish conditional melee, ranged and other protection. |
-| **Magical Resistance** | The chance to reject a hostile spell. This is separate from magical damage reduction; casting-side penetration and special reflection rules can affect the outcome. |
+| **Retaliations** | Available retaliations / round allowance during battle, or the ordinary allowance outside battle. Unlimited retaliation is labelled **Unlimited**. Normal retaliation restrictions still apply. |
+| **Physical Protection** | Baseline physical damage reduction. Range-, position- and attacker-specific effects or penetration can change the result. Physical Defense is a separate rating. |
+| **Magical Protection** | A conservative baseline shared by normal magical creature attacks and spells. Additional protection specific to spells, abilities, schools or elements is not included. Golem protection and Water Veil are excluded; Water Veil protects only against spells. This is not a guarantee for every triggered magical ability. |
+| **Magical Resistance** | The chance to reject an eligible hostile spell, separate from damage reduction and immunity. |
 
-Physical-only Defense bonuses are included in **Defense Skill**, while the tooltip distinguishes Defense against physical and magical creature attacks. For example, Galthran's 60 Skeletons receive +6 physical Defense from Bone Formation: base Defense 4 becomes **4 (10)** before unrelated bonuses. This changes the readout rather than granting a new combat bonus.
+Physical-only Defense belongs in **Defense Skill**, with help distinguishing physical from magical creature attacks. Galthran's 60 Skeletons receive +6 physical Defense from Bone Formation: base Defense 4 becomes **4 (10)** before unrelated bonuses. That is a Defense-rating increase, not six percentage points of Physical Protection.
 
 ## Recruitment dialogs
 
