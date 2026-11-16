@@ -4,9 +4,9 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**0.91.1 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required when upgrading from 0.90 or earlier**; keep backups and the matching older version to continue older games.
+**0.91.2 Early Access.** Use the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases) for installation, exact package checksums, matching sources and validation limits. **A new game is required when upgrading from 0.90 or earlier**; keep backups and the matching older version to continue older games.
 
-This update also adds [authored initial perks and split Skill offers](Progression#skills-and-perk-tiers), [daily Movement growth](Progression#daily-movement-growth), and the revised [Sylvan Tactics creature-family perks](Skills-Faction#sylvan-tactics).
+This update improves map initialization and rendering, gives every default hero [two Basic Skills and their authored perks](Progression#skills-and-perk-tiers), and adds a Windows `Setup.exe` for choosing the original Heroes III assets. Existing [split Skill offers](Progression#skills-and-perk-tiers), [daily Movement growth](Progression#daily-movement-growth), and [Sylvan Tactics creature-family perks](Skills-Faction#sylvan-tactics) remain.
 
 Current rules include [Leadership efficiency and unrestricted slots](Progression#leadership-and-unrestricted-army-slots), [Authority, Warfare and Discipline](Skills-Martial), the [32-entry hero-specialty revision](Heroes#creature-specialties), [Magic Arrow Overcharge](Spells-Sorcery#magic-arrow-overcharge), and [Conflux Elemental Attunement](Skills-Faction#elemental-attunement). Neutral size defaults to 100% of ordinary map-generated counts, with no Leadership calibration; independent recruitment growth remains 50%.
 
@@ -53,11 +53,11 @@ require review and consent; the game does not submit an issue for you. Read the
 before sharing files. Optional release notifications link to newer Windows or
 Linux player downloads; downloading and installing remain your choice.
 
-Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), adding [Mummy alternatives](Creatures#mummies-and-royal-mummies) to an attended Necropolis Tomb's shared stock. Castle's [construction progression](Towns#castle-core-barracks-and-elite-griffin-tower) places the Core Barracks before the Elite Griffin Tower with exchanged building prices.
+Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), offering [Royal Mummies](Creatures#mummies-and-royal-mummies) from the shared Wraith stock while attending an owned Necropolis with an upgraded Tomb of Souls. Castle's [construction progression](Towns#castle-core-barracks-and-elite-griffin-tower) places the Core Barracks before the Elite Griffin Tower with exchanged building prices.
 
 ## Save compatibility
 
-These pages describe 0.91.1. It retains the 0.91 Leadership rules and format 1159; 0.91 saves remain format-compatible. Earlier 0.90 packages use their persistent Command rules. Use the documentation matching your installed version.
+These pages describe 0.91.2. The 0.91 Leadership system and format 1159 are retained; 0.91 and 0.91.1 saves remain format-compatible. Fresh games receive the revised default starts; existing heroes keep their development. Earlier 0.90 packages use their persistent Command rules. Use the documentation matching your installed version.
 
 **0.91 requires a new game in format 1159.** Earlier saves, including 0.90, are not converted or rewritten. Keep backups and the matching older version for those games.
 

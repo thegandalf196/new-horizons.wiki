@@ -99,7 +99,7 @@ one-Skill reroll where a valid replacement exists.
 
 Witch Huts, Scholars, map/quest/script rewards and other legitimate rank grants
 use the same progression. Multiple ranks grant their missing tiers in order;
-unchanged ranks grant nothing. All configured heroes start new games with one fitting authored perk for every tier of their final normalized starting Skills. Existing valid authored choices take precedence; custom or unsupported initial configurations receive deterministic valid initial completion rather than an opening perk modal. Seth starts with **Grave Knowledge** for Basic Necromancy and **Eagle Eye** for Basic Learning. These defaults never choose perks gained through later level-ups or external advancement. AI chooses
+unchanged ranks grant nothing. All 163 registered default heroes, including campaign and special defaults, start fresh games with exactly two distinct Basic Skills and one authored Basic perk for each, including the faction Skill. Astral starts with Basic Spellcraft/Concentration and Basic Metamagic/Lingering Magic, without Advanced Arcane Wellspring. Seth starts with **Grave Knowledge** for Basic Necromancy and **Eagle Eye** for Basic Learning. This rule does not reset saved development, later rank grants or explicitly authored scenario advancement. Custom or unsupported initial configurations receive deterministic valid initial completion rather than an opening perk modal. Starting defaults never choose perks gained through later level-ups or external advancement. AI chooses
 without a human modal. Pending selections survive interruptions and save/load;
 mandatory choices cannot be canceled away or granted twice.
 

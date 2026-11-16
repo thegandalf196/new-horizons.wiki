@@ -75,11 +75,11 @@ prices are in the [creature roster](Creature-Roster), separately from building c
 
 ## Mummies and Royal Mummies
 
-[Seth's Ancient Oaths](Heroes) provides recruitment alternatives in an owned
-Necropolis Tomb of Souls while he visits or garrisons that town. Mummies share
-Wight stock; the upgraded Tomb also offers Royal Mummies alongside Wraiths.
-Recruiting one alternative reduces the same available count for all of them.
-Other heroes can own, trade and use these creatures normally.
+[Seth's Ancient Oaths](Heroes) offers **Royal Mummies only** in an owned
+Necropolis with an upgraded Tomb of Souls while he visits or garrisons that town.
+Royal Mummies share Wraith stock; recruiting either reduces the same available
+count. An unupgraded Tomb grants no special Mummy offer. Existing Mummies remain
+valid, and other heroes can own, trade and use both creatures normally.
 
 Both are Core Undead with the ordinary Mummy profile: 30 HP, Attack/Defense 7,
 damage 3–5, Speed/Initiative 5 and the normal 25% Curse-on-attack ability. Royal
