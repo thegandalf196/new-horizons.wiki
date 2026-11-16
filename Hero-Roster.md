@@ -33,23 +33,25 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 
 ## Rampart
 
+Sylvan perk names below refer to the next update; published 0.91.2 uses the preceding captured names and effects.
+
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
-| **Mephala** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Armorer](Skills-Martial#armorer) | Dwarven Hardiness ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Pavise ([Armorer](Skills-Martial#armorer)) |
-| **Ufretin** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Warcasting](Skills-Magic#warcasting) | Dwarven Hardiness ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Spellward ([Warcasting](Skills-Magic#warcasting)) |
+| **Mephala** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Armorer](Skills-Martial#armorer) | Fleetfoot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Pavise ([Armorer](Skills-Martial#armorer)) |
+| **Ufretin** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Warcasting](Skills-Magic#warcasting) | Fleetfoot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Spellward ([Warcasting](Skills-Magic#warcasting)) |
 | **Jenova** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Estates](Skills-Adventure#estates) | Hunting Pack ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Land Surveyor ([Estates](Skills-Adventure#estates)) |
-| **Ryland** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Diplomacy](Skills-Adventure#diplomacy) | Briar Grip ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Negotiator ([Diplomacy](Skills-Adventure#diplomacy)) |
-| **Thorgrim** | Ranger | Basic [Warcasting](Skills-Magic#warcasting); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Spellward ([Warcasting](Skills-Magic#warcasting)); Dwarven Hardiness ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
-| **Ivor** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Archery](Skills-Martial#archery) | Disarming Shot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Target Caller ([Archery](Skills-Martial#archery)) |
+| **Ryland** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Diplomacy](Skills-Adventure#diplomacy) | Dappled Cover ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Negotiator ([Diplomacy](Skills-Adventure#diplomacy)) |
+| **Thorgrim** | Ranger | Basic [Warcasting](Skills-Magic#warcasting); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Spellward ([Warcasting](Skills-Magic#warcasting)); Fleetfoot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
+| **Ivor** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Archery](Skills-Martial#archery) | Patient Hunter ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Target Caller ([Archery](Skills-Martial#archery)) |
 | **Clancy** | Ranger | Basic [Logistics](Skills-Adventure#logistics); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Pathfinding ([Logistics](Skills-Adventure#logistics)); Hunting Pack ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
 | **Kyrre** | Ranger | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Logistics](Skills-Adventure#logistics) | Hunting Pack ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Scouting ([Logistics](Skills-Adventure#logistics)) |
-| **Coronius** | Druid | Basic [Spellcraft](Skills-Magic#spellcraft); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Concentration ([Spellcraft](Skills-Magic#spellcraft)); Briar Grip ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
-| **Uland** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Light Magic](Skills-Magic#light-magic) | Dwarven Hardiness ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Healer ([Light Magic](Skills-Magic#light-magic)) |
-| **Elleshar** | Druid | Basic [Wisdom](Skills-Magic#wisdom); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Intelligence ([Wisdom](Skills-Magic#wisdom)); Disarming Shot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
-| **Gem** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [War Machines](Skills-Martial#war-machines) | Dwarven Hardiness ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Surgeon ([War Machines](Skills-Martial#war-machines)) |
-| **Malcom** | Druid | Basic [Learning](Skills-Adventure#learning); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Eagle Eye ([Learning](Skills-Adventure#learning)); Disarming Shot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
+| **Coronius** | Druid | Basic [Spellcraft](Skills-Magic#spellcraft); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Concentration ([Spellcraft](Skills-Magic#spellcraft)); Dappled Cover ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
+| **Uland** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Light Magic](Skills-Magic#light-magic) | Fleetfoot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Healer ([Light Magic](Skills-Magic#light-magic)) |
+| **Elleshar** | Druid | Basic [Wisdom](Skills-Magic#wisdom); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Intelligence ([Wisdom](Skills-Magic#wisdom)); Patient Hunter ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
+| **Gem** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [War Machines](Skills-Martial#war-machines) | Fleetfoot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Surgeon ([War Machines](Skills-Martial#war-machines)) |
+| **Malcom** | Druid | Basic [Learning](Skills-Adventure#learning); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Eagle Eye ([Learning](Skills-Adventure#learning)); Patient Hunter ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
 | **Melodia** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Luck](Skills-Adventure#luck) | Hunting Pack ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Fortune's Favor ([Luck](Skills-Adventure#luck)) |
-| **Alagar** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Disarming Shot ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Cryomancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
+| **Alagar** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Patient Hunter ([Sylvan Tactics](Skills-Faction#sylvan-tactics)); Cryomancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Aeris** | Druid | Basic [Logistics](Skills-Adventure#logistics); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Scouting ([Logistics](Skills-Adventure#logistics)); Hunting Pack ([Sylvan Tactics](Skills-Faction#sylvan-tactics)) |
 
 ## Academy

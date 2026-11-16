@@ -35,20 +35,22 @@ Inspiring Leadership follows the issuing Order's scheduled duration on the free 
 This does not increase Luck or Lucky Strike damage. Older saves retain their
 captured Skill and perk effects.
 
+The following mixed pool is for the next update. Published 0.91.2 uses the preceding creature-family pool; existing games retain their captured meanings.
+
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Hunting Pack** | Centaurs and Centaur Captains deal +25% attack damage against targets adjacent to another friendly Rampart creature. The attacker does not count as the adjacent supporting creature. The bonus applies to normal attacks and retaliations without granting another action. |
-| Basic | **Dwarven Hardiness** | Negative temporary spells on your Dwarves and Battle Dwarves last at most one combat round. This caps temporary spell duration in combat rounds, not until the next creature activation. It does not grant Poison, Disease or Bleeding immunity and does not shorten beneficial spells. |
-| Basic | **Disarming Shot** | Damaging ranged hits by your Elves and Grand Elves consume one of the enemy target’s remaining finite retaliations. Retaliations cannot fall below zero. Unlimited retaliations remain unlimited. This neither grants an action nor changes normal retaliation restrictions. |
-| Basic | **Briar Grip** | Enemies bound by your Dendroids deal 20% less attack and retaliation damage while that binding remains active. Applies only to victims of your Dendroid Guards’ or Dendroid Soldiers’ binding; ordinary Entangle alone does not qualify. The reduction ends when the binding ends. |
-| Advanced | **Evergreen Blessings** | Your beneficial temporary hero spells last two additional combat rounds on friendly Rampart creatures. Only beneficial hero spell effects with a temporary combat-round duration qualify. Instantaneous, permanent and other duration types are unchanged. |
-| Advanced | **Silver Wings** | Your Pegasi and Silver Pegasi increase their enemy-hero spell-cost penalty by 2 Mana. This enhances their native Magic Damper. Multiple qualifying stacks do not stack this additional Mana penalty. |
-| Advanced | **Sacred Grove** | Your Unicorn aura protects beneficial spells on friendly creatures from enemy Dispel. Unicorns and War Unicorns use their existing aura range. Protection does not prevent normal expiration, consumption or your own Dispel. |
-| Advanced | **Kindred Flame** | Breath attacks by your Green and Gold Dragons do not damage friendly creatures. The attack keeps its normal breath geometry and damage against enemies; it creates neither extra targets nor additional attacks. |
-| Expert | **Perfect Moment** | A positive creature Lucky Strike deals 3.5 times total normal physical damage. This neither adds Luck nor forces a positive trigger and does not affect hero spell Luck. |
-| Expert | **Ancient Accord** | Your beneficial hero spells bypass the native spell-level immunity of friendly Rampart creatures. Bypasses only the creature’s intrinsic spell-level immunity for your beneficial hero spells. Artifact immunities, blanket immunities and protection against hostile spells remain unchanged. |
+| Basic | **Fleetfoot** | +1 Speed during each creature's first activation of combat. |
+| Basic | **Patient Hunter** | The first attack after Waiting deals +15% damage. |
+| Basic | **Dappled Cover** | Waiting creatures take 20% less ranged damage. |
+| Basic | **Hunting Pack** | Centaurs and Centaur Captains deal +25% attack damage against targets adjacent to another friendly Rampart creature. The attacker does not count as its own support. |
+| Advanced | **Evergreen Blessings** | Your temporary beneficial hero spells last two additional combat rounds on friendly Rampart creatures. Instantaneous, permanent and other duration types are unchanged. |
+| Advanced | **Kindred Flame** | Green and Gold Dragon breath attacks do not damage friendly creatures. Normal enemy damage and breath geometry remain. |
+| Advanced | **Disruptive Strike** | Melee hits reduce the target's Initiative by 15% until its next activation. |
+| Advanced | **Quick Redeployment** | Defending grants +2 Speed during the creature's next activation. |
+| Expert | **Perfect Moment** | Positive creature Lucky Strikes deal 3.5 times total normal physical damage. This does not grant Luck, guarantee a trigger or affect hero spell Luck. |
+| Expert | **Ancient Accord** | Your beneficial hero spells bypass friendly Rampart creatures' innate spell-level immunity. Artifact and blanket immunities remain effective. |
 
-New games use this creature-family pool. Older captures retain their original perk meanings. None of these perks grants an additional action.
+None of these perks grants an additional action. Disruptive Strike refreshes rather than stacks and ends at the target's next activation.
 
 ## Metamagic
 
