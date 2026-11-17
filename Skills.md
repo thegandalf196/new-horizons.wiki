@@ -2,9 +2,9 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-The current roster contains **32 Skills and 320 perk alternatives**. Each Skill has four Basic, four Advanced and two Expert alternatives. In 0.92.0, a Skill can hold at most three distinct perks, including additional perks from accessible earlier tiers subject to rank and perk prerequisites. See the [0.92.0 release](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.0) for downloads and validation limits.
+The current **0.92.1 development preview** roster contains **32 Skills and 320 perk alternatives**. Each Skill has four Basic, four Advanced and two Expert alternatives. A Skill permits one acquired perk per tier: **one Basic, one Advanced and one Expert**, selected separately in that order. The initial 0.92.0 package was withdrawn; 0.92.1 is not yet published.
 
-See [Hero progression](Progression#skills-and-perk-tiers) for the eight-Skill capacity, four fixed class-weighted offers, one advancement per level, external teachers and supported historical captures. All rank bonuses and individual perk effects appear once in the chapter pages below.
+See [Hero progression](Progression#skills-and-perk-tiers) for the eight-Skill capacity, four fixed class-weighted offers, one advancement per level, external teachers, zero-perk fresh defaults and current save requirements. All rank bonuses and individual perk effects appear once in the chapter pages below.
 
 ### Martial Skills
 

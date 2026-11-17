@@ -32,10 +32,9 @@ Inspiring Leadership follows the issuing Order's scheduled duration on the free 
 **Availability:** Rampart heroes only.
 
 **Ranks:** Friendly ordinary creatures gain **+1 / +2 / +3 Initiative**.
-This does not increase Luck or Lucky Strike damage. Older saves retain their
-captured Skill and perk effects.
+This does not increase Luck or Lucky Strike damage. Older versions used different captured Skill and perk effects; older saves require their matching executable.
 
-The following mixed pool is used in 0.92.0. Earlier games retain their captured perk meanings.
+The following mixed pool remains current in the 0.92.1 development preview.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
@@ -54,24 +53,36 @@ None of these perks grants an additional action. Disruptive Strike refreshes rat
 
 ## Metamagic
 
-**Availability:** Academy (Tower) heroes only.
+**Availability:** Academy (Tower) Wizards and Battle Mages only; this does not include Stronghold's separate Battle Mage class.
 
-Start combat with **one point**, gain one at the beginning of each later round, up to **twelve**. Each point grants **1% / 2% / 3% spell effectiveness and Magic Penetration** by rank. Points belong to the hero, with no target marks or extra spell actions. Magic Penetration affects applicable magical damage reduction, not resistance chance.
+Metamagic passively modifies ordinary hero spells across schools. After a damaging spell successfully affects an enemy, it may unravel that recipient's positive temporary magical enchantments. After a buff actually affects a surviving ally, it may cleanse enemy-applied magical curses. Each **logical spell effect** receives one independent check per original cast and recipient; multiple component bonuses are one effect. Rejected or fully resisted spells earn no attempt. Orders, innate traits, equipment, terrain and physical afflictions yield no magical energy; self-authored curses cannot fuel restoration.
+
+| Rank | Removal chance per effect | Arcane Overflow share |
+| --- | ---: | ---: |
+| Basic | 20% | 25% |
+| Advanced | 30% | 50% |
+| Expert | 40% | 75% |
+
+Let **M** be the sum of canonical undiscounted Mana costs of effects actually removed from a recipient. Normalize mass spells to their ordinary single-target family, rather than using paid cost or a mass premium. Offensive removal releases a separate **10 × M magical damage** hit; friendly cleansing releases **one shared 15 × M healing/resurrection HP pool**. No additional Spell Power or Spellcraft scaling applies. Restoration can restore creature bodies up to original battle-start strength using usable remains; it cannot restore destroyed remains or turn temporary summons into permanent troops. Failed or protected removal yields nothing. These numerical values are provisional.
+
+**Arcane Overflow** is a core rank effect and uses no perk slot. When an original single-target damaging hero spell defeats its hostile primary stack, transfer 25% / 50% / 75% of the primary hit's excess damage to the nearest other living hostile stack. Measure surplus after normal primary damage processing and Health absorption, before the casualty cap. The secondary hit obeys normal magical defenses. Resolve once per original cast: no chains, repeat spills, extra casts or Hero Actions. Area, chain, mass and global spells do not qualify. Removal discharge and other secondary damage cannot supply Overflow.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Arcane Catalyst** | Gain 1 Metamagic point after each spell you manually cast. |
-| Basic | **Arcane Shield** | Each round, shield friendly stacks for 1% of their maximum total HP per Metamagic point; shields expire at round end. |
-| Basic | **Mana Conduit** | Restore 1 Mana per 3 Metamagic points at the start of each round. |
-| Basic | **Lingering Magic** | Your enchantments last 1 extra round per 3 Metamagic points. |
-| Advanced | **Arcane Feedback** | Gain 1 Metamagic point after each spell the enemy hero manually casts. |
-| Advanced | **Spell Fracture** | Your damaging spells shorten beneficial magical effects on affected enemies by 1 round. |
-| Advanced | **Arcane Wellspring** | Start combat with 3 Metamagic points instead of 1. |
-| Advanced | **Arcane Attunement** | Friendly stacks gain +1 Initiative per 4 Metamagic points. |
-| Expert | **Arcane Echo** | Your first damaging spell each round immediately repeats 25% damage against the same targets, free of Mana and Hero Actions. |
-| Expert | **Arcane Singularity** | After reaching 10 Metamagic points, your spells cost 25% less Mana for the rest of combat. |
+| Basic | **Conserved Formula** | Refund the actual Mana paid for a valid single-target spell completely resisted by its sole recipient. The Hero Action remains spent. No refund for cancellation, invalid targets, partial effects, absorption or damage reduced to zero. Combined refunds never exceed actual payment. |
+| Basic | **Mana Recycling** | Recover Mana from magical effects actually removed during your cast. Once per original cast, refund min(floor(total normalized removed Mana / 4), floor(actual Mana paid / 2)), respecting Mana capacity and the combined payment cap. Free casts refund zero. |
+| Basic | **Disruptive Casting** | Actual spell damage removes the target's ordinary Defend bonus after the hit. Retaliation, spent actions, Wait and unrelated Orders remain unchanged. |
+| Basic | **Purging Formula** | A successful buff also removes one supported physical affliction from each actual friendly recipient. Physical removal releases no Metamagic energy. No additional target or selector is introduced. |
+| Advanced | **Spell Sculpting** | Your damaging hero spells deal no damage to friendly creatures. Includes area, chain and global damage and your owned spell-created hazards; unrelated terrain, enemy spells and ordinary attacks are unchanged. |
+| Advanced | **Hex Weaving** | Successful non-damaging hostile hero spells also unravel temporary enemy enchantments. Uses the same rank-based chance, one attempt per logical effect and separate 10 damage per removed Mana discharge. It cannot recurse. |
+| Advanced | **Widen Spell** | Eligible centrally aimed area spells affect one additional hex ring, without extra Mana cost. Excludes single-target spells, lines, cones, chains, global or mass spells, and persistent battlefield fields. Force Lance remains single-target. |
+| Advanced | **Matterbreaker** | Damaging area spells destroy ordinary physical obstacles intersecting their affected area. Adds no radius, fortification damage, magical-object removal, explosion or permission to target illegal empty hexes. |
+| Expert | **Magical Memory** | A spell family actually removed by Metamagic cannot be reapplied to that same recipient for the rest of combat. Applies to cleansed allied curses and stripped enemy enchantments, including their single and mass variants, regardless of later caster. Does not block unrelated damage or extend durations. |
+| Expert | **Arcane Rupture** | Metamagic's separate discharge bypasses magical protection and damage reduction. The discharge remains 10 damage per removed Mana. Original spell admission, resistance and damage remain unchanged; a fully resisted spell cannot earn a discharge. |
 
-Round-start shield and Mana grants sample points at that time; mid-round points do not refill shields. Mana Conduit and Lingering Magic use floor(points / 3); Arcane Attunement uses floor(points / 4). Catalyst, Feedback and Halon's **Metamagic Adept** gain points after manual casts resolve, within the same cap. Automatic spells and Echo do not generate these points. Echo uses actual damage, with no new targets, RNG, Mana payment or action; it cannot recurse. Singularity remains active after reaching ten points.
+Chain revisits, multiple damage packets, damage-over-time ticks and triggered payouts never create extra removal attempts or recursion. All combined Mana refunds are capped by the original cast's actual payment. There is no point meter, ward, extra casting action or optional modifier selector.
+
+Halon's **Unraveler** specialty adds **five percentage points to removal chance only**: 25% / 35% / 45%. It does not improve Overflow. Arcane Rupture bypasses defenses only for the separate removal discharge, never for Overflow or the original spell. Halon starts with Basic Metamagic and Warcasting and no perks.
 
 ## Shroud of Nighon
 
@@ -182,7 +193,7 @@ These perks no longer raise Zombies, Wights or Bone Dragons. New Vidomina captur
 
 **Availability:** Conflux heroes only.
 
-Successfully casting a Fire-, Water-, Air- or Earth-tagged **hero spell** Attunes the matching Elemental family for the rest of combat. The families are Fire/Energy, Water/Ice, Air/Storm and Earth/Magma. Firebirds and Phoenixes qualify after **any** element is activated, once rather than once per element. These tags are separate from the six spell schools; an untagged spell does not activate Attunement. Beneficial and control spells can qualify without dealing damage. Creature spells, automatic secondary casts and Echo do not activate it.
+Successfully casting a Fire-, Water-, Air- or Earth-tagged **hero spell** Attunes the matching Elemental family for the rest of combat. The families are Fire/Energy, Water/Ice, Air/Storm and Earth/Magma. Firebirds and Phoenixes qualify after **any** element is activated, once rather than once per element. These tags are separate from the six spell schools; an untagged spell does not activate Attunement. Beneficial and control spells can qualify without dealing damage. Creature spells and automatic secondary casts do not activate it.
 
 **Ranks:** Attuned creatures deal **+20% / +30% / +40% attack and retaliation damage**. Repeating an element does not stack the bonus or refill retaliation; eligible later arrivals inherit the active element. The Skill creates no death-replacement creatures or extra activations.
 

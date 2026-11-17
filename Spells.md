@@ -6,7 +6,7 @@ The ordinary combat roster contains **68 spells across six schools**. The school
 
 - [Light](Spells-Light): protection, cleansing and restoration.
 - [Nature](Spells-Nature): terrain, living troops and temporary allies.
-- [Sorcery](Spells-Sorcery): timing, precision and battlefield manipulation.
+- [Sorcery](Spells-Sorcery): twelve spells for charged ranged enhancement, magical constructs and battlefield manipulation, including Forced Recall and Force Lance.
 - [Havoc](Spells-Havoc): destructive damage, mines and fortifications.
 - [Shadow](Spells-Shadow): curses, suffering and borrowed life.
 - [Chaos](Spells-Chaos): unreliable control and dangerous bargains.
@@ -23,8 +23,8 @@ School rank strengthens the Spell Power component of supported effects: **100% w
 
 **Reading the tables:** `P` means the hero's displayed Spell Power. Formulas show the ordinary effect before School, Spellcraft, perks, specialties and target defenses. Rounding depends on the spell: formulas marked `floor` round down; Storm of Daggers rounds its pool and shares to the nearest HP, with halves rounding upward. A cost such as **4 / 3** means 4 Mana without a rank or at Basic, and 3 at Advanced or Expert, before other cost reductions. A single cost is the same at all school ranks. The spellbook shows the name, Mana cost and effect for the particular hero. Right-click a spell for its requirements and formulas.
 
-An ordinary spell costs the hero's shared Spell-or-Order action. Additional spell opportunities must come from an ability that grants them. The [combat glossary](Combat#terms-used-in-this-wiki) explains aggregate HP and casualty restoration.
+An ordinary spell costs the hero's shared Spell-or-Order action. Current Metamagic is passive and grants no extra casting opportunity. The [combat glossary](Combat#terms-used-in-this-wiki) explains aggregate HP and casualty restoration.
 
 ## Replaced or retired spells
 
-In development after 0.87.1, **Haste** also leaves ordinary spell acquisition and is replaced by **Summon Living Armor**; retained hero access and historical spell profiles are explained in [Sorcery](Spells-Sorcery). The ordinary roster remains 68 spells. It does not include **Animate Dead, Clone, Weakness or Counterspell**, nor the draft Magic Missile. Several other Complete spells have been replaced or retired from hero spell acquisition. Their old names appearing in an older save, creature ability or historical description does not make them additional ordinary Guild spells in this guide.
+The **0.92.1 development preview** keeps 68 ordinary combat spells, including twelve Sorcery spells. Summon Living Armor occupies Haste's ordinary acquisition slot. Forced Recall and Force Lance replace Spell Lock and Time Stop. **Animate Dead, Clone, Weakness, Counterspell**, the draft Magic Missile and Focus Magic's former marks are not current ordinary Guild spells. An old name in historical documentation or a creature ability does not restore a retired hero spell. Earlier save formats are rejected by the current format-1163 preview; use the matching older executable for those games.

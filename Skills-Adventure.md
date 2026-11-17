@@ -42,7 +42,7 @@
 
 ## Estates
 
-**0.92.0 Early Access:** see the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.0) for packages, matching sources and validation limits.
+**0.92.1 development preview — not yet published.** The initial 0.92.0 package was withdrawn. These pages describe the current source rules; they do not establish package or gameplay validation. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages and their own validation limits.
 
 **Availability:** All heroes.
 

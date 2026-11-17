@@ -2,9 +2,9 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**0.92.0 Early Access:** see the [published release notes and downloads](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.0) for packages, matching sources and validation limits.
+**0.92.1 development preview — not yet published.** The initial 0.92.0 package was withdrawn. These pages describe the current source rules; they do not establish package or gameplay validation. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages and their own validation limits.
 
-The Leadership-efficiency boundary still requires a new game when upgrading from 0.90 or earlier. Version 0.92.0 writes format 1161 and accepts supported saves from format 1159; older Command saves are not converted. Supported historical captures retain their own progression and Estates rules, including pending choices, when loaded and saved again.
+The current preview requires a new game and writes format **1163**, which is also its minimum supported format. Earlier files are rejected before payload interpretation and are not converted, deleted or rewritten. Keep the matching older version for older games. Current saves retain earned development and pending choices; fresh defaults do not reset progressed heroes.
 
 ## Experience and levels
 
@@ -87,9 +87,9 @@ rules and does not silently discard overflow.
 
 ## Skills and perk tiers
 
-Heroes retain eight Skill slots. Each Skill has four Basic, four Advanced and two Expert alternatives, and may hold **at most three distinct perks**. Additional perks from accessible earlier tiers are allowed; exactly one perk per tier is no longer required. Basic perks require Basic rank. Advanced perks also require an acquired Basic perk, and Expert perks also require an acquired Advanced perk. Actual ranks and acquired perks determine eligibility.
+Heroes retain eight Skill slots. Each Skill has four Basic, four Advanced and two Expert alternatives, and permits **at most one Basic, one Advanced and one Expert perk**. Complete tiers in that order: Basic rank permits a Basic perk; Advanced rank plus an acquired Basic perk permits an Advanced perk; Expert rank plus an acquired Advanced perk permits an Expert perk. Once a tier has been chosen, its other alternatives cannot be acquired. Rank advancement and perk acquisition are separate choices.
 
-Each ordinary level-up grants **one advancement** from up to four fixed positions. A Skill choice grants its rank only; a perk-group choice opens that Skill's complete currently eligible unlearned pool and grants one selected perk.
+Each ordinary level-up grants **one advancement** from up to four fixed positions. A Skill choice grants its rank only; a perk-group choice opens that Skill's complete next eligible tier pool and grants one selected perk.
 
 | Offer | Eligible pool and draw |
 | --- | --- |
@@ -100,13 +100,13 @@ Each ordinary level-up grants **one advancement** from up to four fixed position
 
 Weights determine probabilities, rather than selecting the highest weight automatically. Ordinary Skill draws exclude zero-weight Skills; legally externally learned zero-weight Skills use effective weight one for perk groups only. The class tables are unchanged. Unavailable positions stay unavailable, without duplicates or replacement from another category. If no advancement remains legal, the level finishes with normal attribute growth.
 
-Offers are drawn once and retained through inspection, reopening and save/load. Perk-parent identities stay fixed while their complete eligible pools reflect actual current development; an external rank upgrade can expose more perks without redrawing the parent. An issued Skill upgrade keeps its original target rank. Inspecting or returning from a perk pool spends nothing; authoritative confirmation grants at most one advancement. Connoisseur retains one optional legal replacement within the chosen Skill slot, leaving other offers unchanged. A warning precedes a choice that permanently blocks later development within the three-perk limit.
+Offers are drawn once and retained through inspection, reopening and save/load. Perk-parent identities stay fixed while their complete eligible pools reflect actual current development; an external rank upgrade can expose more perks without redrawing the parent. An issued Skill upgrade keeps its original target rank. Inspecting or returning from a perk pool spends nothing; authoritative confirmation grants at most one advancement. Connoisseur retains one optional legal replacement within the chosen Skill slot, leaving other offers unchanged. The remaining alternatives in the selected tier are mutually exclusive; there is no additional Basic-perk choice after acquiring the Basic perk.
 
 Witch Huts, Universities, Scholars, scripted rewards and other legitimate external teachers retain their own prices, visits and restrictions. Ordinary teaching grants Basic immediately, uses a Skill slot, costs no level advancement and grants **no automatic perk or perk prompt**. Knowing a Skill does not turn a visit into an upgrade unless the source explicitly supports it. Explicit external upgrades may bypass ordinary rank prerequisites, but never perk prerequisites: Expert with no perks still needs a Basic perk and then an Advanced perk before selecting an Expert perk. External teaching does not reroll pending level-up offers.
 
-All 163 registered default heroes, including campaign and special defaults, start fresh games with exactly two distinct Basic Skills and one authored Basic perk for each, including the faction Skill. Astral starts with Basic Spellcraft/Concentration and Basic Metamagic/Lingering Magic, without Advanced Arcane Wellspring. Seth starts with **Grave Knowledge** for Basic Necromancy and **Eagle Eye** for Basic Learning. Fresh revised Estates starts give **Supervisor** to Jenova, Rissa, Calid, Sephinroth, Saurug and Grindan, plus campaign defaults Mutare and Mutare Drake. Their specialties are unchanged. These defaults never reset saved development or override explicitly authored scenario advancement; external grants never backfill starting perks.
+All 163 registered default heroes, including campaign and special defaults, start with **exactly two distinct Basic Skills, including their faction Skill, and zero perks**. There is no initial perk prompt. Astral starts with Basic Spellcraft and Metamagic; Seth with Basic Learning and Necromancy; Halon with Basic Metamagic and Warcasting; Solmyr with Basic Metamagic and Havoc Magic. Their starting perks are not backfilled later. These defaults never reset saved development or override explicitly authored scenario advancement.
 
-Supported historical heroes keep their captured rank-plus-perk transactions, tier rules and acquired identities. Revised rules do not reinterpret old Estates perks, including Advanced Mercenary Company, or convert older pending choices. AI resolves the same applicable legal choices automatically.
+AI resolves the same legal advancement choices automatically. Historical progression policies describe older versions; they do not imply that the current executable accepts older save formats.
 
 ### Skill-based attribute growth
 
@@ -132,6 +132,6 @@ For the complete set of alternatives, browse the [Skill roster](Skills). Creatur
 
 ## Daily Movement growth
 
-Heroes gain **+1 maximum daily Movement per level gained**, added after percentage bonuses to base Movement (including Logistics) and before percentage bonuses to total Movement. With no other modifiers, level `n` has `200 + (n - 1)` maximum Movement. This applies to both land and sea; creature combat Speed remains unrelated. Historical captured rules without this growth retain their previous allowance.
+Heroes gain **+1 maximum daily Movement per level gained**, added after percentage bonuses to base Movement (including Logistics) and before percentage bonuses to total Movement. With no other modifiers, level `n` has `200 + (n - 1)` maximum Movement. This applies to both land and sea; creature combat Speed remains unrelated. Current saves preserve their captured Movement allowance.
 
-In 0.92.0, the hero screen places the captured flat per-level growth, normally a green **+1**, beside current/maximum Movement and centers the complete group. It shows growth per level, not the accumulated level bonus or another award. Captures without that growth show no green increment. The display does not refill Movement or change the land/sea calculation.
+In the current preview, the hero screen places the captured flat per-level growth, normally a green **+1**, beside current/maximum Movement and centers the complete group. It shows growth per level, not the accumulated level bonus or another award. Captures without that growth show no green increment. The display does not refill Movement or change the land/sea calculation.

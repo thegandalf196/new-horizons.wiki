@@ -22,9 +22,9 @@ Light gains several distinct defenses instead of relying on the old Shield, Air 
 
 **The Chosen's duration** uses raw Spell Power S and the actual Light proficiency coefficient C: `min(4, 2 + floor(S × C / 15000))` rounds. C is 100 / 115 / 130 / 145 at no / Basic / Advanced / Expert Light. At Expert Light, 104 raw Spell Power reaches 3 rounds and 207 reaches 4. These are Spell Power thresholds, not hero levels.
 
-The nominal four-round cap is applied before exceptional extensions. Exalted Champion adds one round; Inteus adds one round. Extend Spell adds one round to the first qualifying accepted spell each round, and [Lingering Magic](Skills-Faction#metamagic) adds its current Metamagic duration bonus. Applicable extensions can exceed four rounds; they do not multiply the four granted abilities.
+The nominal four-round cap is applied before exceptional extensions. Exalted Champion adds one round; Inteus adds one round. Extend Spell adds one round to the first qualifying accepted spell each round. Applicable extensions can exceed four rounds; they do not multiply the four granted abilities.
 
-Only one stack per original army may hold The Chosen at a time. A successful cast replaces that army's previous recipient, including old effects on dead or temporarily controlled stacks. An invalid, immune or resisted replacement preserves the old recipient. Time Stop prevents replacement while the old recipient is frozen, and a frozen new target is ineligible. Reality Warp cannot create a second recipient in an original army.
+Only one stack per original army may hold The Chosen at a time. A successful cast replaces that army's previous recipient, including old effects on dead or temporarily controlled stacks. An invalid, immune or resisted replacement preserves the old recipient. Reality Warp cannot create a second recipient in an original army.
 
 The Chosen's ordinary learning access follows its level and school requirements. Already known or inscribed spells and established casting-access exceptions retain their normal rules; Expert Light is not an extra requirement to cast an otherwise accessible spell. Loynis pays 20% less Mana for The Chosen after Wisdom's percentage discount: round the remaining 80% cost up, to a minimum of 1 Mana.
 

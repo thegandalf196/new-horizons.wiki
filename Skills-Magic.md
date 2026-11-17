@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**Development build:** Exalted Champion and the Vanguard interactions below apply to new games using the revised rules. They are not part of the public 0.86 release; earlier saves retain their captured rules.
+**0.92.1 development preview:** these pages describe current source rules, not a published or gameplay-validated package. The current minimum save format is 1163; use the matching older executable for earlier games.
 
 For all six magic-school Skills, **Basic permits ordinary learning of Level 3 spells, Advanced Level 4, and Expert Level 5**. Their school-scaled Spell Power portions use **115% / 130% / 145%** of the normal coefficient where that spell supports school-rank scaling. This is not a blanket increase to every part of every spell. Already inscribed eligible combat spells and combat scrolls can be cast without the corresponding School Skill; normal learning requirements remain.
 
@@ -86,20 +86,22 @@ For all six magic-school Skills, **Basic permits ordinary learning of Level 3 sp
 
 **Availability:** All heroes.
 
-**Ranks:** follow the shared magic-school progression above.
+**Ranks:** follow the shared magic-school progression above. The current numerical additions below remain provisional.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Overcharger** | Magic Arrow gains one additional maximum Overcharge level. Damage uses the same level-based formula; there is no separate 17.5% multiplier. See the [Overcharge table](Spells-Sorcery#magic-arrow-overcharge). |
+| Basic | **Overcharger** | Magic Arrow gains one additional maximum Overcharge level. |
 | Basic | **Selective Dispel** | Dispel automatically removes only hostile temporary magical effects from a friendly target and only beneficial temporary magical effects from an enemy target. |
 | Basic | **Temporalist** | Slow lasts 1 additional round. |
 | Basic | **Matter Shaper** | Transfigure Matter creates 25% more Diamond Golem HP. |
-| Advanced | **Teleporter** | A stack moved by Teleport gains +2 Speed during its next creature activation. |
-| Advanced | **Arcane Ballistics** | When an enemy stack has 3 Arcane Breach marks from Focus Magic, friendly ranged creature attacks against it also ignore 25% of its Physical Damage Reduction. |
+| Advanced | **Teleporter** | A stack moved by Teleport gains +2 Speed during its next Creature Activation. |
+| Advanced | **Arcane Ballistics** | Focus Magic grants an additional 20 percentage points of ranged damage: +40% for native shooters and +20% for converted nonshooters. |
 | Advanced | **Illusionist** | Phantom Army receives 25% more phantom integrity. |
 | Advanced | **Temporal Field** | Grants Mass Slow. |
-| Expert | **Chronomancer** | Time Stop's maximum radius increases by 1. |
-| Expert | **Spellbinder** | Spell Lock lasts 1 extra round before other duration modifiers. See [Metamagic](Skills-Faction#metamagic) for current Lingering Magic. |
+| Expert | **Chronomancer** | Slow and Mass Slow reduce Speed and Initiative 20% more strongly, up to a 60% reduction. |
+| Expert | **Spellbinder** | Temporary Sorcery enchantments last 2 additional rounds. Focus Magic and Force Lance's fixed one-round pin are unchanged. |
+
+Chronomancer multiplies Slow's reductions by 1.2 rather than adding 20 percentage points. Mass Slow retains its 60% variant strength: a capped ordinary 50% reduction gives 30% for Mass Slow, or 36% with Chronomancer. Spellbinder adds duration to Slow/Mass Slow, Phantom Army, Summon Living Armor and Transfigure Matter; it never extends Focus Magic's combat-long lifetime or Force Lance's fixed pin. See [Sorcery spells](Spells-Sorcery).
 
 ## Chaos Magic
 
@@ -158,9 +160,9 @@ For all six magic-school Skills, **Basic permits ordinary learning of Level 3 sp
 | Expert | **Archmage** | Level 4 and 5 spells gain 20% effectiveness and 10% Spell Penetration. |
 | Expert | **Sage** | Gain 50 effective Knowledge while this perk is owned. |
 
-**Casting and Mana:** Spell Familiarity adds a five-percentage-point repeat discount for each earlier accepted cast of the same spell. Apply it to the already rounded Wisdom-discounted cost, round up again, and keep a minimum of 1 Mana. Distinct spell entries, including mass variants, have separate counts; each combat starts fresh. Accepted casts count for Wisdom even if free or their effects are negated; rejected casts and Echo repeats do not.
+**Casting and Mana:** Spell Familiarity adds a five-percentage-point repeat discount for each earlier accepted cast of the same spell. Apply it to the already rounded Wisdom-discounted cost, round up again, and keep a minimum of 1 Mana. Distinct spell entries, including mass variants, have separate counts; each combat starts fresh. Accepted casts count for Wisdom even if free or their effects are negated; rejected casts do not.
 
-Arcane Momentum starts at 0%. A round's first accepted cast earns +5% for subsequent casts, including another cast that round. Gain at most once per consecutive casting round, up to +20%; a missed round resets it. Arcane Insight separately strengthens the first cast of each distinct spell. These effectiveness bonuses combine with applicable Metamagic effectiveness before ordinary rounding.
+Arcane Momentum starts at 0%. A round's first accepted cast earns +5% for subsequent casts, including another cast that round. Gain at most once per consecutive casting round, up to +20%; a missed round resets it. Arcane Insight separately strengthens the first cast of each distinct spell. These effectiveness bonuses combine before ordinary rounding.
 
 Spell Scholar discounts only Adventure-spell purchases made while the owning hero visits the Mage Guild. Charge 75% of each resource component, rounded up; normal learning requirements and the shared town unlock remain. It does not discount Adventure-spell Mana costs. Mysticism recovers **max(5, floor(maximum normal Mana / 10))** daily, compared with stronger applicable regeneration rather than added to it. Mysticism, Mana Fasting and Mana Conservation restore normal Mana only, up to its current maximum; they do not create Buffer. Conservation uses actual combat spending, capped at 20 Mana.
 
@@ -185,12 +187,12 @@ Sage adds 50 effective Knowledge once while owned, without changing base Knowled
 | Expert | **Grand Inspiration** | Arcane Inspiration grants an additional 10% attack and retaliation damage. |
 | Expert | **Arcane Supremacy** | Inspired friendly attacks ignore 20% of applicable physical and magical damage reduction. |
 
-Recipients are captured after the spell's effects, including friendly creatures that spell summons. Later arrivals wait for another spell. Successful automatic hero spells qualify; canceled, rejected or explicitly negated casts and Echo damage repetitions do not. Spellward remains passive even without inspiration. Normal Morale immunity still applies to Arcane Valor.
+Recipients are captured after the spell's effects, including friendly creatures that spell summons. Later arrivals wait for another spell. Successful automatic hero spells qualify; canceled, rejected or explicitly negated casts do not. Spellward remains passive even without inspiration. Normal Morale immunity still applies to Arcane Valor.
 
 **Lingering Inspiration:** Each spell grants one retained core charge per inspired stack. The next accepted attack strike consumes it, including a retaliation, **even while normal inspiration is active**. Normal inspiration still continues until its usual expiry. Active and retained core bonuses never double. Only an unused charge survives expiry; a stack that already spent it gains no fresh charge then. A multistrike sequence is not one retained strike. Recasting refreshes one charge without stacking. Retained inspiration includes Grand Inspiration, with none of the other perk benefits.
 
 Battle Focus adds 15 percentage points to retaliation damage while active. Enchanted Weapons ignores a percentage of Defense; Arcane Supremacy instead ignores a percentage of applicable damage reduction during inspired attacks, not hero spells. Arcane Reprisal reflects 10% of incoming attack damage **remaining after temporary shields** as mitigated magical damage. A fully absorbed hit reflects nothing; a lethal hit may still qualify. Reflection cannot recurse or grant another attack. Spellshock weakens the attacks and retaliations of enemies actually damaged by the hero's spell, not their abilities or damage over time.
 
-Halon's starting perk is **Arcane Valor**, replacing Battle Meditation. His Metamagic Adept specialty and other starting choices remain. The other five authored Spellward starts are unchanged.
+Fresh Halon starts with Basic Warcasting and Basic Metamagic and **no perks**. His specialty is [Unraveler](Skills-Faction#metamagic). Other fresh default heroes likewise receive no starting perks; the catalogue above describes later advancement choices.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)
