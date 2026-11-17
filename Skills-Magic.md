@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**0.92.1 development preview:** these pages describe current source rules, not a published or gameplay-validated package. The current minimum save format is 1163; use the matching older executable for earlier games.
+**0.92.1 development preview:** these pages describe current source rules, not a published or gameplay-validated package. The current minimum save format is 1164; use the matching older executable for earlier games.
 
 For all six magic-school Skills, **Basic permits ordinary learning of Level 3 spells, Advanced Level 4, and Expert Level 5**. Their school-scaled Spell Power portions use **115% / 130% / 145%** of the normal coefficient where that spell supports school-rank scaling. This is not a blanket increase to every part of every spell. Already inscribed eligible combat spells and combat scrolls can be cast without the corresponding School Skill; normal learning requirements remain.
 
@@ -95,7 +95,7 @@ For all six magic-school Skills, **Basic permits ordinary learning of Level 3 sp
 | Basic | **Temporalist** | Slow lasts 1 additional round. |
 | Basic | **Matter Shaper** | Transfigure Matter creates 25% more Diamond Golem HP. |
 | Advanced | **Teleporter** | A stack moved by Teleport gains +2 Speed during its next Creature Activation. |
-| Advanced | **Arcane Ballistics** | Focus Magic grants an additional 20 percentage points of ranged damage: +40% for native shooters and +20% for converted nonshooters. |
+| Advanced | **Arcane Arsenal** | Focus Magic grants an additional 20 percentage points of ranged damage: +40% for native shooters and +20% for converted nonshooters. |
 | Advanced | **Illusionist** | Phantom Army receives 25% more phantom integrity. |
 | Advanced | **Temporal Field** | Grants Mass Slow. |
 | Expert | **Chronomancer** | Slow and Mass Slow reduce Speed and Initiative 20% more strongly, up to a 60% reduction. |

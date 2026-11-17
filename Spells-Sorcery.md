@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**0.92.1 development preview:** the twelve ordinary Sorcery spells below describe current source rules. Numerical values remain provisional. The initial 0.92.0 package was withdrawn; this preview is not yet published. Counterspell, Spell Lock, Time Stop and Focus Magic marks are retired. Current saves require format 1163; older games need their matching executable.
+**0.92.1 development preview:** the twelve ordinary Sorcery spells below describe current source rules. Numerical values remain provisional. The initial 0.92.0 package was withdrawn; this preview is not yet published. Counterspell, Spell Lock, Time Stop and Focus Magic marks are retired. Current saves require format 1164; older games need their matching executable.
 
 | Spell | Level; Mana | What it does |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ Apply the ordinary Mana discount to the ordinary cost, then add the listed surch
 
 **Living Armor:** Each creature has **10 HP, Attack 5, Defense 5, damage 1–3, Speed 4 and Initiative 4**. It takes **75% less physical damage** and **double magical damage**, including magical creature attacks and abilities. Its blue Skeleton Warrior appearance does not apply Frozen. With no school rank or other bonuses, the current HP pool is `40 + floor(P / 10)`; 21 displayed Spell Power gives 42 HP. School rank and eligible casting bonuses scale the Spell Power contribution, not the fixed 40 HP. Applicable duration extensions still work; no retired time-stasis mechanic pauses its lifetime.
 
-**Focus Magic details:** Each separately emitted projectile consumes one charge, including each projectile in multishot. Depletion ends converted shooting and the enchanted damage enhancement; native shooters keep their ordinary shooting capabilities and resources. Dispel removes the enchantment. Arcane Ballistics adds **20 percentage points**, giving +40% for native shooters or +20% for converted nonshooters. Cyra, Brissa and Terek each add **10 percentage points**, independent of hero level or creature tier. With both additions, the totals are +50% and +30%. Focus Magic creates no marks, Defense penetration, splash, breath or extra attacks.
+**Focus Magic details:** Each separately emitted projectile consumes one charge, including each projectile in multishot. Depletion ends converted shooting and the enchanted damage enhancement; native shooters keep their ordinary shooting capabilities and resources. Dispel removes the enchantment. Arcane Arsenal adds **20 percentage points**, giving +40% for native shooters or +20% for converted nonshooters. Cyra, Brissa and Terek each add **10 percentage points**, independent of hero level or creature tier. With both additions, the totals are +50% and +30%. Focus Magic creates no marks, Defense penetration, splash, breath or extra attacks.
 
 **Forced Recall details:** The anchor is captured after ordinary deployment/Tactics; later summons use their spawn anchor. The legal-placement search considers the battlefield, ignores the recipient's own occupied cells and preserves its side/orientation and full footprint. Existing roots/bindings remain. Recall does not cleanse the recipient or restore an action, and ordinary hostile spell defenses still apply.
 

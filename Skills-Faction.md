@@ -4,28 +4,43 @@
 
 Each faction shares its Skill between its two hero classes. Academy uses the original Tower faction slot.
 
-## Divine Mandate
+**0.92.1 development preview:** current source rules, not a published or gameplay-validated package. Current games require save format 1164; older games need their matching executable.
 
-**Availability:** Castle heroes only.
+## Consecrated Arms
 
-Orders automatically attempt a useful beneficial Light spell the hero knows, **free of Mana and additional Hero Actions**. Basic / Advanced / Expert provides **one / two / three successful triggers per combat**, plus **5 / 10 / 15 percentage points** to attribute-derived Order effects. Fixed terms, floors and caps remain.
+**Availability:** Castle heroes only. This replaces Divine Mandate.
 
-Select randomly among useful legal known Light blessings, excluding permanent troop restoration. If a single-target spell and its mass counterpart both qualify, keep the mass version. Single-target selection favors Order recipients. If no useful spell exists, no trigger is spent. Ordinary immunity and target restrictions remain, including The Chosen's restriction.
+Each committed Order grants **one uniformly random prayer** to its recipients, without an extra Hero Action, Mana payment or targeting step. All six prayers are equally likely, even when the selected prayer is unhelpful. Rejected or canceled Orders grant nothing. This Skill casts no Light spell, consults no spellbook, has no invocation-charge pool and adds no attribute-derived Order bonus.
+
+**Faith = current Spell Power + current Knowledge.** Prayer duration is **min(4, 2 + floor(Faith / 150)) rounds**. Basic / Advanced / Expert adds **0 / 50 / 100 flat potency Faith**, affecting strength but not duration. Different prayers coexist; repeating a prayer refreshes it without duplicate strength or shield refill. These are development-preview rules; lifecycle and interaction verification remains in progress.
+
+Let **P** denote potency Faith:
+
+| Prayer | Effect |
+| --- | --- |
+| **Divine Purpose** | Morale, Luck and Speed each gain min(3, 1 + floor(P / 150)); ordinary caps and creature eligibility remain. |
+| **Dauntless Assault** | Retaliation provoked by the recipient's melee attack deals min(60%, 20% + 0.10 percentage points × P) less damage. This is not general protection. |
+| **Steadfast Soul** | Adds min(40%, 10% + 0.05 percentage points × P) resistance against hostile non-damaging spells, through the normal resistance check. Damaging and explicitly irresistible spells remain outside this protection. |
+| **Vicarious Redemption** | After damage resolves, actual creature deaths in the blessed stack create shield equal to min(50%, 10% + 0.10 percentage points × P) of their maximum HP. Stored shield is capped at 20% of combat-start maximum HP. It absorbs later physical and magical damage and expires with the prayer. It cannot save an eliminated stack, absorb the triggering hit, heal or resurrect; shield absorption creates no new shield. |
+| **Unbroken Vow** | One attack or damaging spell can kill at most max(40%, 70% − 0.05 percentage points × P) of current creatures, rounding the permitted casualty count upward. A single creature can still die. |
+| **Heaven's Judgment** | Attacks and retaliations add magical damage equal to min(25%, 5% + 0.05 percentage points × P) of actual damage dealt, subject to target magical defenses. It does not invoke Holy Wrath or recursively trigger itself. |
+
+Choose **one Basic, one Advanced and one Expert perk**, separately and in order. The two Expert alternatives cannot be combined.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Sacred Command** | Order recipients gain +1 Morale and +1 Luck for the Order's duration. |
-| Basic | **Knightly Valor** | Order recipients deal 10% more melee damage for the Order's duration. |
-| Basic | **Chaplain's Reserve** | Each successful free Divine Mandate spell restores three Mana. |
-| Basic | **Shield of Faith** | Order recipients suffer 10% less damage from enemy attacks for the Order's duration. |
-| Advanced | **Righteous Discipline** | Order recipients gain one additional retaliation for the Order's duration. |
-| Advanced | **Unwavering Standard** | Order recipients treat negative Morale as zero for the Order's duration. |
-| Advanced | **Inspiring Leadership** | Recipients of the free Divine Mandate Light spell gain +2 Speed for the issuing Order's scheduled duration. Initiative is unchanged. |
-| Advanced | **Consecrated Arms** | Order recipients ignore 10% of their target's Defense in melee for the Order's duration. |
-| Expert | **Mandate of Heaven** | Divine Mandate can trigger two additional free Light spells each combat, for five at Expert rank. |
-| Expert | **Divine Fury** | While under an Order, attacks and retaliations have a 10% chance to cast free Holy Wrath using your hero’s current power and mastery. |
+| Basic | **Enduring Prayer** | Prayers last one additional round after the normal four-round duration cap. Duration uses actual Spell Power plus Knowledge, without rank or Fervent potency bonuses. |
+| Basic | **Joyful Devotion** | Divine Purpose grants +1 additional Morale and Luck after its own three-point cap. Adds no Speed; ordinary attribute caps and creature eligibility remain. |
+| Basic | **Fearless Advance** | Under Dauntless Assault, melee attacks have a 20% chance to provoke no retaliation. Otherwise the prayer applies its ordinary retaliation-damage reduction. |
+| Basic | **Unshakable Faith** | Steadfast Soul resistance also protects against hostile Creature Ability afflictions, including Poison, Stun, Petrification and Treant Bind. Check each logical affliction once, not each component. Explicitly irresistible effects remain irresistible; Force Lance's hero-spell pin is unchanged. |
+| Advanced | **Communion of Saints** | Vicarious Redemption also creates shield from casualties in other friendly stacks at half its ordinary conversion rate. Each recipient retains its own shield cap. Its own casualties use the full rate, never full plus half. |
+| Advanced | **Righteous Sentence** | Heaven's Judgment deals 50% more bonus magical damage against enemies that have already acted this round. Completing an action or Defending qualifies. Waiting alone does not. Target magical defenses still apply. |
+| Advanced | **Fervent Invocation** | Calculate prayer potency with 100 additional Faith. Duration still uses actual Spell Power plus Knowledge. Ordinary potency caps remain. |
+| Advanced | **Sacred Accord** | Each other distinct active prayer increases a prayer's potency by 10%, up to 30%. One/two/three/four-to-six prayers grant 0/10/20/30%. Count each distinct prayer once, without recursive amplification or extra duration; ordinary potency caps remain. |
+| Expert | **Antiphonal Prayer** | Each Order grants two different uniformly random prayers instead of one. Sample without replacement; no usefulness filtering, reroll loop or dependency on Common Devotion. |
+| Expert | **Living Liturgy** | Each Order also refreshes all existing Consecrated Arms prayers on its recipients to their full current duration. Preserve existing Redemption shield without refill. Other schools' spells and the Order itself are not refreshed; refresh does not replay cast procs. |
 
-Inspiring Leadership follows the issuing Order's scheduled duration on the free spell's recipients. Divine Fury uses the hero's current power and mastery and can trigger from melee, ranged attacks or retaliations while an Order applies; it grants no discretionary action or recursive proc sequence.
+At Basic rank and Faith 200, prayer duration is three rounds, Divine Purpose grants +2 to each attribute, Dauntless Assault reduces retaliation damage by 40%, Steadfast Soul adds 20 percentage points of resistance, Redemption converts 30%, Unbroken Vow permits at most 60% casualties and Judgment adds 15% magical damage. These are prototype values, without balance-playtest acceptance.
 
 ## Sylvan Tactics
 
@@ -53,36 +68,44 @@ None of these perks grants an additional action. Disruptive Strike refreshes rat
 
 ## Metamagic
 
-**Availability:** Academy (Tower) Wizards and Battle Mages only; this does not include Stronghold's separate Battle Mage class.
+**Availability:** Academy (Tower) Wizards and Battle Mages only; Stronghold's separate Battle Mage class does not qualify.
 
-Metamagic passively modifies ordinary hero spells across schools. After a damaging spell successfully affects an enemy, it may unravel that recipient's positive temporary magical enchantments. After a buff actually affects a surviving ally, it may cleanse enemy-applied magical curses. Each **logical spell effect** receives one independent check per original cast and recipient; multiple component bonuses are one effect. Rejected or fully resisted spells earn no attempt. Orders, innate traits, equipment, terrain and physical afflictions yield no magical energy; self-authored curses cannot fuel restoration.
+Metamagic passively modifies ordinary hero spells across schools. It grants no additional Hero Action, discretionary cast or manual secondary target. Unraveling and reconstitution now require their respective **Basic perks**; they are no longer core effects.
 
-| Rank | Removal chance per effect | Arcane Overflow share |
-| --- | ---: | ---: |
-| Basic | 20% | 25% |
-| Advanced | 30% | 50% |
-| Expert | 40% | 75% |
+| Rank | Single-target overkill transfer | Own area/chain/global friendly damage reduction | Chance to retry a resisted single-target debuff |
+| --- | ---: | ---: | ---: |
+| Basic | 30% | 30% | 30% |
+| Advanced | 45% | 45% | 45% |
+| Expert | 60% | 60% | 60% |
 
-Let **M** be the sum of canonical undiscounted Mana costs of effects actually removed from a recipient. Normalize mass spells to their ordinary single-target family, rather than using paid cost or a mass premium. Offensive removal releases a separate **10 × M magical damage** hit; friendly cleansing releases **one shared 15 × M healing/resurrection HP pool**. No additional Spell Power or Spellcraft scaling applies. Restoration can restore creature bodies up to original battle-start strength using usable remains; it cannot restore destroyed remains or turn temporary summons into permanent troops. Failed or protected removal yields nothing. These numerical values are provisional.
+**Arcane Overflow:** let D be the original single-target damaging hit after primary defenses, before excess damage is clamped, and H the primary recipient's remaining aggregate HP. Transfer **floor(max(D − H, 0) × rank percentage / 100)** to the nearest other living enemy, measuring distance from the original target. Each secondary retains normal magical defenses and immunity. Area, chain, mass and global spells do not qualify. Overflow carries damage only: no pin, debuff, destroyed-remains property, additional cast, recursion or secondary unraveling attempt. Triggered damage and removal discharge cannot fuel it. For example, a 300-damage hit against 100 HP gives 120 spill at Expert, before secondary defenses.
 
-**Arcane Overflow** is a core rank effect and uses no perk slot. When an original single-target damaging hero spell defeats its hostile primary stack, transfer 25% / 50% / 75% of the primary hit's excess damage to the nearest other living hostile stack. Measure surplus after normal primary damage processing and Health absorption, before the casualty cap. The secondary hit obeys normal magical defenses. Resolve once per original cast: no chains, repeat spills, extra casts or Hero Actions. Area, chain, mass and global spells do not qualify. Removal discharge and other secondary damage cannot supply Overflow.
+**Friendly damage:** own area, chain and global spells deal **70% / 55% / 40%** of ordinary damage to friendly creatures before other applicable defenses. Enemy spells and ordinary attacks are unchanged. Spell Sculpting replaces partial protection with zero friendly spell damage, including owned spell-created hazards.
+
+**Debuff retry:** a valid single-target debuff actually resisted has a **30% / 45% / 60%** chance of one free retry against the same recipient. The retry makes its normal resistance check and cannot retry again. Immunity is not resistance. This remains one original cast, with no extra Mana or Hero Action and no duplicate cast rewards. At Expert against 50% resistance, success becomes 65%. An area spell hitting only one stack does not become single-target.
+
+Choose **one Basic, one Advanced and one Expert perk**, separately and in order. In particular, Unraveling Magic and Reconstituting Magic are alternatives, as are Arcane Cascade and Empowered Spells.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Conserved Formula** | Refund the actual Mana paid for a valid single-target spell completely resisted by its sole recipient. The Hero Action remains spent. No refund for cancellation, invalid targets, partial effects, absorption or damage reduced to zero. Combined refunds never exceed actual payment. |
-| Basic | **Mana Recycling** | Recover Mana from magical effects actually removed during your cast. Once per original cast, refund min(floor(total normalized removed Mana / 4), floor(actual Mana paid / 2)), respecting Mana capacity and the combined payment cap. Free casts refund zero. |
-| Basic | **Disruptive Casting** | Actual spell damage removes the target's ordinary Defend bonus after the hit. Retaliation, spent actions, Wait and unrelated Orders remain unchanged. |
-| Basic | **Purging Formula** | A successful buff also removes one supported physical affliction from each actual friendly recipient. Physical removal releases no Metamagic energy. No additional target or selector is introduced. |
-| Advanced | **Spell Sculpting** | Your damaging hero spells deal no damage to friendly creatures. Includes area, chain and global damage and your owned spell-created hazards; unrelated terrain, enemy spells and ordinary attacks are unchanged. |
-| Advanced | **Hex Weaving** | Successful non-damaging hostile hero spells also unravel temporary enemy enchantments. Uses the same rank-based chance, one attempt per logical effect and separate 10 damage per removed Mana discharge. It cannot recurse. |
-| Advanced | **Widen Spell** | Eligible centrally aimed area spells affect one additional hex ring, without extra Mana cost. Excludes single-target spells, lines, cones, chains, global or mass spells, and persistent battlefield fields. Force Lance remains single-target. |
-| Advanced | **Matterbreaker** | Damaging area spells destroy ordinary physical obstacles intersecting their affected area. Adds no radius, fortification damage, magical-object removal, explosion or permission to target illegal empty hexes. |
-| Expert | **Magical Memory** | A spell family actually removed by Metamagic cannot be reapplied to that same recipient for the rest of combat. Applies to cleansed allied curses and stripped enemy enchantments, including their single and mass variants, regardless of later caster. Does not block unrelated damage or extend durations. |
-| Expert | **Arcane Rupture** | Metamagic's separate discharge bypasses magical protection and damage reduction. The discharge remains 10 damage per removed Mana. Original spell admission, resistance and damage remain unchanged; a fully resisted spell cannot earn a discharge. |
+| Basic | **Conserved Formula** | Refund 100% of actual Mana paid when a valid single-target spell ultimately fails through full resistance, after any debuff retry. The Hero Action remains spent. No refund for cancellation, invalid targets, immunity rejection, absorption or ordinary damage reduced to zero. |
+| Basic | **Disruptive Casting** | Destroy three shots from each enemy stack actually damaged by the original hero spell, once per stack per cast. Does not remove Defend, retaliation or Creature Activations. Multiple damage packets do not repeat the ammunition loss. |
+| Basic | **Unraveling Magic** | Damaging hero spells attempt removal of each eligible enemy enchantment after original damage, at 20% / 30% / 40% by rank. Actual removal deals 10 magical damage per normalized removed Mana. |
+| Basic | **Reconstituting Magic** | Successful buffs attempt removal of each hostile magical debuff on surviving friendly recipients, at 20% / 30% / 40% by rank. Actual removal releases 15 shared healing/resurrection HP per normalized removed Mana. |
+| Advanced | **Spell Sculpting** | Your damaging hero spells deal no damage to friendly creatures, replacing the core friendly-fire reduction. Applies regardless of spell geometry, including owned spell-created hazards. Enemy spells, ordinary creature attacks and unrelated terrain are unchanged. |
+| Advanced | **Widen Spells** | Eligible conventional aimed area spells gain one extra hex ring, without additional Mana cost. Single-target, chain, global, mass, line, cone and persistent-field spells keep their geometry. Force Lance remains single-target. |
+| Advanced | **Levitation** | Your beneficial enchantments also grant Flying for their own duration. Instant healing and spells without an enchantment lifetime grant no flight. Original spell-specific target restrictions remain. |
+| Advanced | **Arcane Ballistics** | Creatures carrying your enchantments can shoot while engaged by adjacent enemies. Normal ammunition and other shooting penalties remain. Includes Focus Magic converted shooters; does not grant shooting to otherwise unenchanted nonshooters, extra attacks or creature spellcasting. |
+| Expert | **Arcane Cascade** | Arcane Overflow strikes the two nearest distinct other enemies simultaneously. Each receives the full spill amount before its normal magical defenses. One remaining secondary receives the spill once. Damage only: no division, revisits, further jumps, pin, debuffs, destroyed-remains propagation or secondary unraveling attempts. |
+| Expert | **Empowered Spells** | Your single-target damaging hero spells cannot be resisted. Magical immunity, protection and damage reduction still apply. Debuffs, Forced Recall, area, chain and global spells retain normal resistance and applicable retry rules. Force Lance retains its separate stronger bypass and exactly one-round pin. |
 
-Chain revisits, multiple damage packets, damage-over-time ticks and triggered payouts never create extra removal attempts or recursion. All combined Mana refunds are capped by the original cast's actual payment. There is no point meter, ward, extra casting action or optional modifier selector.
+**Removal accounting:** each logical temporary magical spell effect gets one independent check per original cast and recipient, rather than one check per component bonus. Sum the canonical undiscounted Mana costs of effects actually removed, normalizing mass variants to their ordinary single-target family. Unraveling causes **10 magical damage per removed Mana**; reconstitution releases **one shared 15 HP healing/resurrection pool per removed Mana**, with no additional Spell Power or Spellcraft multiplier. Orders, innate traits, equipment, terrain and physical afflictions provide no energy. Reconstitution works on Golems and Gargoyles, but cannot use destroyed remains, retarget corpses or create permanent summoned troops. Friendly-authored curses cannot fuel restoration. Rejected or fully resisted spells earn no removal attempt; secondary damage and ongoing ticks do not repeat checks.
 
-Halon's **Unraveler** specialty adds **five percentage points to removal chance only**: 25% / 35% / 45%. It does not improve Overflow. Arcane Rupture bypasses defenses only for the separate removal discharge, never for Overflow or the original spell. Halon starts with Basic Metamagic and Warcasting and no perks.
+**Arcane Cascade example:** at Expert, D = 300 and H = 100 give 120 spill to **each** of two secondary enemies before defenses, for up to 340 total HP loss. The spill is simultaneous and never divided or chained. With only one secondary, it is hit once.
+
+Metamagic's **Arcane Ballistics** permits enchanted shooters to fire while engaged. Sorcery's **[Arcane Arsenal](Skills-Magic#sorcery-magic)** instead improves Focus Magic's ranged damage; these are separate perks.
+
+Halon's **Unraveler** adds **five percentage points to optional removal chance only**: 25% / 35% / 45%, when the relevant removal perk is owned. It does not improve the core percentages. Halon starts with Basic Metamagic and Warcasting and **zero perks**. Retired Mana Recycling, Purging Formula, Hex Weaving, Matterbreaker, Magical Memory and Arcane Rupture are absent from the current pool. Numerical values remain prototype baselines; this page establishes no runtime, graphical or balance acceptance.
 
 ## Shroud of Nighon
 

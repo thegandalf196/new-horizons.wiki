@@ -4,7 +4,7 @@
 
 These are the ordinary new-game development starts for **all 144 standard heroes with authored New Horizons starting profiles**. Every fresh default begins with two distinct Basic Skills, including the faction Skill, and **zero perks**, with no initial perk prompt. The same rule applies to all 163 registered defaults, including campaign and special heroes outside this standard table. Map and campaign availability rules still apply.
 
-Explicit scenario-authored advancement and valid progressed heroes can differ. The current development preview requires format 1163; older campaigns need their matching executable. This roster does not list starting armies, spellbooks/equipment, biographies or every specialty; see [Heroes and specialties](Heroes) for the currently documented individual effects. Campaign-only and special heroes are outside this standard roster.
+Explicit scenario-authored advancement and valid progressed heroes can differ. The current development preview requires format 1164; older campaigns need their matching executable. This roster does not list starting armies, spellbooks/equipment, biographies or every specialty; see [Heroes and specialties](Heroes) for the currently documented individual effects. Campaign-only and special heroes are outside this standard roster.
 
 Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Academy](Hero-Roster#academy) · [Inferno](Hero-Roster#inferno) · [Necropolis](Hero-Roster#necropolis) · [Dungeon](Hero-Roster#dungeon) · [Stronghold](Hero-Roster#stronghold) · [Fortress](Hero-Roster#fortress) · [Conflux](Hero-Roster#conflux).
 
@@ -14,22 +14,22 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
-| **Orrin** | Knight | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Archery](Skills-Martial#archery) | None |
-| **Valeska** | Knight | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Archery](Skills-Martial#archery) | None |
-| **Edric** | Knight | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Armorer](Skills-Martial#armorer) | None |
-| **Sylvia** | Knight | Basic [Logistics](Skills-Adventure#logistics); Basic [Divine Mandate](Skills-Faction#divine-mandate) | None |
-| **Lord Haart** | Knight | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Estates](Skills-Adventure#estates) | None |
-| **Sorsha** | Knight | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Offense](Skills-Martial#offense) | None |
-| **Christian** | Knight | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [War Machines](Skills-Martial#war-machines) | None |
-| **Tyris** | Knight | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Battlecraft](Skills-Martial#battlecraft) | None |
-| **Rion** | Cleric | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [War Machines](Skills-Martial#war-machines) | None |
-| **Adela** | Cleric | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Light Magic](Skills-Magic#light-magic) | None |
-| **Cuthbert** | Cleric | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Spellcraft](Skills-Magic#spellcraft) | None |
-| **Adelaide** | Cleric | Basic [Havoc Magic](Skills-Magic#havoc-magic); Basic [Divine Mandate](Skills-Faction#divine-mandate) | None |
-| **Ingham** | Cleric | Basic [Wisdom](Skills-Magic#wisdom); Basic [Divine Mandate](Skills-Faction#divine-mandate) | None |
-| **Sanya** | Cleric | Basic [Learning](Skills-Adventure#learning); Basic [Divine Mandate](Skills-Faction#divine-mandate) | None |
-| **Loynis** | Cleric | Basic [Divine Mandate](Skills-Faction#divine-mandate); Basic [Light Magic](Skills-Magic#light-magic) | None |
-| **Caitlin** | Cleric | Basic [Wisdom](Skills-Magic#wisdom); Basic [Divine Mandate](Skills-Faction#divine-mandate) | None |
+| **Orrin** | Knight | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Archery](Skills-Martial#archery) | None |
+| **Valeska** | Knight | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Archery](Skills-Martial#archery) | None |
+| **Edric** | Knight | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Armorer](Skills-Martial#armorer) | None |
+| **Sylvia** | Knight | Basic [Logistics](Skills-Adventure#logistics); Basic [Consecrated Arms](Skills-Faction#consecrated-arms) | None |
+| **Lord Haart** | Knight | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Estates](Skills-Adventure#estates) | None |
+| **Sorsha** | Knight | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Offense](Skills-Martial#offense) | None |
+| **Christian** | Knight | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [War Machines](Skills-Martial#war-machines) | None |
+| **Tyris** | Knight | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Battlecraft](Skills-Martial#battlecraft) | None |
+| **Rion** | Cleric | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [War Machines](Skills-Martial#war-machines) | None |
+| **Adela** | Cleric | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Light Magic](Skills-Magic#light-magic) | None |
+| **Cuthbert** | Cleric | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Spellcraft](Skills-Magic#spellcraft) | None |
+| **Adelaide** | Cleric | Basic [Havoc Magic](Skills-Magic#havoc-magic); Basic [Consecrated Arms](Skills-Faction#consecrated-arms) | None |
+| **Ingham** | Cleric | Basic [Wisdom](Skills-Magic#wisdom); Basic [Consecrated Arms](Skills-Faction#consecrated-arms) | None |
+| **Sanya** | Cleric | Basic [Learning](Skills-Adventure#learning); Basic [Consecrated Arms](Skills-Faction#consecrated-arms) | None |
+| **Loynis** | Cleric | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Light Magic](Skills-Magic#light-magic) | None |
+| **Caitlin** | Cleric | Basic [Wisdom](Skills-Magic#wisdom); Basic [Consecrated Arms](Skills-Faction#consecrated-arms) | None |
 
 ## Rampart
 

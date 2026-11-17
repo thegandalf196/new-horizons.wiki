@@ -18,7 +18,7 @@ Nature controls movement without treating every restraint as a lost turn. It als
 | **Elemental Convergence** | V; 22 | Summons temporary Elementals with `250 + 5 × P` total HP at a legal empty hex. The battlefield determines the kind: grass favors Air; snow, swamp, coasts and water favor Water; dirt, inland sand, rough ground and underground terrain favor Earth; lava favors Fire. Special magical battlefields can override the ordinary terrain choice. |
 | **Nature's Wrath** | V; 23 | Select a first living stack. The spell chains to the nearest unvisited stack, up to **17 different stacks**. It damages enemies and heals surviving allies without resurrecting casualties. Initial strength is `110 + 2 × P`, retaining **93% per hop**. A protected recipient still consumes its place in the chain. |
 
-School rank, Spellcraft, applicable [Wisdom and Metamagic effectiveness](Skills-Magic#wisdom), and Empower scale Quicksand's Spell Power term before the patch-count floor; they do not multiply its two base patches.
+School rank, Spellcraft, applicable [Wisdom effectiveness](Skills-Magic#wisdom), and Empower scale Quicksand's Spell Power term before the patch-count floor; they do not multiply its two base patches.
 
 **Quicksand in older campaigns:** before the new count rule, the patch threshold also included the caster's older Spell Power divisor. A hero using the earlier New Horizons attributes therefore needed 600 / 1,200 / 1,800 displayed Spell Power for three / four / five patches before bonuses. Those campaigns keep their recorded rule. New games use 60 / 120 / 180 instead. Mire Shaper's additional patch is applied after the ordinary five-patch cap.
 

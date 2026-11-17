@@ -4,7 +4,7 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**0.92.1 development preview — not yet published.** The initial 0.92.0 package was withdrawn. These pages describe the current source rules; they do not establish package or gameplay validation. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages and their own validation limits. **A new game is required:** the current minimum and written save format is 1163.
+**0.92.1 development preview — not yet published.** The initial 0.92.0 package was withdrawn. These pages describe the current source rules; they do not establish package or gameplay validation. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages and their own validation limits. **A new game is required:** the current minimum and written save format is 1164.
 
 This update introduces [four fixed level-up offers with one advancement](Progression#skills-and-perk-tiers), revised [Estates](Skills-Adventure#estates), and a mixed [Sylvan Tactics perk pool](Skills-Faction#sylvan-tactics). Fresh default heroes have [two Basic Skills and zero starting perks](Hero-Roster); [daily Movement growth](Progression#daily-movement-growth) remains. Windows `Setup.exe` remains available for choosing the original Heroes III assets.
 
@@ -14,13 +14,13 @@ The [Fast / Full quick-combat selector](Combat#quick-combat-ai) introduced in 0.
 
 Read the [short gameplay and artwork overview](https://github.com/thegandalf196/new-horizons/blob/main/docs/NEW_HORIZONS_CHANGELOG.md) for the broad comparison. [Downloads and installation instructions](https://github.com/thegandalf196/new-horizons/releases) are supplied with the releases. Your own Heroes III Complete installation is required; original game assets are not included.
 
-The historical 0.91.1 corrective update added [Veyra/Orun and the five Conflux portrait pairs](Heroes#conflux-identities-and-portraits), alongside the complete [Water/Ice graphical replacements](Creatures#the-four-elemental-lines-become-elite). That release retained the 0.91 Leadership system and save format 1159; its historical compatibility statements do not apply to the current format-1163 preview.
+The historical 0.91.1 corrective update added [Veyra/Orun and the five Conflux portrait pairs](Heroes#conflux-identities-and-portraits), alongside the complete [Water/Ice graphical replacements](Creatures#the-four-elemental-lines-become-elite). That release retained the 0.91 Leadership system and save format 1159; its historical compatibility statements do not apply to the current format-1164 preview.
 
 ## Progression and Estates
 
 The current preview uses [four fixed level-up offers and one advancement](Progression#skills-and-perk-tiers). Choose one Skill rank or one perk from the offered parent's complete next eligible tier. Each Skill permits **one Basic, one Advanced and one Expert perk**, acquired separately in order. Fresh defaults start with zero perks and no initial perk prompt. External teachers grant their supported ranks without automatic perks.
 
-Revised [Estates](Skills-Adventure#estates) covers resource rewards, protected mine defenders, remote town stewardship and shared economy pricing. [Sorcery](Spells-Sorcery) now includes Focus Magic's charged ranged enhancement, Forced Recall and Force Lance; [Metamagic](Skills-Faction#metamagic) unravels or cleanses effects and includes core Arcane Overflow. Numerical test values remain provisional.
+Revised [Estates](Skills-Adventure#estates) covers resource rewards, protected mine defenders, remote town stewardship and shared economy pricing. [Sorcery](Spells-Sorcery) now includes Focus Magic's charged ranged enhancement, Forced Recall and Force Lance; [Metamagic](Skills-Faction#metamagic) combines overkill transfer, friendly-fire reduction and debuff retries, with optional removal perks. Castle's [Consecrated Arms](Skills-Faction#consecrated-arms) grants six possible prayers after Orders. Numerical test values remain provisional.
 
 ## Browse the wiki
 
@@ -63,7 +63,7 @@ Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), offering [
 
 ## Save compatibility
 
-The **0.92.1 development preview requires a new game**, writes format **1163**, and rejects earlier formats before interpreting their payloads. Rejected files are not converted, deleted or rewritten. Keep backups and the matching older game version to continue older campaigns. The withdrawn initial 0.92.0 package is not the current release.
+The **0.92.1 development preview requires a new game**, writes format **1164**, and rejects earlier formats before interpreting their payloads. Rejected files are not converted, deleted or rewritten. Keep backups and the matching older game version to continue older campaigns. The withdrawn initial 0.92.0 package is not the current release.
 
 Within supported current games, saving and loading preserves actual earned Skills, perks and pending choices. Fresh defaults never reset valid progressed heroes. Ordinary saving remains at adventure-map boundaries; this is not a claim of arbitrary running-battle persistence.
 
