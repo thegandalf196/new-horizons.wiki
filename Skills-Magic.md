@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**0.92.1 development preview:** these pages describe current source rules, not a published or gameplay-validated package. The current minimum save format is 1164; use the matching older executable for earlier games.
+These are the magic Skill rules for **0.92.1**. The current minimum save format is 1164; use the matching older executable for earlier games.
 
 For all six magic-school Skills, **Basic permits ordinary learning of Level 3 spells, Advanced Level 4, and Expert Level 5**. Their school-scaled Spell Power portions use **115% / 130% / 145%** of the normal coefficient where that spell supports school-rank scaling. This is not a blanket increase to every part of every spell. Already inscribed eligible combat spells and combat scrolls can be cast without the corresponding School Skill; normal learning requirements remain.
 

@@ -4,7 +4,7 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-**0.92.1 development preview — not yet published.** The initial 0.92.0 package was withdrawn. These pages describe the current source rules; they do not establish package or gameplay validation. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages and their own validation limits. **A new game is required:** the current minimum and written save format is 1164.
+These pages describe the current 0.92.1 Early Access rules. Start a new game with this version. It uses save format 1164. [Download and installation instructions](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.1)
 
 This update introduces [four fixed level-up offers with one advancement](Progression#skills-and-perk-tiers), revised [Estates](Skills-Adventure#estates), and a mixed [Sylvan Tactics perk pool](Skills-Faction#sylvan-tactics). Fresh default heroes have [two Basic Skills and zero starting perks](Hero-Roster); [daily Movement growth](Progression#daily-movement-growth) remains. Windows `Setup.exe` remains available for choosing the original Heroes III assets.
 
@@ -63,7 +63,7 @@ Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), offering [
 
 ## Save compatibility
 
-The **0.92.1 development preview requires a new game**, writes format **1164**, and rejects earlier formats before interpreting their payloads. Rejected files are not converted, deleted or rewritten. Keep backups and the matching older game version to continue older campaigns. The withdrawn initial 0.92.0 package is not the current release.
+Version **0.92.1** requires a new game and writes save format **1164**. It rejects earlier formats before interpreting their payloads. Rejected files are not converted, deleted or rewritten. Keep backups and the matching older game version to continue older campaigns. The withdrawn initial 0.92.0 package is not the current release.
 
 Within supported current games, saving and loading preserves actual earned Skills, perks and pending choices. Fresh defaults never reset valid progressed heroes. Ordinary saving remains at adventure-map boundaries; this is not a claim of arbitrary running-battle persistence.
 

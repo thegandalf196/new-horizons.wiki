@@ -2,9 +2,9 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These are the current new-game specialties. The 32-entry revision introduced in 0.89 includes 25 mechanical changes, six reaffirmed effects and Erdamon's rename; the table below also retains Wystan and Dace. The current **0.92.1 preview requires a new game in format 1164**. Earlier saves are rejected without conversion or modification; use their matching release to continue them. Historical descriptions below are reference notes.
+These are the current new-game specialties. The 32-entry revision introduced in 0.89 includes 25 mechanical changes, six reaffirmed effects and Erdamon's rename; the table below also retains Wystan and Dace. Version **0.92.1 requires a new game in save format 1164**. Earlier saves are rejected without conversion or modification; use their matching release to continue them. Historical descriptions below are reference notes.
 
-**0.92.1 development preview — not yet published.** The initial 0.92.0 package was withdrawn. These pages describe the current source rules; they do not establish package or gameplay validation. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages and their own validation limits.
+These pages describe the current 0.92.1 Early Access rules. See the release for the download and installation instructions. [Version 0.92.1](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.1)
 
 Fresh defaults, including campaign and special heroes, have two Basic Skills and **zero perks**, with no initial perk prompt. Valid progressed heroes retain earned choices; fresh initialization never resets them. Estates perks are later advancement choices, and resource specialties remain independent.
 

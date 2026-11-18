@@ -204,4 +204,4 @@ Veyra and Orun retain the existing Pasis and Monere hero identities. See their
 | **Gelare** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | None |
 | **Grindan** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | None |
 
-Class-base starting attributes and fixed growth are listed in [Classes](Classes). These starting profiles follow the unpublished 0.92.1 development preview. Later ranks and perks use separate advancement choices, as described in [Progression](Progression#skills-and-perk-tiers).
+Class-base starting attributes and fixed growth are listed in [Classes](Classes). These starting profiles follow the 0.92.1 release. Later ranks and perks use separate advancement choices, as described in [Progression](Progression#skills-and-perk-tiers).

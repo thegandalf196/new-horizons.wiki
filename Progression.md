@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-**0.92.1 development preview — not yet published.** The initial 0.92.0 package was withdrawn. These pages describe the current source rules; they do not establish package or gameplay validation. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages and their own validation limits.
+These pages describe the current 0.92.1 Early Access rules. See the release for the download and installation instructions. [Version 0.92.1](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.1)
 
 The current preview requires a new game and writes format **1164**, which is also its minimum supported format. Earlier files are rejected before payload interpretation and are not converted, deleted or rewritten. Keep the matching older version for older games. Current saves retain earned development and pending choices; fresh defaults do not reset progressed heroes.
 

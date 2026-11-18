@@ -4,7 +4,7 @@
 
 Each faction shares its Skill between its two hero classes. Academy uses the original Tower faction slot.
 
-**0.92.1 development preview:** current source rules, not a published or gameplay-validated package. Current games require save format 1164; older games need their matching executable.
+These are the faction Skill rules for **0.92.1**. Current games require save format 1164; older games need their matching executable.
 
 ## Consecrated Arms
 
@@ -49,7 +49,7 @@ At Basic rank and Faith 200, prayer duration is three rounds, Divine Purpose gra
 **Ranks:** Friendly ordinary creatures gain **+1 / +2 / +3 Initiative**.
 This does not increase Luck or Lucky Strike damage. Older versions used different captured Skill and perk effects; older saves require their matching executable.
 
-The following mixed pool remains current in the 0.92.1 development preview.
+The following mixed pool remains current in the 0.92.1 release.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
