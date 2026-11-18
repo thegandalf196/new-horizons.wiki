@@ -37,7 +37,7 @@ The Monastery retains its Mage Guild I, Barracks and Blacksmith requirements. Th
 
 ## Estates and town economy
 
-These pages describe the current 0.92.1 Early Access rules. See the release for the download and installation instructions. [Version 0.92.1](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.1)
+These pages describe **0.92.2**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
 A hero with [Stewardship](Skills-Adventure#estates) can be appointed remotely through town administration to one owned town for **+1,000 Gold per day**, through normal production. Each town has at most one steward and each hero administers at most one town. The hero may continue adventuring. Replacement, reassignment and dismissal grant no immediate income; capture, hero loss or loss of qualification ends the assignment.
 

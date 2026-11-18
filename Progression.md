@@ -2,9 +2,9 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These pages describe the current 0.92.1 Early Access rules. See the release for the download and installation instructions. [Version 0.92.1](https://github.com/thegandalf196/new-horizons/releases/tag/v0.92.1)
+These pages describe **0.92.2**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
-The current preview requires a new game and writes format **1164**, which is also its minimum supported format. Earlier files are rejected before payload interpretation and are not converted, deleted or rewritten. Keep the matching older version for older games. Current saves retain earned development and pending choices; fresh defaults do not reset progressed heroes.
+Version 0.92.2 writes format **1164**, which is also its minimum supported format. Supported existing saves retain their captured behavior and earned development, including a 0.92.1 hero’s zero-perk start; loading does not add the new starting perk or spellbook. Earlier formats are rejected before payload interpretation without conversion, deletion or rewriting. Fresh defaults never reset progressed heroes.
 
 ## Experience and levels
 
@@ -104,7 +104,9 @@ Offers are drawn once and retained through inspection, reopening and save/load. 
 
 Witch Huts, Universities, Scholars, scripted rewards and other legitimate external teachers retain their own prices, visits and restrictions. Ordinary teaching grants Basic immediately, uses a Skill slot, costs no level advancement and grants **no automatic perk or perk prompt**. Knowing a Skill does not turn a visit into an upgrade unless the source explicitly supports it. Explicit external upgrades may bypass ordinary rank prerequisites, but never perk prerequisites: Expert with no perks still needs a Basic perk and then an Advanced perk before selecting an Expert perk. External teaching does not reroll pending level-up offers.
 
-All 163 registered default heroes, including campaign and special defaults, start with **exactly two distinct Basic Skills, including their faction Skill, and zero perks**. There is no initial perk prompt. Astral starts with Basic Spellcraft and Metamagic; Seth with Basic Learning and Necromancy; Halon with Basic Metamagic and Warcasting; Solmyr with Basic Metamagic and Havoc Magic. Their starting perks are not backfilled later. These defaults never reset saved development or override explicitly authored scenario advancement.
+All **163 registered default heroes**, including campaign and special defaults, start fresh with **two distinct Basic Skills, including their faction Skill, one authored Basic perk belonging to one of those Skills, and a spellbook**. There is no initial perk prompt. The other Skill’s Basic perk remains a later advancement choice. The spellbook grants access to known spells, not unknown spells.
+
+Astral starts with Basic Spellcraft and Metamagic plus **Concentration**; Seth with Basic Learning and Necromancy plus **Grave Knowledge**; Halon with Basic Metamagic and Warcasting plus **Arcane Valor**; Solmyr with Basic Metamagic and Havoc Magic plus **Stormcaller**. Explicit scenario-authored development can differ. Fresh defaults never reset valid saved development, overwrite earned choices or backfill a starting perk into an existing save. See the [standard hero roster](Hero-Roster) for all 144 standard profiles.
 
 AI resolves the same legal advancement choices automatically. Historical progression policies describe older versions; they do not imply that the current executable accepts older save formats.
 
@@ -134,4 +136,4 @@ For the complete set of alternatives, browse the [Skill roster](Skills). Creatur
 
 Heroes gain **+1 maximum daily Movement per level gained**, added after percentage bonuses to base Movement (including Logistics) and before percentage bonuses to total Movement. With no other modifiers, level `n` has `200 + (n - 1)` maximum Movement. This applies to both land and sea; creature combat Speed remains unrelated. Current saves preserve their captured Movement allowance.
 
-In the current preview, the hero screen places the captured flat per-level growth, normally a green **+1**, beside current/maximum Movement and centers the complete group. It shows growth per level, not the accumulated level bonus or another award. Captures without that growth show no green increment. The display does not refill Movement or change the land/sea calculation.
+In the current version, the hero screen places the captured flat per-level growth, normally a green **+1**, beside current/maximum Movement and centers the complete group. It shows growth per level, not the accumulated level bonus or another award. Captures without that growth show no green increment. The display does not refill Movement or change the land/sea calculation.

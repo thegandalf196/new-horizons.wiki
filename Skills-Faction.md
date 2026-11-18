@@ -4,15 +4,17 @@
 
 Each faction shares its Skill between its two hero classes. Academy uses the original Tower faction slot.
 
-These are the faction Skill rules for **0.92.1**. Current games require save format 1164; older games need their matching executable.
+These are the faction Skill rules for **0.92.2**. Current games require save format 1164; earlier save formats need their matching executable.
 
 ## Consecrated Arms
 
 **Availability:** Castle heroes only. This replaces Divine Mandate.
 
-Each committed Order grants **one uniformly random prayer** to its recipients, without an extra Hero Action, Mana payment or targeting step. All six prayers are equally likely, even when the selected prayer is unhelpful. Rejected or canceled Orders grant nothing. This Skill casts no Light spell, consults no spellbook, has no invocation-charge pool and adds no attribute-derived Order bonus.
+Each committed Order grants **one uniformly random prayer** to its recipients, without an extra Hero Action, Mana payment or targeting step. All six prayers are equally likely, even when the selected prayer is unhelpful. Rejected or canceled Orders grant nothing. This Skill casts no Light spell, consults no known-spell list, has no invocation-charge pool and adds no attribute-derived Order bonus. The grant is automatic on the Order’s actual eligible recipients. The battle log names the granted prayer and recipients; the recipient effect animation and sound do not create an extra cast.
 
-**Faith = current Spell Power + current Knowledge.** Prayer duration is **min(4, 2 + floor(Faith / 150)) rounds**. Basic / Advanced / Expert adds **0 / 50 / 100 flat potency Faith**, affecting strength but not duration. Different prayers coexist; repeating a prayer refreshes it without duplicate strength or shield refill. These are development-preview rules; lifecycle and interaction verification remains in progress.
+**Faith = current Spell Power + current Knowledge.** Prayer duration is **min(4, 2 + floor(Faith / 150)) rounds**. Basic / Advanced / Expert adds **0 / 50 / 100 flat potency Faith**, affecting strength but not duration. Different prayers coexist; repeating a prayer refreshes it without duplicate strength or shield refill. The numerical values remain provisional.
+
+Castle heroes have a **Prayers** bookmark beside the spellbook’s school bookmarks. It lists all six prayers and the hero’s Faith, potency and duration; left-click an entry for details or right-click for a popup. This is a read-only reference: prayers cannot be selected as casts, paid for or targeted from the spellbook. They are granted through Orders.
 
 Let **P** denote potency Faith:
 
@@ -49,7 +51,7 @@ At Basic rank and Faith 200, prayer duration is three rounds, Divine Purpose gra
 **Ranks:** Friendly ordinary creatures gain **+1 / +2 / +3 Initiative**.
 This does not increase Luck or Lucky Strike damage. Older versions used different captured Skill and perk effects; older saves require their matching executable.
 
-The following mixed pool remains current in the 0.92.1 release.
+The following mixed pool remains current in the 0.92.2 version.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
@@ -105,7 +107,7 @@ Choose **one Basic, one Advanced and one Expert perk**, separately and in order.
 
 Metamagic's **Arcane Ballistics** permits enchanted shooters to fire while engaged. Sorcery's **[Arcane Arsenal](Skills-Magic#sorcery-magic)** instead improves Focus Magic's ranged damage; these are separate perks.
 
-Halon's **Unraveler** adds **five percentage points to optional removal chance only**: 25% / 35% / 45%, when the relevant removal perk is owned. It does not improve the core percentages. Halon starts with Basic Metamagic and Warcasting and **zero perks**. Retired Mana Recycling, Purging Formula, Hex Weaving, Matterbreaker, Magical Memory and Arcane Rupture are absent from the current pool. Numerical values remain prototype baselines; this page establishes no runtime, graphical or balance acceptance.
+Halon's **Unraveler** adds **five percentage points to optional removal chance only**: 25% / 35% / 45%, when the relevant removal perk is owned. It does not improve the core percentages. Halon starts with Basic Metamagic and Warcasting, **Arcane Valor**, and a spellbook. His starting perk does not unlock either optional Metamagic removal effect. Retired Mana Recycling, Purging Formula, Hex Weaving, Matterbreaker, Magical Memory and Arcane Rupture are absent from the current pool. Numerical values remain prototype baselines; this page establishes no runtime, graphical or balance acceptance.
 
 ## Shroud of Nighon
 
