@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These are the magic Skill rules for **0.92.2**. The current minimum save format is 1164; earlier save formats need the matching older executable.
+These are the magic Skill rules for **0.92.3**. The current minimum save format is 1164; earlier save formats need the matching older executable.
 
 For all six magic-school Skills, **Basic permits ordinary learning of Level 3 spells, Advanced Level 4, and Expert Level 5**. Their school-scaled Spell Power portions use **115% / 130% / 145%** of the normal coefficient where that spell supports school-rank scaling. This is not a blanket increase to every part of every spell. Already inscribed eligible combat spells and combat scrolls can be cast without the corresponding School Skill; normal learning requirements remain.
 
@@ -193,6 +193,6 @@ Recipients are captured after the spell's effects, including friendly creatures 
 
 Battle Focus adds 15 percentage points to retaliation damage while active. Enchanted Weapons ignores a percentage of Defense; Arcane Supremacy instead ignores a percentage of applicable damage reduction during inspired attacks, not hero spells. Arcane Reprisal reflects 10% of incoming attack damage **remaining after temporary shields** as mitigated magical damage. A fully absorbed hit reflects nothing; a lethal hit may still qualify. Reflection cannot recurse or grant another attack. Spellshock weakens the attacks and retaliations of enemies actually damaged by the hero's spell, not their abilities or damage over time.
 
-Fresh Halon starts with Basic Warcasting and Basic Metamagic, the authored **Arcane Valor** Basic perk, and a spellbook. His specialty is [Unraveler](Skills-Faction#metamagic). Every fresh default hero receives one authored Basic perk; additional perks follow the normal advancement rules.
+Fresh Halon starts with Basic Warcasting and Basic Metamagic, the authored **Unraveling Magic** Basic perk, and **Dispel** in his spellbook. His specialty is [Unraveler](Skills-Faction#metamagic). Every fresh default hero receives one authored Basic perk; additional perks follow the normal advancement rules.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)

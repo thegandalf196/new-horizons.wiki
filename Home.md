@@ -4,9 +4,9 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-These pages describe **0.92.2**, using save format **1164**. Existing supported saves retain their captured rules; the revised starting profiles apply to fresh heroes. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, installation instructions and validation limits.
+These pages describe **0.92.3**, using save format **1164**. Existing supported saves retain their captured rules; the revised starting profiles apply to fresh heroes. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, installation instructions and validation limits.
 
-This update introduces [four fixed level-up offers with one advancement](Progression#skills-and-perk-tiers), revised [Estates](Skills-Adventure#estates), and a mixed [Sylvan Tactics perk pool](Skills-Faction#sylvan-tactics). Fresh default heroes have [two Basic Skills, one authored Basic perk and a spellbook](Hero-Roster); [daily Movement growth](Progression#daily-movement-growth) remains. Windows `Setup.exe` remains available for choosing the original Heroes III assets.
+Version 0.92.3 corrects [Arcane Overflow](Skills-Faction#metamagic) for ordinary spell targeting, updates [Halon’s starting perk and spell](Hero-Roster#academy), and improves [town administration](Towns#estates-and-town-economy), creature status icons and the Prayers catalogue. It retains [four fixed level-up offers with one advancement](Progression#skills-and-perk-tiers), revised [Estates](Skills-Adventure#estates), and the mixed [Sylvan Tactics perk pool](Skills-Faction#sylvan-tactics). Fresh default heroes have [two Basic Skills, one authored Basic perk and a spellbook](Hero-Roster); [daily Movement growth](Progression#daily-movement-growth) remains. Windows `Setup.exe` remains available for choosing the original Heroes III assets.
 
 Current rules include [Leadership efficiency and unrestricted slots](Progression#leadership-and-unrestricted-army-slots), [Authority, Warfare and Discipline](Skills-Martial), the [32-entry hero-specialty revision](Heroes#creature-specialties), [Magic Arrow Overcharge](Spells-Sorcery#magic-arrow-overcharge), and [Conflux Elemental Attunement](Skills-Faction#elemental-attunement). Neutral size defaults to 100% of ordinary map-generated counts, with no Leadership calibration; independent recruitment growth remains 50%.
 
@@ -63,7 +63,7 @@ Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), offering [
 
 ## Save compatibility
 
-Version **0.92.2** writes save format **1164** and accepts supported saves in that format. Existing saves retain their captured starting policy and earned development: loading a 0.92.1 hero does not add the new starting perk or spellbook, reset choices or change its captured rules. Fresh heroes in new games use the 0.92.2 defaults.
+Version **0.92.3** writes save format **1164** and accepts supported saves in that format. Existing saves retain their captured starting policy and earned development: loading a 0.92.1 hero does not add the new starting perk or spellbook, reset choices or change its captured rules. Fresh heroes in new games use the 0.92.3 defaults.
 
 Formats earlier than 1164 are rejected before interpreting their payloads. Rejected files are not converted, deleted or rewritten. Keep backups and the matching older version for those campaigns. The initial 0.92.0 package was withdrawn.
 

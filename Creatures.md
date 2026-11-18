@@ -8,7 +8,7 @@ Creatures are grouped into **Core, Elite and Champion** categories. [Speed and I
 
 ## Creature information
 
-The next update places **Retaliations**, **Physical Protection**, **Magical Protection** and **Magical Resistance** directly below Initiative, in that order. Physical Protection replaces the former Physical Resistance label. These are information readouts; combat effects are unchanged.
+Creature information displays **Retaliations**, **Physical Protection**, **Magical Protection** and **Magical Resistance** directly below Initiative, in that order. Physical Protection replaces the former Physical Resistance label. These are information readouts; combat effects are unchanged.
 
 | Field | Meaning |
 | --- | --- |
@@ -18,6 +18,8 @@ The next update places **Retaliations**, **Physical Protection**, **Magical Prot
 | **Magical Resistance** | The chance to reject an eligible hostile spell, separate from damage reduction and immunity. |
 
 Physical-only Defense belongs in **Defense Skill**, with help distinguishing physical from magical creature attacks. Galthran's 60 Skeletons receive +6 physical Defense from Bone Formation: base Defense 4 becomes **4 (10)** before unrelated bonuses. That is a Defense-rating increase, not six percentage points of Physical Protection.
+
+Active Orders appear beneath the animated creature portrait with their own Order icons and duration help. Prayer cards use their matching prayer symbols in the **Hero** effects area. Creature ability cards also use symbols for their named effects, including Reach, Pass Through, elemental affinity and Freezing Touch. Spell-linked abilities use their associated spell artwork. Retired Assimilation slot-permission text is omitted under the current unrestricted-slot rules.
 
 ## Recruitment dialogs
 

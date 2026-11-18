@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-The current **0.92.2** roster contains **32 Skills and 320 perk alternatives**. Each Skill has four Basic, four Advanced and two Expert alternatives. A Skill permits one acquired perk per tier: **one Basic, one Advanced and one Expert**, selected separately in that order. The initial 0.92.0 package was withdrawn.
+The current **0.92.3** roster contains **32 Skills and 320 perk alternatives**. Each Skill has four Basic, four Advanced and two Expert alternatives. A Skill permits one acquired perk per tier: **one Basic, one Advanced and one Expert**, selected separately in that order. The initial 0.92.0 package was withdrawn.
 
 See [Hero progression](Progression#skills-and-perk-tiers) for the eight-Skill capacity, four fixed class-weighted offers, one advancement per level, external teachers, one-perk fresh defaults and spellbooks and current save requirements. All rank bonuses and individual perk effects appear once in the chapter pages below.
 

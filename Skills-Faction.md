@@ -4,7 +4,7 @@
 
 Each faction shares its Skill between its two hero classes. Academy uses the original Tower faction slot.
 
-These are the faction Skill rules for **0.92.2**. Current games require save format 1164; earlier save formats need their matching executable.
+These are the faction Skill rules for **0.92.3**. Current games require save format 1164; earlier save formats need their matching executable.
 
 ## Consecrated Arms
 
@@ -14,7 +14,7 @@ Each committed Order grants **one uniformly random prayer** to its recipients, w
 
 **Faith = current Spell Power + current Knowledge.** Prayer duration is **min(4, 2 + floor(Faith / 150)) rounds**. Basic / Advanced / Expert adds **0 / 50 / 100 flat potency Faith**, affecting strength but not duration. Different prayers coexist; repeating a prayer refreshes it without duplicate strength or shield refill. The numerical values remain provisional.
 
-Castle heroes have a **Prayers** bookmark beside the spellbook’s school bookmarks. It lists all six prayers and the hero’s Faith, potency and duration; left-click an entry for details or right-click for a popup. This is a read-only reference: prayers cannot be selected as casts, paid for or targeted from the spellbook. They are granted through Orders.
+Castle heroes have a **Prayers** bookmark beside the spellbook’s school bookmarks. Its main page shows all six prayers and a single Faith value in the spellbook’s regular typography. Left-click an entry for its hero-adjusted strength and duration, or right-click for a popup. Prayers are granted automatically through Orders. Their matching icons appear on the recipient’s creature-information cards, labelled **Hero**. Dispel leaves these Order-granted effects in place.
 
 Let **P** denote potency Faith:
 
@@ -51,7 +51,7 @@ At Basic rank and Faith 200, prayer duration is three rounds, Divine Purpose gra
 **Ranks:** Friendly ordinary creatures gain **+1 / +2 / +3 Initiative**.
 This does not increase Luck or Lucky Strike damage. Older versions used different captured Skill and perk effects; older saves require their matching executable.
 
-The following mixed pool remains current in the 0.92.2 version.
+The following mixed pool remains current in the 0.92.3 version.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
@@ -80,7 +80,7 @@ Metamagic passively modifies ordinary hero spells across schools. It grants no a
 | Advanced | 45% | 45% | 45% |
 | Expert | 60% | 60% | 60% |
 
-**Arcane Overflow:** let D be the original single-target damaging hit after primary defenses, before excess damage is clamped, and H the primary recipient's remaining aggregate HP. Transfer **floor(max(D − H, 0) × rank percentage / 100)** to the nearest other living enemy, measuring distance from the original target. Each secondary retains normal magical defenses and immunity. Area, chain, mass and global spells do not qualify. Overflow carries damage only: no pin, debuff, destroyed-remains property, additional cast, recursion or secondary unraveling attempt. Triggered damage and removal discharge cannot fuel it. For example, a 300-damage hit against 100 HP gives 120 spill at Expert, before secondary defenses.
+**Arcane Overflow:** let D be the original single-target damaging hit after primary defenses, before excess damage is clamped, and H the primary recipient's remaining aggregate HP. Transfer **floor(max(D − H, 0) × rank percentage / 100)** to the nearest other living enemy, measuring distance from the original target. Each secondary retains normal magical defenses and immunity. Area, chain, mass and global spells do not qualify. Overflow carries damage only: no pin, debuff, destroyed-remains property, additional cast, recursion or secondary unraveling attempt. Triggered damage and removal discharge cannot fuel it. For example, a 300-damage hit against 100 HP gives 120 spill at Expert, before secondary defenses. Ordinary battlefield targeting supports Overflow for Ice Bolt and other qualifying spells as well as Magic Arrow. A spell with a projectile sends its spill from the defeated primary stack to the secondary recipient; the impact follows the projectile’s arrival.
 
 **Friendly damage:** own area, chain and global spells deal **70% / 55% / 40%** of ordinary damage to friendly creatures before other applicable defenses. Enemy spells and ordinary attacks are unchanged. Spell Sculpting replaces partial protection with zero friendly spell damage, including owned spell-created hazards.
 
@@ -107,7 +107,7 @@ Choose **one Basic, one Advanced and one Expert perk**, separately and in order.
 
 Metamagic's **Arcane Ballistics** permits enchanted shooters to fire while engaged. Sorcery's **[Arcane Arsenal](Skills-Magic#sorcery-magic)** instead improves Focus Magic's ranged damage; these are separate perks.
 
-Halon's **Unraveler** adds **five percentage points to optional removal chance only**: 25% / 35% / 45%, when the relevant removal perk is owned. It does not improve the core percentages. Halon starts with Basic Metamagic and Warcasting, **Arcane Valor**, and a spellbook. His starting perk does not unlock either optional Metamagic removal effect. Retired Mana Recycling, Purging Formula, Hex Weaving, Matterbreaker, Magical Memory and Arcane Rupture are absent from the current pool. Numerical values remain prototype baselines; this page establishes no runtime, graphical or balance acceptance.
+Halon's **Unraveler** adds **five percentage points to optional removal chance only**: 25% / 35% / 45%, when the relevant removal perk is owned. It does not improve the core percentages. Fresh Halon starts with Basic Metamagic and Warcasting, **Unraveling Magic**, and **Dispel** in his spellbook. His starting perk enables Unraveler’s improved enemy-enchantment removal chance. Existing developed heroes keep their acquired Skills, perks and known spells. Retired Mana Recycling, Purging Formula, Hex Weaving, Matterbreaker, Magical Memory and Arcane Rupture are absent from the current pool. Numerical values remain prototype baselines; this page establishes no runtime, graphical or balance acceptance.
 
 ## Shroud of Nighon
 

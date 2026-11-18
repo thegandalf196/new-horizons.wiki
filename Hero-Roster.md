@@ -2,9 +2,9 @@
 
 [Wiki home](Home) · [Heroes and specialties](Heroes) · [Hero roster](Hero-Roster) · [Classes](Classes) · [Progression](Progression) · [Skills](Skills)
 
-These are the ordinary new-game development starts for **all 144 standard heroes with authored New Horizons starting profiles**. In 0.92.2, every fresh default begins with two distinct Basic Skills, including the faction Skill, **one authored Basic perk belonging to one of those Skills**, and a spellbook, with no initial perk prompt. The same rule applies to all 163 registered defaults, including campaign and special heroes outside this standard table. Map and campaign availability rules still apply.
+These are the ordinary new-game development starts for **all 144 standard heroes with authored New Horizons starting profiles**. In 0.92.3, every fresh default begins with two distinct Basic Skills, including the faction Skill, **one authored Basic perk belonging to one of those Skills**, and a spellbook, with no initial perk prompt. The same rule applies to all 163 registered defaults, including campaign and special heroes outside this standard table. Map and campaign availability rules still apply.
 
-Explicit scenario-authored advancement and valid progressed heroes can differ. Version 0.92.2 accepts supported format-1164 saves and preserves their captured starting policy; loading older supported heroes does not add the new default perk or spellbook. Earlier formats need their matching executable. This roster does not list starting armies, spellbooks/equipment, biographies or every specialty; see [Heroes and specialties](Heroes) for the currently documented individual effects. Campaign-only and special heroes are outside this standard roster.
+Explicit scenario-authored advancement and valid progressed heroes can differ. Version 0.92.3 accepts supported format-1164 saves and preserves their captured starting policy; loading older supported heroes does not add the new default perk or spellbook. Earlier formats need their matching executable. This roster does not list starting armies, spellbooks/equipment, biographies or every specialty; see [Heroes and specialties](Heroes) for the currently documented individual effects. Campaign-only and special heroes are outside this standard roster.
 
 Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Academy](Hero-Roster#academy) · [Inferno](Hero-Roster#inferno) · [Necropolis](Hero-Roster#necropolis) · [Dungeon](Hero-Roster#dungeon) · [Stronghold](Hero-Roster#stronghold) · [Fortress](Hero-Roster#fortress) · [Conflux](Hero-Roster#conflux).
 
@@ -65,7 +65,7 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 | **Fafner** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Spellward ([Warcasting](Skills-Magic#warcasting)) |
 | **Rissa** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Estates](Skills-Adventure#estates) | Supervisor ([Estates](Skills-Adventure#estates)) |
 | **Iona** | Battle Mage | Basic [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Scholar ([Learning](Skills-Adventure#learning)) |
-| **Halon** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Arcane Valor ([Warcasting](Skills-Magic#warcasting)) |
+| **Halon** | Battle Mage | Basic [Metamagic](Skills-Faction#metamagic); Basic [Warcasting](Skills-Magic#warcasting) | Unraveling Magic ([Metamagic](Skills-Faction#metamagic)) |
 | **Thane** | Wizard | Basic [Learning](Skills-Adventure#learning); Basic [Metamagic](Skills-Faction#metamagic) | Historian ([Learning](Skills-Adventure#learning)) |
 | **Astral** | Wizard | Basic [Spellcraft](Skills-Magic#spellcraft); Basic [Metamagic](Skills-Faction#metamagic) | Concentration ([Spellcraft](Skills-Magic#spellcraft)) |
 | **Serena** | Wizard | Basic [Wisdom](Skills-Magic#wisdom); Basic [Metamagic](Skills-Faction#metamagic) | Spell Familiarity ([Wisdom](Skills-Magic#wisdom)) |
@@ -204,4 +204,4 @@ Veyra and Orun retain the existing Pasis and Monere hero identities. See their
 | **Gelare** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Tax Collector ([Estates](Skills-Adventure#estates)) |
 | **Grindan** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Estates](Skills-Adventure#estates) | Tax Collector ([Estates](Skills-Adventure#estates)) |
 
-Class-base starting attributes and fixed growth are listed in [Classes](Classes). These starting profiles follow the 0.92.2 version. Later ranks and perks use separate advancement choices, as described in [Progression](Progression#skills-and-perk-tiers).
+Class-base starting attributes and fixed growth are listed in [Classes](Classes). These starting profiles follow the 0.92.3 version. Later ranks and perks use separate advancement choices, as described in [Progression](Progression#skills-and-perk-tiers).
