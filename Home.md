@@ -37,6 +37,7 @@ Revised [Estates](Skills-Adventure#estates) covers resource rewards, protected m
 | [Towns and adventure magic](Towns) | Mage Guild I–V, preferred schools, adventure spell prices and daily limits. |
 | [Skills and perks](Skills) | All 32 Skills, rank bonuses and all 320 perk alternatives. |
 | [Combat spells](Spells) | All 68 ordinary combat spells, with Mana costs, effects, formulas and targeting. |
+| [Graveyard of discarded ideas](Graveyard-of-Discarded-Ideas) | Skills, perks, spells and specialties that were removed or replaced, with the versions that had them and why they left. |
 
 ## Coverage
 
