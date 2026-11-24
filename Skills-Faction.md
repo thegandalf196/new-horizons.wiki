@@ -4,7 +4,7 @@
 
 Each faction shares its Skill between its two hero classes. Academy uses the original Tower faction slot.
 
-These are the faction Skill rules for **0.92.3**. Current games require save format 1164; earlier save formats need their matching executable.
+These are the faction Skill rules for **Stable 0.92.8**, which keeps the 0.92.3 rules. Beta 0.93.x revises Metamagic (Double Cast), Consecrated Arms (chosen prayers) and Sylvan Tactics (4.1); see the [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md). Current games require save format 1164; earlier save formats need their matching executable.
 
 ## Consecrated Arms
 

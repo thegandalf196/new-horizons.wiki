@@ -2,9 +2,9 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These are the current new-game specialties. The 32-entry revision introduced in 0.89 includes 25 mechanical changes, six reaffirmed effects and Erdamon's rename; the table below also retains Wystan and Dace. Version **0.92.3 uses save format 1164**. Supported existing saves retain their captured behavior; new starting defaults apply only to fresh heroes. Earlier formats need their matching release and are rejected without conversion or modification. Historical descriptions below are reference notes.
+These are the current new-game specialties. The 32-entry revision introduced in 0.89 includes 25 mechanical changes, six reaffirmed effects and Erdamon's rename; the table below also retains Wystan and Dace. Stable **0.92.8 uses save format 1164**. Supported existing saves retain their captured behavior; new starting defaults apply only to fresh heroes. Earlier formats need their matching release and are rejected without conversion or modification. Historical descriptions below are reference notes.
 
-These pages describe **0.92.3**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
+These pages describe **Stable 0.92.8**, which keeps the 0.92.3 specialties. [0.94.0 Beta 1](Home#stable-and-beta) revises the Rampart specialties described [below](#0940-beta-1-rampart-specialties). See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
 Fresh defaults, including campaign and special heroes, have **two Basic Skills, one authored Basic perk and a spellbook**, with no initial perk prompt. Valid progressed heroes retain earned choices and captured starting behavior. Fresh initialization never resets them. Starting Estates perks are listed in the roster; resource specialties remain independent.
 
@@ -32,6 +32,28 @@ For years, travelers crossing the borderlands followed a pale light that passed 
 ### Orun
 
 Orun spent ages beside a shattered elemental gateway, gathering Wisps scattered by its collapse. He taught them to hold formation and strike together rather than drift alone. When the Conflux called, he brought his silent host, determined that these wandering sparks would never again be left without a guardian.
+
+## 0.94.0 Beta 1: Rampart specialties
+
+**Beta only.** In 0.94.0 Beta 1 these Rampart specialties replace or extend the Stable ones. They apply to new games: heroes in games saved in 0.92.x, 0.93.0 or 0.93.1 keep their old specialties. Values are listed at hero level 1 and grow with each further level up to the maximum. Numbers are provisional balance.
+
+New Horizons ranks creatures as **Core**, **Elite** and **Champion**. A *step* is one rank: Core to Elite, or Elite to Champion. Creatures without a town rank count by level: 1–3 Core, 4–6 Elite, 7 and above Champion; war machines have no rank.
+
+| Hero | Specialty | 0.94.0 Beta 1 effect | Value by level |
+| --- | --- | --- | --- |
+| **Jenova** | **Patroness** | The first time each week she arrives in each of her player's towns, including the arrival that captures it, she collects that share of the town's current daily income, each resource rounded down. Her own Stewardship Gold is not shared. Staying in a town is not a new arrival, and hiring her in a tavern does not collect. A message shows what she collected. Replaces her daily Gold specialty. | 25%, +2.5% per level; 100% at level 31 |
+| **Mephala** | **Use the Ground** | Her side's stacks standing next to a blocking obstacle (including a Force Field), a standing wall section, an indestructible wall hex or a closed gate take less physical damage. It is checked at each blow, and is one more physical protection within the shared cap. Replaces her Armorer specialty. | 5%, +0.5% per level; max 15% |
+| **Kyrre** | **Elusive** | She can move onto tiles next to neutral creature guards without being attacked. Stepping onto a guard's own tile still starts the fight. Replaces her Logistics specialty. | Core guards from level 1, Elite from level 10, Champion from level 20 |
+| **Coronius** | **Giant-Slayer** | Every attack by stacks his side controls, including retaliation and magical creature attacks, deals more damage for each step the target's rank is above the attacker's. His Holy Wrath counts the target's steps above Core (Core 0, Elite 1, Champion 2). | +10% per step, +0.5% per level; max +20% per step |
+| **Uland** | **Living Remedy** | His Cure also gives each friendly stack it reaches Regeneration for 2 rounds. At the start of each of the stack's activations it heals the top creature's wounds; it never restores lost creatures. The amount is a share of the stack's full Health when it was cured. A new Cure replaces it, and Dispel does not remove it. | 2% of full Health per round, +0.25% per level; max 7% |
+| **Gem** | **Sorceress of Enroth** | Her first spell each combat costs no Mana when its spell level is at most 1 + her level ÷ 5 (rounded down). A higher-level first spell costs Mana normally and uses up the chance. It combines with Arcane Focus. Replaces Restorative Sorceress. | Level 1 spells from level 1, level 2 from level 5, up to level 5 spells from level 20 |
+| **Alagar** | **Brittle** | Enemy stacks that his Ice Bolt or Frost Ring damages lose their Defend stance. Until their next activation they cannot Defend and take more physical damage. A stack that skips its turn (Frozen, Blind, Paralyzed) stays Brittle until it actually acts. A new hit refreshes the effect rather than adding a second one. | 5%, +0.5% per level; max 15% |
+| **Melodia** | **Against the Odds** | When a combat starts and the enemy army's total creature value is higher than hers, each of her stacks gains Luck for that combat. Stacks summoned later do not gain it. | +1 Luck; +2 from level 10, +3 from level 20 |
+| **Aeris** | **Perfect Mount** | Pegasi and Silver Pegasi take less damage from spells and magical creature attacks; at 100% they are immune. Below that, the ordinary 95% magical-protection cap applies. Non-damaging magical effects still work. | 43%, +3% per level; immune from level 20 |
+| **Ryland** | **Treantmoot** | The Stable aura is unchanged, and Dendroid Guards and Dendroid Soldiers also take less physical damage. | 10%, +1% per level; max 30% |
+| **Ivor** | **Forest Ambush** | Concealment and the +5 Luck are unchanged. The first delayed shot from hiding also deals more damage. | +2% per level; max +100% |
+
+The new specialties of Jenova, Mephala, Kyrre, Coronius, Uland, Gem, Alagar and Melodia replace their former ones; Aeris, Ryland and Ivor keep their Stable rule with the changes shown. Clancy, Ufretin, Thorgrim, Elleshar and Malcom keep their Stable specialties. In 0.94.0 Beta 1, fresh **Aeris** starts with Fleetfoot and fresh **Clancy** with Hunting Pack (both [Sylvan Tactics](Skills-Faction#sylvan-tactics)), so no two Rampart heroes share the same starting Skills and perk. The computer opponent uses all of these specialties.
 
 ## Creature specialties
 

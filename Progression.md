@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These pages describe **0.92.3**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
+These pages describe **Stable 0.92.8**, which keeps the 0.92.3 rules. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
 Version 0.92.3 writes format **1164**, which is also its minimum supported format. Supported existing saves retain their captured behavior and earned development, including a 0.92.1 hero’s zero-perk start; loading does not add the new starting perk or spellbook. Earlier formats are rejected before payload interpretation without conversion, deletion or rewriting. Fresh defaults never reset progressed heroes.
 

@@ -42,7 +42,7 @@
 
 ## Estates
 
-These pages describe **0.92.3**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
+These pages describe **Stable 0.92.8**, which keeps the 0.92.3 rules. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
 **Availability:** All heroes.
 

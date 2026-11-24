@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-The twelve ordinary Sorcery spells below describe **0.92.3**. Numerical values remain provisional. Counterspell, Spell Lock, Time Stop and Focus Magic marks are retired. Current saves require format 1164; earlier save formats need their matching executable.
+The twelve ordinary Sorcery spells below describe **Stable 0.92.8**, which keeps the 0.92.3 rules. Numerical values remain provisional. Counterspell, Spell Lock, Time Stop and Focus Magic marks are retired. Current saves require format 1164; earlier save formats need their matching executable.
 
 | Spell | Level; Mana | What it does |
 | --- | --- | --- |

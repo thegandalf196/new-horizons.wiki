@@ -4,9 +4,30 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
-These pages describe **0.92.3**, using save format **1164**. Existing supported saves retain their captured rules; the revised starting profiles apply to fresh heroes. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, installation instructions and validation limits.
+## Stable and Beta
 
-Version 0.92.3 corrects [Arcane Overflow](Skills-Faction#metamagic) for ordinary spell targeting, updates [Halon’s starting perk and spell](Hero-Roster#academy), and improves [town administration](Towns#estates-and-town-economy), creature status icons and the Prayers catalogue. It retains [four fixed level-up offers with one advancement](Progression#skills-and-perk-tiers), revised [Estates](Skills-Adventure#estates), and the mixed [Sylvan Tactics perk pool](Skills-Faction#sylvan-tactics). Fresh default heroes have [two Basic Skills, one authored Basic perk and a spellbook](Hero-Roster); [daily Movement growth](Progression#daily-movement-growth) remains. Windows `Setup.exe` remains available for choosing the original Heroes III assets.
+New Horizons has two release tracks. Choose one as the launcher's **Version track**.
+
+| Track | Current version | What it is |
+| --- | --- | --- |
+| **Stable** | **0.92.8** | The ordinary release. These pages describe it unless a section is marked **Beta**. Save format **1164**. |
+| **Beta** | **0.94.0 Beta 1** (`0.94.0-beta.1`) | A GitHub prerelease with the newest experiments. It installs beside Stable and keeps its own saves and settings. It reads Stable saves; a Stable release may not read saves made by a beta. |
+
+The Beta line so far; from 0.93.1 each beta revises one faction's hero specialties:
+
+- **0.93.0** added Metamagic's Double Cast, Consecrated Arms prayers chosen when the Order is issued, and Sylvan Tactics 4.1.
+- **0.93.1** gave Castle's heroes their revised specialties and starts.
+- **0.94.0 Beta 1** gives [Rampart's heroes their revised specialties](Heroes#0940-beta-1-rampart-specialties), with new starting perks for Aeris and Clancy, and [animates Academy's town screen](Towns#academy-town-screen-beta).
+
+The [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md#0940-beta1) lists every Beta change. Only the Rampart specialties are described in these pages so far. See [releases](https://github.com/thegandalf196/new-horizons/releases) for packages and installation instructions.
+
+Betas are numbered like **0.94.0 Beta 1** (version `0.94.0-beta.1`, tag `v0.94.0-beta.1`); the next betas are Beta 2, Beta 3 and so on. Launchers in 0.93.1 and earlier packages cannot read these numbers, so they do not offer 0.94.0 Beta 1: [download it](https://github.com/thegandalf196/new-horizons/releases) once, and its launcher finds the next betas as usual. The 0.93.0 and 0.93.1 betas used the old numbering, and their launcher still says **Stable**. A 0.94.0 Beta 1 download opens on **Beta**. The first time a Beta start creates the Beta saves folder, it copies your saves into it; your Stable saves are not moved or changed.
+
+## Stable 0.92.8
+
+Stable 0.92.8 keeps the 0.92.3 rules. Versions 0.92.4 to 0.92.8 added faster Quick Combat, interface and launcher improvements (including the Version track) and fixes. Vidomina pays the normal Wight-to-Wraith upgrade price for each Wraith she converts into a Ghost.
+
+Version 0.92.3 corrected [Arcane Overflow](Skills-Faction#metamagic) for ordinary spell targeting, updated [Halon’s starting perk and spell](Hero-Roster#academy), and improved [town administration](Towns#estates-and-town-economy), creature status icons and the Prayers catalogue. Stable retains [four fixed level-up offers with one advancement](Progression#skills-and-perk-tiers), revised [Estates](Skills-Adventure#estates), and the mixed [Sylvan Tactics perk pool](Skills-Faction#sylvan-tactics). Fresh default heroes have [two Basic Skills, one authored Basic perk and a spellbook](Hero-Roster); [daily Movement growth](Progression#daily-movement-growth) remains. Windows `Setup.exe` remains available for choosing the original Heroes III assets.
 
 Current rules include [Leadership efficiency and unrestricted slots](Progression#leadership-and-unrestricted-army-slots), [Authority, Warfare and Discipline](Skills-Martial), the [32-entry hero-specialty revision](Heroes#creature-specialties), [Magic Arrow Overcharge](Spells-Sorcery#magic-arrow-overcharge), and [Conflux Elemental Attunement](Skills-Faction#elemental-attunement). Neutral size defaults to 100% of ordinary map-generated counts, with no Leadership calibration; independent recruitment growth remains 50%.
 
@@ -64,7 +85,9 @@ Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), offering [
 
 ## Save compatibility
 
-Version **0.92.3** writes save format **1164** and accepts supported saves in that format. Existing saves retain their captured starting policy and earned development: loading a 0.92.1 hero does not add the new starting perk or spellbook, reset choices or change its captured rules. Fresh heroes in new games use the 0.92.3 defaults.
+Stable **0.92.8** writes save format **1164** and accepts supported saves in that format. Existing saves retain their captured starting policy and earned development: loading a 0.92.1 hero does not add the new starting perk or spellbook, reset choices or change its captured rules. Fresh heroes in new games use the current defaults.
+
+**0.94.0 Beta 1** writes format **1166** and loads 1164, 1165 and 1166 saves with their captured rules. Games saved in 0.92.x, 0.93.0 and 0.93.1 keep their original rules, so Rampart heroes in those games keep their old specialties; the revised specialties apply to new games. Keep Beta saves in the Beta track: Stable 0.92.8 does not read format 1165 or 1166.
 
 Formats earlier than 1164 are rejected before interpreting their payloads. Rejected files are not converted, deleted or rewritten. Keep backups and the matching older version for those campaigns. The initial 0.92.0 package was withdrawn.
 

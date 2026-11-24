@@ -20,6 +20,10 @@ Every town can build Mage Guild I–V, including Castle, Stronghold and Fortress
 | Fortress | Nature, Shadow |
 | Conflux | Havoc, Nature |
 
+## Academy town screen (Beta)
+
+**0.94.0 Beta 1** animates six Academy town structures: the Blacksmith's drawbridge door, windmill sails, smoke and window glow; the Workshop's turning wheel at both levels; the Grail's swaying airship; and the Golem Factory's cogwheel, chain, gears and steam, with pumps on the upgraded factory. Their hover outlines and click areas follow the moving parts. Buildings, prices and requirements are unchanged.
+
 ## Castle: Core Barracks and Elite Griffin Tower
 
 Castle's construction row places the **Barracks** before the **Griffin Tower**, with each upgraded dwelling paired with its base. Swordsmen and Crusaders are Core; Griffins and Royal Griffins are Elite. The Castle preview opened by right-clicking the town selection also lists Swordsmen before Griffins. Building identities, town-screen artwork, recruited creature lines and Griffin Bastion growth bindings are unchanged.
@@ -37,7 +41,7 @@ The Monastery retains its Mage Guild I, Barracks and Blacksmith requirements. Th
 
 ## Estates and town economy
 
-These pages describe **0.92.3**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
+These pages describe **Stable 0.92.8**, which keeps the 0.92.3 rules. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
 A hero with [Stewardship](Skills-Adventure#estates) can be appointed remotely through town administration to one owned town for **+1,000 Gold per day**, through normal production. Each town has at most one steward and each hero administers at most one town. The hero may continue adventuring. Click the town’s Gold-income display and choose **Town Administration**, or press **S** while the town screen is open, to appoint, replace, reassign or dismiss a steward. The same income menu also opens the Marketplace. These controls replace the separate Steward button in the Town Hall. The displayed daily Gold updates immediately after an accepted appointment change. Gold is collected at the ordinary daily production step. Capture, hero loss or loss of qualification ends the assignment.
 

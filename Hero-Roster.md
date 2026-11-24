@@ -54,6 +54,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 | **Alagar** | Druid | Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Cryomancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Aeris** | Druid | Basic [Logistics](Skills-Adventure#logistics); Basic [Sylvan Tactics](Skills-Faction#sylvan-tactics) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
 
+**0.94.0 Beta 1:** fresh Aeris starts with Fleetfoot and fresh Clancy with Hunting Pack, both [Sylvan Tactics](Skills-Faction#sylvan-tactics) perks, instead of Pathfinding. Their starting Skills are unchanged. See the [Beta Rampart specialties](Heroes#0940-beta-1-rampart-specialties).
+
 ## Academy
 
 | Hero | Class | Starting Skills | Starting perks |
