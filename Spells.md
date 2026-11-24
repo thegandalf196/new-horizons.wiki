@@ -27,7 +27,7 @@ Every fresh default hero starts with a spellbook in 0.92.3. It contains only the
 
 Castle heroes also have a **Prayers** bookmark. Its six [Consecrated Arms](Skills-Faction#consecrated-arms) entries explain the prayers that Orders grant. Opening an entry shows details; it never casts a prayer, chooses a recipient or spends Mana or a Hero Action. On the Beta you choose the prayer and its stack when you issue the Order, in a separate window. Prayers are not an additional magic school or part of the 68-spell roster.
 
-An ordinary spell costs the hero's shared Spell-or-Order action. Current Metamagic is passive and grants no extra casting opportunity. The [combat glossary](Combat#terms-used-in-this-wiki) explains aggregate HP and casualty restoration.
+An ordinary spell costs the hero's shared Spell-or-Order action. Stable Metamagic is passive and grants no extra casting opportunity. On the Beta, Metamagic.s [Double Cast](Skills-Faction#metamagic-double-cast-beta) lets an Academy hero cast a second, different spell straight after the first, a few times per combat. The [combat glossary](Combat#terms-used-in-this-wiki) explains aggregate HP and casualty restoration.
 
 ## Replaced or retired spells
 

@@ -79,6 +79,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 | **Cyra** | Wizard | Basic [Metamagic](Skills-Faction#metamagic); Basic [Sorcery Magic](Skills-Magic#sorcery-magic) | Overcharger ([Sorcery Magic](Skills-Magic#sorcery-magic)) |
 | **Aine** | Wizard | Basic [Estates](Skills-Adventure#estates); Basic [Metamagic](Skills-Faction#metamagic) | Merchant Prince ([Estates](Skills-Adventure#estates)) |
 
+**Beta (0.93.0 and later):** fresh Halon starts with Formula Reserve, a [Double Cast](Skills-Faction#metamagic-double-cast-beta) perk, instead of Unraveling Magic. The other Academy starts are unchanged.
+
 ## Inferno
 
 | Hero | Class | Starting Skills | Starting perks |

@@ -106,7 +106,7 @@ Witch Huts, Universities, Scholars, scripted rewards and other legitimate extern
 
 All **163 registered default heroes**, including campaign and special defaults, start fresh with **two distinct Basic Skills, including their faction Skill, one authored Basic perk belonging to one of those Skills, and a spellbook**. There is no initial perk prompt. The other Skill’s Basic perk remains a later advancement choice. The spellbook grants access to known spells, not unknown spells.
 
-Astral starts with Basic Spellcraft and Metamagic plus **Concentration**; Seth with Basic Learning and Necromancy plus **Grave Knowledge**; Halon with Basic Metamagic and Warcasting plus **Unraveling Magic**; Solmyr with Basic Metamagic and Havoc Magic plus **Stormcaller**. Explicit scenario-authored development can differ. Fresh defaults never reset valid saved development, overwrite earned choices or backfill a starting perk into an existing save. See the [standard hero roster](Hero-Roster) for all 144 standard profiles.
+Astral starts with Basic Spellcraft and Metamagic plus **Concentration**; Seth with Basic Learning and Necromancy plus **Grave Knowledge**; Halon with Basic Metamagic and Warcasting plus **Unraveling Magic** (on the Beta, **Formula Reserve**); Solmyr with Basic Metamagic and Havoc Magic plus **Stormcaller**. Explicit scenario-authored development can differ. Fresh defaults never reset valid saved development, overwrite earned choices or backfill a starting perk into an existing save. See the [standard hero roster](Hero-Roster) for all 144 standard profiles.
 
 AI resolves the same legal advancement choices automatically. Historical progression policies describe older versions; they do not imply that the current executable accepts older save formats.
 

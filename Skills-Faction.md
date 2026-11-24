@@ -4,7 +4,7 @@
 
 Each faction shares its Skill between its two hero classes. Academy uses the original Tower faction slot.
 
-These are the faction Skill rules for **Stable 0.92.8**, which keeps the 0.92.3 rules. Sections marked **(Beta)** describe the Beta track: from 0.93.0 it gives Consecrated Arms [Chosen Prayers](#consecrated-arms-4-chosen-prayers-beta), Metamagic Double Cast and Sylvan Tactics 4.1, and 0.94.0 Beta 2 turns Sylvan Tactics into [Ambush](#sylvan-tactics-5-ambush-beta); see the [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md). Current games require save format 1164; earlier save formats need their matching executable.
+These are the faction Skill rules for **Stable 0.92.8**, which keeps the 0.92.3 rules. Sections marked **(Beta)** describe the Beta track: from 0.93.0 it gives Consecrated Arms [Chosen Prayers](#consecrated-arms-4-chosen-prayers-beta), Metamagic [Double Cast](#metamagic-double-cast-beta) and Sylvan Tactics 4.1, and 0.94.0 Beta 2 turns Sylvan Tactics into [Ambush](#sylvan-tactics-5-ambush-beta); see the [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md). Current games require save format 1164; earlier save formats need their matching executable.
 
 ## Consecrated Arms
 
@@ -87,7 +87,7 @@ None of these perks grants an additional action. Disruptive Strike refreshes rat
 
 ### Sylvan Tactics 5: Ambush (Beta)
 
-**0.94.0 Beta 2** turns Sylvan Tactics into Ambush for new games; games already started keep their Sylvan Tactics.
+**0.94.0 Beta 2** turns Sylvan Tactics into Ambush for new games; games already started keep their Sylvan Tactics. Games started in 0.93.0 to 0.94.0 Beta 1 keep **Sylvan Tactics 4.1**, which revised three perks of the pool above: Hunting Pack gives +15% damage against stacks that have not acted this round, Dappled Cover gives 20% ranged protection after moving at least 3 hexes, and Quick Redeployment gives +2 Initiative after a retaliation.
 
 - A friendly stack that **Waits** hides in ambush when a hiding place is free: one per round at Basic, two at Advanced, three at Expert. Ranged attacks, Overwatch and hostile single-target spells cannot pick a hidden stack. Melee can still attack it, and area spells still hit it.
 - A stack cannot hide two rounds in a row, or after it was attacked or damaged that round. Hiding ends when the stack acts, attacks, is attacked, damaged or moved, and at the end of the round.
@@ -101,6 +101,8 @@ None of these perks grants an additional action. Disruptive Strike refreshes rat
 ## Metamagic
 
 **Availability:** Academy (Tower) Wizards and Battle Mages only; Stronghold's separate Battle Mage class does not qualify.
+
+**Stable 0.92.8** uses the passive Metamagic described here. The Beta replaces it with [Double Cast](#metamagic-double-cast-beta).
 
 Metamagic passively modifies ordinary hero spells across schools. It grants no additional Hero Action, discretionary cast or manual secondary target. Unraveling and reconstitution now require their respective **Basic perks**; they are no longer core effects.
 
@@ -138,6 +140,32 @@ Choose **one Basic, one Advanced and one Expert perk**, separately and in order.
 Metamagic's **Arcane Ballistics** permits enchanted shooters to fire while engaged. Sorcery's **[Arcane Arsenal](Skills-Magic#sorcery-magic)** instead improves Focus Magic's ranged damage; these are separate perks.
 
 Halon's **Unraveler** adds **five percentage points to optional removal chance only**: 25% / 35% / 45%, when the relevant removal perk is owned. It does not improve the core percentages. Fresh Halon starts with Basic Metamagic and Warcasting, **Unraveling Magic**, and **Dispel** in his spellbook. His starting perk enables Unraveler’s improved enemy-enchantment removal chance. Existing developed heroes keep their acquired Skills, perks and known spells. Retired Mana Recycling, Purging Formula, Hex Weaving, Matterbreaker, Magical Memory and Arcane Rupture are absent from the current pool. Numerical values remain prototype baselines; this page establishes no runtime, graphical or balance acceptance.
+
+### Metamagic: Double Cast (Beta)
+
+**0.93.0 and later Betas** replace the passive Metamagic above with **Double Cast** for new games; games saved in 0.92.x keep it.
+
+- **Double cast.** After the hero casts a spell with the Hero Action, the hero may immediately cast one more combat spell at its normal Mana cost. The follow-up must be a **different** spell, uses ordinary targeting and legality, cannot issue an Order and cannot start another double cast.
+- **Uses per combat:** **1 / 2 / 3** at Basic / Advanced / Expert. A use is spent only when the follow-up spell resolves. Any other action, the next creature's turn or the end of the round forfeits the offer at no cost.
+- The spellbook and quick-spell panel show when a follow-up is ready and how many uses remain; the hero status shows the remaining follow-up casts.
+- Computer opponents use double casts.
+
+Choose **one Basic, one Advanced and one Expert perk**, separately and in order. All ten are new and replace the passive perks above.
+
+| Tier | Perk | Effect |
+| --- | --- | --- |
+| Basic | **Arcane Ward** | After each double cast, every friendly stack gains a shield absorbing Spell Power × 5 damage until this hero's next round. A later double cast refreshes the shield instead of adding to it. |
+| Basic | **Mana Siphon** | Each double cast drains 4 Mana from the enemy hero to this hero, limited to the Mana the enemy hero has. |
+| Basic | **Deep Reserves** | +1 Metamagic use per combat. |
+| Basic | **Formula Reserve** | Restore 3 Mana after each double cast, never above maximum Mana. |
+| Advanced | **Arcane Cycle** | At the start of every third round, regain one spent Metamagic use, never above the combat maximum. |
+| Advanced | **Afterglow** | Spells cast as part of a double cast last one additional round. Only spells with a duration are affected. |
+| Advanced | **Crescendo** | Each spent Metamagic use grants +5 Spell Power for the rest of the combat. |
+| Advanced | **Cleansing Weave** | Each double cast removes one negative magical effect from every friendly stack. |
+| Expert | **Grand Weaving** | +2 Metamagic uses per combat. |
+| Expert | **Spellstorm** | After the third double cast in a combat, this hero's spells cost 25% less Mana for the rest of that combat. Ordinary Mana rounding applies. |
+
+On the Beta, Halon's specialty is **Spellweaver**: one more Metamagic use per combat (2 / 3 / 4). Fresh Halon starts with Basic Metamagic, Basic Warcasting, **Formula Reserve** and Dispel. Numbers are provisional.
 
 ## Shroud of Nighon
 

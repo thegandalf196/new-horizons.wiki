@@ -193,6 +193,6 @@ Recipients are captured after the spell's effects, including friendly creatures 
 
 Battle Focus adds 15 percentage points to retaliation damage while active. Enchanted Weapons ignores a percentage of Defense; Arcane Supremacy instead ignores a percentage of applicable damage reduction during inspired attacks, not hero spells. Arcane Reprisal reflects 10% of incoming attack damage **remaining after temporary shields** as mitigated magical damage. A fully absorbed hit reflects nothing; a lethal hit may still qualify. Reflection cannot recurse or grant another attack. Spellshock weakens the attacks and retaliations of enemies actually damaged by the hero's spell, not their abilities or damage over time.
 
-Fresh Halon starts with Basic Warcasting and Basic Metamagic, the authored **Unraveling Magic** Basic perk, and **Dispel** in his spellbook. His specialty is [Unraveler](Skills-Faction#metamagic). Every fresh default hero receives one authored Basic perk; additional perks follow the normal advancement rules.
+Fresh Halon starts with Basic Warcasting and Basic Metamagic, the authored **Unraveling Magic** Basic perk, and **Dispel** in his spellbook. His specialty is [Unraveler](Skills-Faction#metamagic). On the Beta he starts with Formula Reserve instead and his specialty is Spellweaver; see [Double Cast](Skills-Faction#metamagic-double-cast-beta). Every fresh default hero receives one authored Basic perk; additional perks follow the normal advancement rules.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)

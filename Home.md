@@ -15,12 +15,12 @@ New Horizons has two release tracks. Choose one as the launcher's **Version trac
 
 The Beta line so far; from 0.93.1 each beta revises one faction's hero specialties:
 
-- **0.93.0** added Metamagic’s Double Cast, [Consecrated Arms prayers chosen when the Order is issued](Skills-Faction#consecrated-arms-4-chosen-prayers-beta), and Sylvan Tactics 4.1.
-- **0.93.1** gave Castle's heroes their revised specialties and starts.
+- **0.93.0** added Metamagic’s [Double Cast](Skills-Faction#metamagic-double-cast-beta), [Consecrated Arms prayers chosen when the Order is issued](Skills-Faction#consecrated-arms-4-chosen-prayers-beta), and Sylvan Tactics 4.1.
+- **0.93.1** gave [Castle’s heroes their revised specialties and starts](Heroes#0931-beta-castle-specialties).
 - **0.94.0 Beta 1** gives [Rampart's heroes their revised specialties](Heroes#0940-beta-1-rampart-specialties), with new starting perks for Aeris and Clancy, and [animates Academy's town screen](Towns#academy-town-screen-beta).
 - **0.94.0 Beta 2** turns [Sylvan Tactics into Ambush](Skills-Faction#sylvan-tactics-5-ambush-beta), reworks the skill odds and perk windows, adds school emblems to Mage Guild scrolls and names a spell's element in its help.
 
-The [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md#0940-beta2) lists every Beta change. Of the Beta changes, these pages describe Chosen Prayers, the Rampart specialties, the Academy town animations and Ambush so far. See [releases](https://github.com/thegandalf196/new-horizons/releases) for packages and installation instructions.
+The [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md#0940-beta2) lists every Beta change. Of the Beta changes, these pages describe Double Cast, Chosen Prayers, the Castle and Rampart specialties, the Academy town animations and Ambush so far. See [releases](https://github.com/thegandalf196/new-horizons/releases) for packages and installation instructions.
 
 Betas are numbered like **0.94.0 Beta 1** (version `0.94.0-beta.1`, tag `v0.94.0-beta.1`); the next betas are Beta 2, Beta 3 and so on. Launchers in 0.93.1 and earlier packages cannot read these numbers, so they do not offer 0.94.0 Beta 1: [download it](https://github.com/thegandalf196/new-horizons/releases) once, and its launcher finds the next betas as usual. The 0.93.0 and 0.93.1 betas used the old numbering, and their launcher still says **Stable**. A 0.94.0 Beta 1 launcher offers 0.94.0 Beta 2 on the Beta track. A 0.94.0 Beta download opens on **Beta**. The first time a Beta start creates the Beta saves folder, it copies your saves into it; your Stable saves are not moved or changed.
 
