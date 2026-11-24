@@ -20,6 +20,8 @@ Every town can build Mage Guild I–V, including Castle, Stronghold and Fortress
 | Fortress | Nature, Shadow |
 | Conflux | Havoc, Nature |
 
+**0.94.0 Beta 2:** Mage Guild scrolls show a small school emblem under each spell; a spell of two schools shows both.
+
 ## Academy town screen (Beta)
 
 **0.94.0 Beta 1** animates six Academy town structures: the Blacksmith's drawbridge door, windmill sails, smoke and window glow; the Workshop's turning wheel at both levels; the Grail's swaying airship; and the Golem Factory's cogwheel, chain, gears and steam, with pumps on the upgraded factory. Their hover outlines and click areas follow the moving parts. Buildings, prices and requirements are unchanged.
