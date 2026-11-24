@@ -31,6 +31,8 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 | **Loynis** | Cleric | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Light Magic](Skills-Magic#light-magic) | Healer ([Light Magic](Skills-Magic#light-magic)) |
 | **Caitlin** | Cleric | Basic [Wisdom](Skills-Magic#wisdom); Basic [Consecrated Arms](Skills-Faction#consecrated-arms) | Joyful Devotion ([Consecrated Arms](Skills-Faction#consecrated-arms)) |
 
+**0.93.1 Beta:** fresh Cuthbert starts with Basic Consecrated Arms, Basic [Light Magic](Skills-Magic#light-magic) and Basic [Shadow Magic](Skills-Magic#shadow-magic) and no starting perk, an exception to the two-Skill, one-perk rule. Fresh Loynis starts with Sanctuary instead of The Chosen. The other Castle starts are unchanged. See the [Beta Castle specialties](Heroes#0931-beta-castle-specialties).
+
 ## Rampart
 
 Each fresh hero below starts with the one authored Basic perk shown. Other legal perks remain later advancement choices.
