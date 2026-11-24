@@ -4,11 +4,13 @@
 
 Each faction shares its Skill between its two hero classes. Academy uses the original Tower faction slot.
 
-These are the faction Skill rules for **Stable 0.92.8**, which keeps the 0.92.3 rules. Beta 0.93.x revises Metamagic (Double Cast), Consecrated Arms (chosen prayers) and Sylvan Tactics (4.1), and 0.94.0 Beta 2 turns Sylvan Tactics into [Ambush](#sylvan-tactics-5-ambush-beta); see the [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md). Current games require save format 1164; earlier save formats need their matching executable.
+These are the faction Skill rules for **Stable 0.92.8**, which keeps the 0.92.3 rules. Sections marked **(Beta)** describe the Beta track: from 0.93.0 it gives Consecrated Arms [Chosen Prayers](#consecrated-arms-4-chosen-prayers-beta), Metamagic Double Cast and Sylvan Tactics 4.1, and 0.94.0 Beta 2 turns Sylvan Tactics into [Ambush](#sylvan-tactics-5-ambush-beta); see the [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md). Current games require save format 1164; earlier save formats need their matching executable.
 
 ## Consecrated Arms
 
 **Availability:** Castle heroes only. This replaces Divine Mandate.
+
+**Stable 0.92.8** uses the random prayers described here. The Beta lets you [choose the prayer and its stack](#consecrated-arms-4-chosen-prayers-beta) instead; Faith, the six prayers and the ten perks are shared by both.
 
 Each committed Order grants **one uniformly random prayer** to its recipients, without an extra Hero Action, Mana payment or targeting step. All six prayers are equally likely, even when the selected prayer is unhelpful. Rejected or canceled Orders grant nothing. This Skill casts no Light spell, consults no known-spell list, has no invocation-charge pool and adds no attribute-derived Order bonus. The grant is automatic on the Order’s actual eligible recipients. The battle log names the granted prayer and recipients; the recipient effect animation and sound do not create an extra cast.
 
@@ -43,6 +45,21 @@ Choose **one Basic, one Advanced and one Expert perk**, separately and in order.
 | Expert | **Living Liturgy** | Each Order also refreshes all existing Consecrated Arms prayers on its recipients to their full current duration. Preserve existing Redemption shield without refill. Other schools' spells and the Order itself are not refreshed; refresh does not replay cast procs. |
 
 At Basic rank and Faith 200, prayer duration is three rounds, Divine Purpose grants +2 to each attribute, Dauntless Assault reduces retaliation damage by 40%, Steadfast Soul adds 20 percentage points of resistance, Redemption converts 30%, Unbroken Vow permits at most 60% casualties and Judgment adds 15% magical damage. These are prototype values, without balance-playtest acceptance.
+
+### Consecrated Arms 4: Chosen Prayers (Beta)
+
+**0.93.0 and later Betas:** an Order grants **one prayer you choose to one stack you choose**, instead of a random prayer to every recipient. This applies to new games; games saved in 0.92.x keep random prayers.
+
+- **Choosing.** After you pick an Order (and its target, if it has one), a **Consecrated Arms** window opens. Choose one of the six prayers, then the stack that receives it, and press **Confirm** to issue the Order. **Cancel** returns to the battle without issuing the Order or spending the Hero Action. When only one stack can receive the prayer, it is selected for you.
+- **Who can receive it.** The stack must be one of the Order's own recipients: any stack an army-wide Order such as Charge! or Hold the Line! covers, the target of Second Wind!, or one of the shooters Focus Fire! covers. It must be a living creature stack you control; war machines and turrets cannot hold prayers. An Order with no such recipient is issued without a prayer.
+- **One stack only.** Exactly one stack receives the prayer, however many stacks the Order itself affects.
+- **Unchanged:** Faith, potency Faith by rank (+0 / +50 / +100), duration, refreshing a repeated prayer and the six prayer formulas above.
+- **Antiphonal Prayer** (Expert): choose **two different prayers**; both go to the chosen stack.
+- **Living Liturgy** (Expert): the Order still refreshes the existing prayers on **all** of its recipients, not only on the chosen stack, so prayers built up on several stacks over several rounds can be kept going.
+- The other eight perks work as described above.
+- The window shows the hero's Faith, potency Faith and how long a new prayer lasts. Right-click a prayer for its current effect. Each stack in the recipient list shows its position and how many prayers it already holds. The battle log names the granted prayer, its potency Faith, its duration and the stack.
+- Two Castle specialties grant further chosen prayers: [Loynis's Sermon and Adela's Benediction of Arms](Heroes#0931-beta-castle-specialties).
+- Computer opponents choose prayers and recipients too.
 
 ## Sylvan Tactics
 
