@@ -4,7 +4,7 @@
 
 Each faction shares its Skill between its two hero classes. Academy uses the original Tower faction slot.
 
-These are the faction Skill rules for **Stable 0.92.8**, which keeps the 0.92.3 rules. Beta 0.93.x revises Metamagic (Double Cast), Consecrated Arms (chosen prayers) and Sylvan Tactics (4.1); see the [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md). Current games require save format 1164; earlier save formats need their matching executable.
+These are the faction Skill rules for **Stable 0.92.8**, which keeps the 0.92.3 rules. Beta 0.93.x revises Metamagic (Double Cast), Consecrated Arms (chosen prayers) and Sylvan Tactics (4.1), and 0.94.0 Beta 2 turns Sylvan Tactics into [Ambush](#sylvan-tactics-5-ambush-beta); see the [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md). Current games require save format 1164; earlier save formats need their matching executable.
 
 ## Consecrated Arms
 
@@ -67,6 +67,19 @@ The following mixed pool remains current in the 0.92.3 version.
 | Expert | **Ancient Accord** | Your beneficial hero spells bypass friendly Rampart creatures' innate spell-level immunity. Artifact and blanket immunities remain effective. |
 
 None of these perks grants an additional action. Disruptive Strike refreshes rather than stacks and ends at the target's next activation.
+
+### Sylvan Tactics 5: Ambush (Beta)
+
+**0.94.0 Beta 2** turns Sylvan Tactics into Ambush for new games; games already started keep their Sylvan Tactics.
+
+- A friendly stack that **Waits** hides in ambush when a hiding place is free: one per round at Basic, two at Advanced, three at Expert. Ranged attacks, Overwatch and hostile single-target spells cannot pick a hidden stack. Melee can still attack it, and area spells still hit it.
+- A stack cannot hide two rounds in a row, or after it was attacked or damaged that round. Hiding ends when the stack acts, attacks, is attacked, damaged or moved, and at the end of the round.
+- When the hidden stack acts, its first attack is an **Ambush strike** if the target walked closer to it this round.
+- **Patient Hunter** gives +15% after Waiting and +30% on an Ambush strike. **Hunting Pack** gives Rampart creatures +15% against an enemy hit by an Ambush strike, this round and the next. **Dappled Cover** cuts ranged damage by 25% for a Waiting stack that did not hide.
+- New perks: **Forest Cover** (one more hiding place, beside an obstacle or wall), **Startle** (the victim of an Ambush strike retaliates at half damage) and **Apex Predator** (+25% on Ambush strikes). They replace Quick Redeployment, Kindred Flame and Ancient Accord.
+- Ivor's Elves keep Forest Ambush and use no hiding place; they can make an Ambush strike every other round.
+- The Wait button shows an ambush version when Waiting would hide the stack, and says how many hiding places are left. The creature window shows Concealed and Ambush strike ready. A hidden stack looks faded under a green veil.
+- Computer opponents use Ambush, and never shoot or cast single-target spells at a hidden stack.
 
 ## Metamagic
 

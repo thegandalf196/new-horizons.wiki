@@ -11,17 +11,18 @@ New Horizons has two release tracks. Choose one as the launcher's **Version trac
 | Track | Current version | What it is |
 | --- | --- | --- |
 | **Stable** | **0.92.8** | The ordinary release. These pages describe it unless a section is marked **Beta**. Save format **1164**. |
-| **Beta** | **0.94.0 Beta 1** (`0.94.0-beta.1`) | A GitHub prerelease with the newest experiments. It installs beside Stable and keeps its own saves and settings. It reads Stable saves; a Stable release may not read saves made by a beta. |
+| **Beta** | **0.94.0 Beta 2** (`0.94.0-beta.2`) | A GitHub prerelease with the newest experiments. It installs beside Stable and keeps its own saves and settings. It reads Stable saves; a Stable release may not read saves made by a beta. |
 
 The Beta line so far; from 0.93.1 each beta revises one faction's hero specialties:
 
 - **0.93.0** added Metamagic's Double Cast, Consecrated Arms prayers chosen when the Order is issued, and Sylvan Tactics 4.1.
 - **0.93.1** gave Castle's heroes their revised specialties and starts.
 - **0.94.0 Beta 1** gives [Rampart's heroes their revised specialties](Heroes#0940-beta-1-rampart-specialties), with new starting perks for Aeris and Clancy, and [animates Academy's town screen](Towns#academy-town-screen-beta).
+- **0.94.0 Beta 2** turns [Sylvan Tactics into Ambush](Skills-Faction#sylvan-tactics-5-ambush-beta), reworks the skill odds and perk windows, adds school emblems to Mage Guild scrolls and names a spell's element in its help.
 
-The [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md#0940-beta1) lists every Beta change. Only the Rampart specialties are described in these pages so far. See [releases](https://github.com/thegandalf196/new-horizons/releases) for packages and installation instructions.
+The [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md#0940-beta2) lists every Beta change. Of the Beta changes, these pages describe the Rampart specialties, the Academy town animations and Ambush so far. See [releases](https://github.com/thegandalf196/new-horizons/releases) for packages and installation instructions.
 
-Betas are numbered like **0.94.0 Beta 1** (version `0.94.0-beta.1`, tag `v0.94.0-beta.1`); the next betas are Beta 2, Beta 3 and so on. Launchers in 0.93.1 and earlier packages cannot read these numbers, so they do not offer 0.94.0 Beta 1: [download it](https://github.com/thegandalf196/new-horizons/releases) once, and its launcher finds the next betas as usual. The 0.93.0 and 0.93.1 betas used the old numbering, and their launcher still says **Stable**. A 0.94.0 Beta 1 download opens on **Beta**. The first time a Beta start creates the Beta saves folder, it copies your saves into it; your Stable saves are not moved or changed.
+Betas are numbered like **0.94.0 Beta 1** (version `0.94.0-beta.1`, tag `v0.94.0-beta.1`); the next betas are Beta 2, Beta 3 and so on. Launchers in 0.93.1 and earlier packages cannot read these numbers, so they do not offer 0.94.0 Beta 1: [download it](https://github.com/thegandalf196/new-horizons/releases) once, and its launcher finds the next betas as usual. The 0.93.0 and 0.93.1 betas used the old numbering, and their launcher still says **Stable**. A 0.94.0 Beta 1 launcher offers 0.94.0 Beta 2 on the Beta track. A 0.94.0 Beta download opens on **Beta**. The first time a Beta start creates the Beta saves folder, it copies your saves into it; your Stable saves are not moved or changed.
 
 ## Stable 0.92.8
 
@@ -87,7 +88,7 @@ Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), offering [
 
 Stable **0.92.8** writes save format **1164** and accepts supported saves in that format. Existing saves retain their captured starting policy and earned development: loading a 0.92.1 hero does not add the new starting perk or spellbook, reset choices or change its captured rules. Fresh heroes in new games use the current defaults.
 
-**0.94.0 Beta 1** writes format **1166** and loads 1164, 1165 and 1166 saves with their captured rules. Games saved in 0.92.x, 0.93.0 and 0.93.1 keep their original rules, so Rampart heroes in those games keep their old specialties; the revised specialties apply to new games. Keep Beta saves in the Beta track: Stable 0.92.8 does not read format 1165 or 1166.
+**0.94.0 Beta 2** writes format **1167** and loads 1164 to 1167 saves with their captured rules. Games saved in 0.92.x, 0.93.0 and 0.93.1 keep their original rules, so Rampart heroes in those games keep their old specialties; games started before Beta 2 keep their old Sylvan Tactics. The revised specialties and Ambush apply to new games. Keep Beta saves in the Beta track: Stable 0.92.8 does not read formats 1165 to 1167, and 0.94.0 Beta 1 does not read 1167.
 
 Formats earlier than 1164 are rejected before interpreting their payloads. Rejected files are not converted, deleted or rewritten. Keep backups and the matching older version for those campaigns. The initial 0.92.0 package was withdrawn.
 
