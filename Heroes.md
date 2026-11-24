@@ -50,9 +50,31 @@ Orun spent ages beside a shattered elemental gateway, gathering Wisps scattered 
 | **Lord Haart** | **Well Connected** | Creatures recruited into his own army, in towns and at external dwellings, cost less Gold and resources, rounded down for each resource. It adds to Estates' Conscription; together they discount at most 25%. War machines are not discounted. Replaces his Estates specialty. | 5%, +0.5% per level; max 15% |
 | **Caitlin** | **Alms of the Faithful** | When she takes the Experience at a treasure chest, the faithful donate Gold equal to a share of the Gold option she declined, rounded down. The Gold option is measured after Tax Collector; Experience modifiers such as Historian apply as usual. Replaces her daily Gold. | 20%, +2% per level; max 60% |
 
-"Boosted potency" multiplies the prayer's potency Faith by the specialty's percentage; duration still uses actual Faith. Valeska, Sorsha, Christian, Tyris, Rion and Ingham keep their Stable specialties. In new Beta games, specialties with a flat value grow by 3% of their level-1 value per further level, within their caps; the specialty help shows the growth.
+"Boosted potency" multiplies the prayer's potency Faith by the specialty's percentage; duration still uses actual Faith. Valeska, Sorsha, Christian and Rion keep their Stable specialties; Tyris and Ingham receive the creature specialties [below](#other-0931-beta-specialties). In new Beta games, specialties with a flat value grow by 3% of their level-1 value per further level, within their caps; the specialty help shows the growth.
 
 **Starts:** fresh **Cuthbert** starts with Basic Consecrated Arms, Basic Light Magic and Basic Shadow Magic, no starting perk, and Holy Armor, which through Pariah also teaches him a random Level 2 Shadow spell. Fresh **Loynis** starts with Sanctuary instead of The Chosen. The computer opponent uses Volley Command, Frost Mantle, Benediction of Arms, Sermon and Quick Study.
+
+### Other 0.93.1 Beta specialties
+
+**Beta only, new games.** Twelve creature specialties that Stable replaces with the generic creature-line bonus take effect, and Clavius gets a stewardship specialty. Values are at hero level 1.
+
+| Hero | Specialty | 0.93.1 Beta effect |
+| --- | --- | --- |
+| **Tyris** | **Lance Formation** | A completed Cavalier or Champion charge gives the attacker +1 Creature Defense per hex actually charged, up to +5, until its next activation. Separate from the Charge! Order; no extra attack or movement. |
+| **Ingham** | **Consecrated Target** | Monk and Zealot shots mark a surviving enemy until the round ends. The next friendly melee strike against it, retaliation included, ignores 25% of its Creature Defense and uses up the mark. |
+| **Shiva** | **Storm Wings** | Rocs and Thunderbirds ignore 25% of the target's Creature Defense on their first melee blow after a voluntary flight of at least 4 hexes. |
+| **Marius** | **Demonic Solidarity** | When combat damage destroys another stack of this army, surviving Demons and Horned Demons gain 20% physical protection until their next activation. Repeated grants refresh rather than stack. |
+| **Calh** | **Scorching Impact** | Gog and Magog shots reduce the victim's ordinary attack damage by 20% until it next acts, Waiting included. Splash is unchanged; Cure and Dispel do not remove it. |
+| **Nymus** | **Cruel Overseer** | Pit Fiend and Pit Lord melee strikes, ordinary retaliation included, reduce the victim's Defense by 3 until it next acts. Cure and Dispel do not remove it. |
+| **Synca** | **Toxic Sting** | Manticore and Scorpicore melee hits that deal damage have a 20% chance to Poison the victim: the poison starts at a quarter of the Health lost and grows over three activations. Native paralysis is unchanged. |
+| **Drakon** | **Gnoll Harriers** | Gnolls and Gnoll Marauders deal +20% melee damage against a stack that moved by itself during its latest activation. Ordinary retaliation qualifies. |
+| **Rashka** | **Cinder Reprisal** | Efreet and Efreet Sultan retaliations leave a delayed Fire damage tick on the attacker, worth 20% of the creature Health it lost, resolved at its next activation. The strongest pending burn is kept; burns do not add up. |
+| **Ignissa** | **Emberbrand** | Fire and Plasma Elemental melee hits, retaliation included, leave a delayed Fire damage tick worth 20% of the creature Health lost, resolved at the victim's next activation. The strongest pending burn is kept. |
+| **Moandor** | **Grave Dust** | Lich and Power Lich shots halve the healing the victim receives until it completes an action, Waiting included. The death cloud is unchanged. |
+| **Orun** | **Prismatic Vanguard** | Wisps and Greater Wisps deal +20% physical attack damage during their first real activation of the combat. Waiting or Defending uses it up. |
+| **Clavius** | **Lord of the Crypts** | While he is [steward](Skills-Adventure#estates) of a Necropolis town, its Skeleton dwelling grows by 1 more creature per week for each of his levels. Skeletons and Skeleton Warriors share this growth at their normal price. Replaces his daily Gold. |
+
+Lorelei's Feathered Feint and Alkin's Iron Hide remain inactive on the Beta until their factions' betas.
 
 ## 0.94.0 Beta 1: Rampart specialties
 
