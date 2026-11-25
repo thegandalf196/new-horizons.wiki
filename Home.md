@@ -11,7 +11,7 @@ New Horizons has two release tracks. Choose one as the launcher's **Version trac
 | Track | Current version | What it is |
 | --- | --- | --- |
 | **Stable** | **0.92.8** | The ordinary release. These pages describe it unless a section is marked **Beta**. Save format **1164**. |
-| **Beta** | **0.94.0 Beta 2** (`0.94.0-beta.2`) | A GitHub prerelease with the newest experiments. It installs beside Stable and keeps its own saves and settings. It reads Stable saves; a Stable release may not read saves made by a beta. |
+| **Beta** | **0.94.0 Beta 3** (`0.94.0-beta.3`) | A GitHub prerelease with the newest experiments. It installs beside Stable and keeps its own saves and settings. It reads Stable saves; a Stable release may not read saves made by a beta. |
 
 The Beta line so far; from 0.93.1 each beta revises one faction's hero specialties:
 
@@ -19,10 +19,11 @@ The Beta line so far; from 0.93.1 each beta revises one faction's hero specialti
 - **0.93.1** gave [Castle’s heroes their revised specialties and starts](Heroes#0931-beta-castle-specialties) and activated [twelve more creature specialties](Heroes#other-0931-beta-specialties).
 - **0.94.0 Beta 1** gives [Rampart's heroes their revised specialties](Heroes#0940-beta-1-rampart-specialties), with new starting perks for Aeris and Clancy, and [animates Academy's town screen](Towns#academy-town-screen-beta).
 - **0.94.0 Beta 2** turns [Sylvan Tactics into Ambush](Skills-Faction#sylvan-tactics-5-ambush-beta), reworks the [skill odds and perk windows](Progression#skills-and-perk-tiers), adds school emblems to [Mage Guild scrolls](Towns#mage-guilds-and-preferred-schools) and names a spell’s element in its [help](Spells).
+- **0.94.0 Beta 3** fixes the Windows launcher of Beta 1 and Beta 2, which stopped before opening its window. The game is the same as Beta 2.
 
-The [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md#0940-beta2) lists the Beta changes. The changes above are described in the sections marked **Beta**, as are two further 0.93.1 changes: [stewardship for every hero](Skills-Adventure#estates) and the revised [Precise Casting](Skills-Magic#spellcraft). See [releases](https://github.com/thegandalf196/new-horizons/releases) for packages and installation instructions.
+The [Beta changelog](https://github.com/thegandalf196/new-horizons/blob/beta/docs/NEW_HORIZONS_CHANGELOG.md#0940-beta3) lists the Beta changes. The changes above are described in the sections marked **Beta**, as are two further 0.93.1 changes: [stewardship for every hero](Skills-Adventure#estates) and the revised [Precise Casting](Skills-Magic#spellcraft). See [releases](https://github.com/thegandalf196/new-horizons/releases) for packages and installation instructions.
 
-Betas are numbered like **0.94.0 Beta 1** (version `0.94.0-beta.1`, tag `v0.94.0-beta.1`); the next betas are Beta 2, Beta 3 and so on. Launchers in 0.93.1 and earlier packages cannot read these numbers, so they do not offer 0.94.0 Beta 1: [download it](https://github.com/thegandalf196/new-horizons/releases) once, and its launcher finds the next betas as usual. The 0.93.0 and 0.93.1 betas used the old numbering, and their launcher still says **Stable**. A 0.94.0 Beta 1 launcher offers 0.94.0 Beta 2 on the Beta track. A 0.94.0 Beta download opens on **Beta**. The first time a Beta start creates the Beta saves folder, it copies your saves into it; your Stable saves are not moved or changed.
+Betas are numbered like **0.94.0 Beta 1** (version `0.94.0-beta.1`, tag `v0.94.0-beta.1`); the next betas are Beta 2, Beta 3 and so on. Launchers in 0.93.1 and earlier packages cannot read these numbers, so they do not offer 0.94.0 Beta 1: [download it](https://github.com/thegandalf196/new-horizons/releases) once, and its launcher finds the next betas as usual. The 0.93.0 and 0.93.1 betas used the old numbering, and their launcher still says **Stable**. **Windows players on 0.94.0 Beta 1 or Beta 2:** that launcher does not open, so [download 0.94.0 Beta 3](https://github.com/thegandalf196/new-horizons/releases) once and extract it; your Beta saves stay where they are. On Linux, a Beta 1 or Beta 2 launcher offers Beta 3 on the Beta track as usual. A 0.94.0 Beta download opens on **Beta**. The first time a Beta start creates the Beta saves folder, it copies your saves into it; your Stable saves are not moved or changed.
 
 ## Stable 0.92.8
 
@@ -88,7 +89,7 @@ Seth replaces Nimbus's default identity with [Ancient Oaths](Heroes), offering [
 
 Stable **0.92.8** writes save format **1164** and accepts supported saves in that format. Existing saves retain their captured starting policy and earned development: loading a 0.92.1 hero does not add the new starting perk or spellbook, reset choices or change its captured rules. Fresh heroes in new games use the current defaults.
 
-**0.94.0 Beta 2** writes format **1167** and loads 1164 to 1167 saves with their captured rules. Games saved in 0.92.x, 0.93.0 and 0.93.1 keep their original rules, so Rampart heroes in those games keep their old specialties; games started before Beta 2 keep their old Sylvan Tactics. The revised specialties and Ambush apply to new games. Keep Beta saves in the Beta track: Stable 0.92.8 does not read formats 1165 to 1167, and 0.94.0 Beta 1 does not read 1167.
+**0.94.0 Beta 2** and **Beta 3** write format **1167** and loads 1164 to 1167 saves with their captured rules. Games saved in 0.92.x, 0.93.0 and 0.93.1 keep their original rules, so Rampart heroes in those games keep their old specialties; games started before Beta 2 keep their old Sylvan Tactics. The revised specialties and Ambush apply to new games. Keep Beta saves in the Beta track: Stable 0.92.8 does not read formats 1165 to 1167, and 0.94.0 Beta 1 does not read 1167.
 
 Formats earlier than 1164 are rejected before interpreting their payloads. Rejected files are not converted, deleted or rewritten. Keep backups and the matching older version for those campaigns. The initial 0.92.0 package was withdrawn.
 
