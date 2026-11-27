@@ -4,6 +4,8 @@
 
 These are the ordinary new-game development starts for **all 144 standard heroes with authored New Horizons starting profiles**. In 0.92.3, every fresh default begins with two distinct Basic Skills, including the faction Skill, **one authored Basic perk belonging to one of those Skills**, and a spellbook, with no initial perk prompt. The same rule applies to all 163 registered defaults, including campaign and special heroes outside this standard table. Map and campaign availability rules still apply.
 
+Tables describe Stable 0.92.8. Each faction’s Beta paragraph gives its changed starts.
+
 Explicit scenario-authored advancement and valid progressed heroes can differ. Version 0.92.3 accepts supported format-1164 saves and preserves their captured starting policy; loading older supported heroes does not add the new default perk or spellbook. Earlier formats need their matching executable. This roster does not list starting armies, spellbooks/equipment, biographies or every specialty; see [Heroes and specialties](Heroes) for the currently documented individual effects. Campaign-only and special heroes are outside this standard roster.
 
 Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Academy](Hero-Roster#academy) · [Inferno](Hero-Roster#inferno) · [Necropolis](Hero-Roster#necropolis) · [Dungeon](Hero-Roster#dungeon) · [Stronghold](Hero-Roster#stronghold) · [Fortress](Hero-Roster#fortress) · [Conflux](Hero-Roster#conflux).
@@ -82,6 +84,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 **Beta (0.93.0 and later):** fresh Halon starts with Formula Reserve, a [Double Cast](Skills-Faction#metamagic-double-cast-beta) perk, instead of Unraveling Magic. **From 0.94.0 Beta 4** fresh Theodorus starts with Mana Siphon, also a Double Cast perk, instead of Scholar, so no two Academy heroes share the same start, and fresh Solmyr starts with Lightning Bolt instead of Master Chain Lightning; see the [Academy specialties](Heroes#0940-beta-4-academy-specialties). The other Academy starts are unchanged.
 
 ## Inferno
+
+**0.94.0 Beta 6** changes these starts for fresh games. Xarfax starts with Hellfire Arrival in Demonic Gating. His starting Skills stay Demonic Gating and Havoc. Xyron keeps Pyromancer and his Inferno opening spell. See the [specialty reference](Heroes#0940-beta-6-inferno-specialties) and [matching prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.6).
 
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |

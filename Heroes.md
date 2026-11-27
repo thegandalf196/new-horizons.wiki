@@ -120,6 +120,30 @@ The new specialties of Jenova, Mephala, Kyrre, Coronius, Uland, Gem, Alagar and 
 
 **Theodorus** has a new biography: *"Theodorus is easily one of the best spellcasters around. Some say it is time for him to retire, but his mind is still as calculating as ever. A veritable walking library, Theodorus has read virtually every magical tome known to scholars, and few can rival his encyclopedic knowledge of the arcane arts."*
 
+## 0.94.0 Beta 6 Inferno specialties
+
+**Beta only.** These rules apply to fresh games using the Inferno revision. Earlier worlds retain their captured specialties. Initial values are at hero level 1. Growth is per further level except explicit level thresholds and formulas. The **+3% rule** increases a flat coefficient by 3% of its level-1 value per further level, within its ordinary caps and rounding. Values remain provisional balance. The [companion prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.6) provides this version’s packages.
+
+| Hero | Specialty | Effect | Value by level |
+| --- | --- | --- | --- |
+| **Octavia** | **Cutpurse** | Defeating an enemy hero steals part of that player’s Gold treasury. Replaces her daily Gold specialty. | 5%, +0.5 percentage points per further level, capped at 15% |
+| **Calid** | **Sulfur Sense** | Every resource pile she picks up grants extra Sulfur. Replaces her daily Sulfur specialty. | 1 Sulfur, +1 at levels 10, 20, 30 and so on |
+| **Xyron** | **Kindling** | Consecutive chosen Fire spells build a cumulative bonus to the next Fire spell’s Spell Power effects. Casting another spell resets the chain. Fixed spell values keep their ordinary values. | +10% per preceding consecutive Fire cast, capped at 2.5% × hero level and +50% overall |
+| **Olema** | **Marked for the Kill** | Casts Frailty free at combat start on the strongest legal enemy stacks, using her Spell Power. Strength is total Army Value. | 1 target, +1 at levels 10, 20, 30 and so on |
+| **Ash** | **Bloodfire** | Friendly stacks throughout her Fireball area take no Fireball damage and gain Creature Attack for two rounds. | +2 Attack, +1 at levels 5, 10, 15 and 20, capped at +6 |
+| **Xarfax** | **Burn Away** | Fireball removes the most recent beneficial spell effects from each enemy stack it hits. | 1 effect, 2 from level 10 and 3 from level 20 |
+| **Pyre** | **Hellfire Battery** | Part of a Ballista shot becomes Fire magical damage. One shot retains one damage budget, split before the target’s physical and Fire defenses. | 20% Fire share, +1.5 percentage points per further level, capped at 50% |
+| **Fiona** | **Pack Pursuit** | Hell Hounds and Cerberi gain Speed. | +5 Speed, +1 at levels 10, 20, 30 and so on |
+| **Rashka** | **Cinder Reprisal** | Keeps the Efreet retaliation burn. | Flat damage coefficient follows the +3% rule |
+| **Marius** | **Demonic Solidarity** | Keeps Demons’ protection after another friendly ordinary creature stack is destroyed. | Protection coefficient follows the +3% rule within ordinary protection caps |
+| **Calh** | **Scorching Impact** | Keeps the primary-shot attack-damage debuff for Gogs and Magogs. | Reduction coefficient follows the +3% rule |
+| **Nymus** | **Cruel Overseer** | Keeps Pit Fiend and Pit Lord primary-melee Defense reduction. | Defense-reduction coefficient follows the +3% rule |
+| **Ignatius** | **Mana Leeches** | Imp and Familiar damaging primary melee sequences steal enemy hero Mana. Familiars also restore the amount stolen to their hero’s Normal Mana within capacity. | 1 Mana per qualifying sequence, +1 at levels 10, 20, 30 and so on |
+
+Ayden, Axsis and Zydar keep their existing specialties and scaling.
+
+Xarfax starts with Hellfire Arrival in Demonic Gating. His starting Skills stay Demonic Gating and Havoc. Xyron keeps Pyromancer and his Inferno opening spell.
+
 ## Creature specialties
 
 These 34 ordinary creature-specialist entries are distinct from the bespoke specialties below. All seven ordinary army slots accept any legal creature type and count. Retired specialist placement exceptions are unnecessary; creature tiers and other specialty effects remain unchanged. Selected artwork remains provisional.
