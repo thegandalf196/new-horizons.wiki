@@ -14,6 +14,8 @@ See [Hero progression](Progression#skills-and-perk-tiers) for the eight-Skill ca
 
 [Light Magic](Skills-Magic#light-magic) · [Shadow Magic](Skills-Magic#shadow-magic) · [Nature Magic](Skills-Magic#nature-magic) · [Havoc Magic](Skills-Magic#havoc-magic) · [Sorcery Magic](Skills-Magic#sorcery-magic) · [Chaos Magic](Skills-Magic#chaos-magic) · [Spellcraft](Skills-Magic#spellcraft) · [Wisdom](Skills-Magic#wisdom) · [Warcasting](Skills-Magic#warcasting)
 
+**Beta (0.94.0 Beta 4):** the Warcasting Skill above is called **Spell-Forge**, and a new [Warcasting](Skills-Magic#warcasting-warcast-orders-beta) Skill strengthens Orders on enchanted stacks, for 33 Skills in all.
+
 ### Adventure and fortune Skills
 
 [Logistics](Skills-Adventure#logistics) · [Diplomacy](Skills-Adventure#diplomacy) · [Estates](Skills-Adventure#estates) · [Learning](Skills-Adventure#learning) · [Luck](Skills-Adventure#luck)

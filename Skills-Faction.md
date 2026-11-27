@@ -50,15 +50,16 @@ At Basic rank and Faith 200, prayer duration is three rounds, Divine Purpose gra
 
 **0.93.0 and later Betas:** an Order grants **one prayer you choose to one stack you choose**, instead of a random prayer to every recipient. This applies to new games; games saved in 0.92.x keep random prayers.
 
-- **Choosing.** After you pick an Order (and its target, if it has one), a **Consecrated Arms** window opens. Choose one of the six prayers, then the stack that receives it, and press **Confirm** to issue the Order. **Cancel** returns to the battle without issuing the Order or spending the Hero Action. When only one stack can receive the prayer, it is selected for you.
+- **Choosing (from 0.94.0 Beta 4).** After you pick an Order (and its target, if it has one), the spellbook opens on its **Prayers** bookmark. Click a prayer, then click the stack that receives it on the battlefield: only the Order's eligible recipients are outlined. The prayer is optional: closing the book (or pressing Escape or Enter), or right-clicking or pressing Escape on the battlefield, issues the Order **without a prayer**. An Order with no eligible recipient is issued at once.
+- **Choosing (0.93.0 to 0.94.0 Beta 3).** A separate **Consecrated Arms** window opened instead: choose a prayer and its stack, then **Confirm**; **Cancel** returned to the battle without issuing the Order.
 - **Who can receive it.** The stack must be one of the Order's own recipients: any stack an army-wide Order such as Charge! or Hold the Line! covers, the target of Second Wind!, or one of the shooters Focus Fire! covers. It must be a living creature stack you control; war machines and turrets cannot hold prayers. An Order with no such recipient is issued without a prayer.
 - **One stack only.** Exactly one stack receives the prayer, however many stacks the Order itself affects.
 - **Unchanged:** Faith, potency Faith by rank (+0 / +50 / +100), duration, refreshing a repeated prayer and the six prayer formulas above.
-- **Antiphonal Prayer** (Expert): choose **two different prayers**; both go to the chosen stack.
+- **Antiphonal Prayer** (Expert): choose **two different prayers**; both go to the chosen stack. In the spellbook, click a chosen prayer again to take it back.
 - **Living Liturgy** (Expert): the Order still refreshes the existing prayers on **all** of its recipients, not only on the chosen stack, so prayers built up on several stacks over several rounds can be kept going.
 - The other eight perks work as described above.
 - The window shows the hero's Faith, potency Faith and how long a new prayer lasts. Right-click a prayer for its current effect. Each stack in the recipient list shows its position and how many prayers it already holds. The battle log names the granted prayer, its potency Faith, its duration and the stack.
-- Two Castle specialties grant further chosen prayers: [Loynis's Sermon and Adela's Benediction of Arms](Heroes#0931-beta-castle-specialties).
+- Two Castle specialties grant further chosen prayers: [Loynis's Sermon and Adela's Benediction of Arms](Heroes#0931-beta-castle-specialties). From 0.94.0 Beta 4, Sermon's prayer is picked the same way after the Light spell, and can be skipped too.
 - Computer opponents choose prayers and recipients too.
 
 ## Sylvan Tactics
@@ -165,7 +166,7 @@ Choose **one Basic, one Advanced and one Expert perk**, separately and in order.
 | Expert | **Grand Weaving** | +2 Metamagic uses per combat. |
 | Expert | **Spellstorm** | After the third double cast in a combat, this hero's spells cost 25% less Mana for the rest of that combat. Ordinary Mana rounding applies. |
 
-On the Beta, Halon's specialty is **Spellweaver**: one more Metamagic use per combat (2 / 3 / 4). Fresh Halon starts with Basic Metamagic, Basic Warcasting, **Formula Reserve** and Dispel. Numbers are provisional.
+From 0.93.0 to 0.94.0 Beta 3, Halon's Beta specialty was **Spellweaver**: one more Metamagic use per combat (2 / 3 / 4). From 0.94.0 Beta 4 he has [Nullifying Shot](Heroes#0940-beta-4-academy-specialties) instead, and Spellweaver is [retired](Graveyard-of-Discarded-Ideas#halon-academy); games started earlier keep it. Fresh Halon starts with Basic Metamagic, Basic Warcasting, **Formula Reserve** and Dispel; from Beta 4 fresh Theodorus starts with **Mana Siphon**. Numbers are provisional.
 
 ## Shroud of Nighon
 

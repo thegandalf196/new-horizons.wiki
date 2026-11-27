@@ -193,6 +193,29 @@ Recipients are captured after the spell's effects, including friendly creatures 
 
 Battle Focus adds 15 percentage points to retaliation damage while active. Enchanted Weapons ignores a percentage of Defense; Arcane Supremacy instead ignores a percentage of applicable damage reduction during inspired attacks, not hero spells. Arcane Reprisal reflects 10% of incoming attack damage **remaining after temporary shields** as mitigated magical damage. A fully absorbed hit reflects nothing; a lethal hit may still qualify. Reflection cannot recurse or grant another attack. Spellshock weakens the attacks and retaliations of enemies actually damaged by the hero's spell, not their abilities or damage over time.
 
-Fresh Halon starts with Basic Warcasting and Basic Metamagic, the authored **Unraveling Magic** Basic perk, and **Dispel** in his spellbook. His specialty is [Unraveler](Skills-Faction#metamagic). On the Beta he starts with Formula Reserve instead and his specialty is Spellweaver; see [Double Cast](Skills-Faction#metamagic-double-cast-beta). Every fresh default hero receives one authored Basic perk; additional perks follow the normal advancement rules.
+Fresh Halon starts with Basic Warcasting and Basic Metamagic, the authored **Unraveling Magic** Basic perk, and **Dispel** in his spellbook. His specialty is [Unraveler](Skills-Faction#metamagic). On the Beta he starts with Formula Reserve instead; his Beta specialty was Spellweaver up to 0.94.0 Beta 3 and is [Nullifying Shot](Heroes#0940-beta-4-academy-specialties) from Beta 4; see [Double Cast](Skills-Faction#metamagic-double-cast-beta). Every fresh default hero receives one authored Basic perk; additional perks follow the normal advancement rules.
+
+### Warcasting: warcast Orders (Beta)
+
+**0.94.0 Beta 4:** the Skill above is renamed **Spell-Forge** on the Beta. Only its name changes: Arcane Inspiration, Spellward, Spellshock and its other perks work as described above, and heroes who already have it keep it under the new name.
+
+**Warcasting** is a new Skill for new games; games started before Beta 4 do not have it. All heroes can learn it.
+
+**Ranks:** your Orders are stronger on friendly stacks that already carry one of your beneficial spells: **+20% / +35% / +50%** of the Order's effect at Basic / Advanced / Expert. Such stacks are *warcast* for that Order. This is checked once, when you issue the Order; a later Dispel does not weaken it. Durations, targets and Morale do not change, and the usual caps still apply. **Focus Fire!** warcasts all its shooters when the chosen enemy carries one of your hostile spells.
+
+| Tier | Perk | Effect |
+| --- | --- | --- |
+| Basic | **Field Enchanter** | Your beneficial spells cost 2 less Mana on a stack under one of your Orders. |
+| Basic | **Kindled Edge** | Warcast stacks deal 5% more damage while the Order lasts. |
+| Basic | **Commander's Meditation** | An Order that warcasts a stack restores 3 Mana, once per round, never above maximum Mana. |
+| Basic | **Layered Enchantment** | +10 points on stacks carrying two or more of your spells. |
+| Advanced | **Sustaining Command** | Your spells on warcast stacks that would end this round last one more round, once per spell. |
+| Advanced | **Opening** | Enemies hit by warcast stacks are **Exposed** until the end of the next round and take 20% more damage from your spells. |
+| Advanced | **Warded Ranks** | Warcast stacks take 15% less magical damage. |
+| Advanced | **Enchanted Steel** | Warcast stacks ignore 15% of the target's Defense. |
+| Expert | **Grand Convergence** | +15 points: 35% / 50% / 65%. |
+| Expert | **Unbroken Command** | An Order stays on its warcast stacks until each finishes its next activation. |
+
+Heroes whose class is balanced between might and magic are offered it most often (Alchemists, Battle Mages and Planeswalkers most of all); every class can get it. No hero starts with it. The combat log says how much Warcasting strengthened each Order, and the creature window shows **Warcast** and **Exposed**. Computer opponents count the bonus when they pick Orders. Numbers are provisional.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)

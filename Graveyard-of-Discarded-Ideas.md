@@ -42,6 +42,7 @@ These kept their mechanics (at least at first) under a new name.
 | Divine Mandate | Consecrated Arms (new mechanics too, see Castle) | 0.92.1 |
 | Energy Elemental | Plasma Elemental | 0.91 |
 | Master of Bones (Necromancy) | Bone and Steel | 0.87 |
+| Warcasting (Arcane Inspiration) | Spell-Forge; a new Skill took the name Warcasting | Beta 0.94.0 Beta 4 |
 
 ---
 
@@ -717,19 +718,30 @@ are not.
 | 0.92.1 – 0.92.8 (Stable) | Unraveler | +5 percentage points to Unraveling chance. |
 | Beta 0.93.0 – 0.94.0-beta.3 | Spellweaver | One extra Double Cast use per combat. |
 
-Each change followed a Metamagic redesign: the old specialty had nothing left
-to modify.
+The first three changes followed a Metamagic redesign: the old specialty had
+nothing left to modify. His starting perk also changed: Battle Meditation
+(Warcasting) became Arcane Valor in 0.88.2, Unraveling Magic in 0.92.3, and
+Formula Reserve on the Beta.
 
-- **Spellweaver retired in 0.94.0-beta.4:** Halon now has Theodorus's Nullifying
-  Shot (Magi 20%, Arch Magi 40%, growing with his level), and his extra Double
-  Cast use is gone. A level-scaled Spellweaver (+1 use, +2 from level 15) was
-  built for the Academy specialty table but never released. Both versions are
-  kept in the game's data as retired content, so they can be brought back.
-  Games started before 0.94.0-beta.4 keep Halon's +1 use.
-- **Why:** gandalf196 gave Halon the Mage specialty and Theodorus a new one,
-  Inexhaustible Knowledge (Mana regained each combat round). His starting perk also changed: Battle Meditation (Warcasting)
-became Arcane Valor in 0.88.2, Unraveling Magic in 0.92.3, and Formula Reserve
-on the Beta.
+**Spellweaver**
+
+- **Rule:** Halon had additional [Double Cast](Skills-Faction#metamagic-double-cast-beta)
+  uses per combat. The released Betas gave one extra use (2 / 3 / 4 at Basic /
+  Advanced / Expert). Its final design scaled the extra uses with his hero
+  level (+1 use, +2 from level 15); it was built for the Academy specialty
+  table but never released.
+- **Who had it:** Halon only.
+- **In versions:** Beta 0.93.0 – 0.94.0 Beta 3. Retired on 2026-11-25, in
+  0.94.0 Beta 4.
+- **Now:** Halon has [Nullifying Shot](Heroes#0940-beta-4-academy-specialties),
+  his Magi's chance to dispel the target's positive magic (Magi 20%, Arch Magi
+  40%, growing with his level).
+- **Why it left:** gandalf196 gave Halon Theodorus's Nullifying Shot, and
+  Theodorus received a new specialty, Inexhaustible Knowledge (Mana regained
+  every combat round).
+- **Kept:** both versions stay in the game's code and data as retired content,
+  so games started before 0.94.0 Beta 4 keep Halon's extra use and Spellweaver
+  can be brought back.
 
 ### Vidomina (Necropolis)
 

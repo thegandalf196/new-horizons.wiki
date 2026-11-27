@@ -79,7 +79,7 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 | **Cyra** | Wizard | Basic [Metamagic](Skills-Faction#metamagic); Basic [Sorcery Magic](Skills-Magic#sorcery-magic) | Overcharger ([Sorcery Magic](Skills-Magic#sorcery-magic)) |
 | **Aine** | Wizard | Basic [Estates](Skills-Adventure#estates); Basic [Metamagic](Skills-Faction#metamagic) | Merchant Prince ([Estates](Skills-Adventure#estates)) |
 
-**Beta (0.93.0 and later):** fresh Halon starts with Formula Reserve, a [Double Cast](Skills-Faction#metamagic-double-cast-beta) perk, instead of Unraveling Magic. The other Academy starts are unchanged.
+**Beta (0.93.0 and later):** fresh Halon starts with Formula Reserve, a [Double Cast](Skills-Faction#metamagic-double-cast-beta) perk, instead of Unraveling Magic. **From 0.94.0 Beta 4** fresh Theodorus starts with Mana Siphon, also a Double Cast perk, instead of Scholar, so no two Academy heroes share the same start, and fresh Solmyr starts with Lightning Bolt instead of Master Chain Lightning; see the [Academy specialties](Heroes#0940-beta-4-academy-specialties). The other Academy starts are unchanged.
 
 ## Inferno
 
