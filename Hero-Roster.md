@@ -108,6 +108,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 
 ## Necropolis
 
+**0.94.0 Beta 7** changes these starts for fresh games. Nagash starts with Soul Drinker, Seth with Historian, Vidomina with Death March and Aislinn with Concentration. Aislinn starts with Life Drain instead of Meteor Shower. Their other starting Skills stay as authored. See the [specialty reference](Heroes#0940-beta-7-necropolis-specialties) and [matching prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.7).
+
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
 | **Straker** | Death Knight | Basic [Warcasting](Skills-Magic#warcasting); Basic [Necromancy](Skills-Faction#necromancy) | Battle Focus ([Warcasting](Skills-Magic#warcasting)) |

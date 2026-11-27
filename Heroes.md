@@ -144,6 +144,27 @@ Ayden, Axsis and Zydar keep their existing specialties and scaling.
 
 Xarfax starts with Hellfire Arrival in Demonic Gating. His starting Skills stay Demonic Gating and Havoc. Xyron keeps Pyromancer and his Inferno opening spell.
 
+## 0.94.0 Beta 7 Necropolis specialties
+
+**Beta only.** These rules apply to fresh games using the Necropolis revision. Earlier worlds retain their captured specialties. Initial values are at hero level 1. Growth is per further level except explicit level thresholds and formulas. The **+3% rule** increases a flat coefficient by 3% of its level-1 value per further level, within its ordinary caps and rounding. Values remain provisional balance. The [companion prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.7) provides this version’s packages.
+
+| Hero | Specialty | Effect | Value by level |
+| --- | --- | --- | --- |
+| **Nagash** | **Hoarded Power** | Fixed Mana recovery that would overflow his maximum becomes Buffer. Daily recovery, Mysticism, Soul Drinker and fixed after-victory recovery qualify. Refills to maximum grant no extra Buffer. Magic Spring and Arcane Reservoir keep their own grants within his total cap. Replaces his daily Gold specialty. | Buffer cap 10% of maximum Mana, +1 percentage point per further level, capped at 50% |
+| **Clavius** | **Lord of the Crypts** | While he stewards a Necropolis town, its weekly Skeleton growth increases. Skeleton Warriors share that stock and recruitment uses its ordinary price. Replaces his daily Gold specialty. | +1 Skeleton per hero level each week |
+| **Septienna** | **Residual Life** | Spell damage grants Buffer, within a budget for that combat. | 1 Buffer per max(25, 50 − hero level) HP dealt, capped at 20 per combat |
+| **Aislinn** | **Earthbound Drain** | Life Drain deals more damage. Its ordinary healing ratio uses that increased damage, so both grow once. | +5% per hero level, capped at +100% |
+| **Thant** | **Eternal Servitude** | A share of surviving temporary creatures restored by his Re-animate becomes permanent after combat if their stack survives. Round down the resulting permanent count. | 20%, +2 percentage points per further level, capped at 60% |
+| **Xsi** | **Unyielding Bones** | Her army takes less physical damage, combining with Armorer through the ordinary protection rules. | 5%, +0.5 percentage points per further level, capped at 15% |
+| **Straker** | **Undying** | Zombies and Walking Dead retain their round-start healing. | 100 HP per round, +5 HP per further hero level |
+| **Vokial** | **Blood Scent** | Vampires and Vampire Lords gain a primary-melee damage bonus equal to a living target’s casualty percentage, measured against its battle-start native creature count, within the level-scaled cap. Restoring those creatures reduces the bonus; wounds alone do not count. | Cap +50%, +2.5 percentage points per further level, capped at +100% |
+| **Vidomina** | **Soul Harvest** | Keeps the Wraith-to-Ghost upgrade. Qualifying Ghost kills yield temporary Ghosts for that battle. Growth applies to the attack’s total qualifying casualties, with the final count rounded down. | 1 Ghost per casualty at level 1, +3% of that yield per further level |
+| **Seth** | **Ancient Oaths** | Keeps Royal Mummies in the upgraded Tomb’s Wraith recruitment stock while he resides in the owned town. Royal Mummies he recruits cost less. | 10% discount, +1 percentage point per further level, capped at 30% |
+
+Isra and Sandro keep their existing specialties and scaling. Moandor, Charna, Tamika and Galthran keep their effects with the +3% rule on their flat coefficients and bracket Defense.
+
+Nagash starts with Soul Drinker, Seth with Historian, Vidomina with Death March and Aislinn with Concentration. Aislinn starts with Life Drain instead of Meteor Shower. Their other starting Skills stay as authored.
+
 ## Creature specialties
 
 These 34 ordinary creature-specialist entries are distinct from the bespoke specialties below. All seven ordinary army slots accept any legal creature type and count. Retired specialist placement exceptions are unnecessary; creature tiers and other specialty effects remain unchanged. Selected artwork remains provisional.

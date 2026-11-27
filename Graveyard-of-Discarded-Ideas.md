@@ -752,6 +752,8 @@ Formula Reserve on the Beta.
   one temporary Ghost per enemy creature they kill (Soul Harvest).
 - **Why:** gandalf196 gave her a creature identity. No further reason recorded.
 
+In [0.94.0 Beta 7](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.7), Soul Harvest gains level scaling. Dark Reclaimer and Grave Archivist are retired from fresh-game captured defaults. Supported older captures containing Dark Reclaimer keep that rule. Historical Grave Archivist saves retain their Learning rule. Seth’s current specialty is Ancient Oaths.
+
 ### Nimbus, Sanya and Geon: extra-spell riders
 
 - **Old effect:** Nimbus learned one extra spell with Eagle Eye; Sanya taught,
