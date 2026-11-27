@@ -136,6 +136,25 @@ Adventure movement belongs to the hero and no longer falls simply because the ar
 
 For the complete set of alternatives, browse the [Skill roster](Skills). Creature categories and ordinary recruitment are summarized in [Creatures](Creatures).
 
+### Day's March (Beta)
+
+**0.94.0 Beta 5.** Troops remember how much of **today's march** they have left, so an army can no longer travel further in one day by being handed from hero to hero.
+
+- **Marching uses up the day.** When a hero moves, every stack in his army keeps only the share of his daily movement he still has left. A hero with 2000 movement points who has walked 1500 leaves his troops with **25%** of today's march. Every kind of movement counts the same way: walking and sailing, boarding or leaving a ship, Town Portal, Dimension Door, Castle Gate and visits that use up movement.
+- **Taking troops limits the taker.** A hero who receives troops from another hero, a town or a garrison can afterwards move at most their share of **his own** daily movement. If they have 25% of today's march left and his day is 1800 points, he keeps at most 450, or less if he already had less. His movement never goes up this way.
+- **The giver is free.** The hero who hands troops over keeps his movement. A hero can also leave marched troops behind and stay unaffected.
+- **Fresh troops.** Troops that have not marched today have their whole march left: newly recruited creatures, troops that waited in a town or garrison all day, and creatures that just joined. Artifacts, spells and war machines have no march. Every stack's march is full again at the start of each day.
+- **Towns do not refresh troops.** Troops left in a town or a garrison keep their march left for the rest of the day, so the next hero who takes them the same day is limited too. Merging two stacks keeps the smaller march left; splitting a stack copies it to both halves. An upgrade keeps it.
+- **No tricks.** A hero dismissed after marching does not come back from the tavern the same day with his movement restored. Creatures taken from the Demonic Reserve take the hero's march left, and Skeletons made in the Skeleton Transformer keep the march left of the troops they were.
+
+**What you see.**
+
+- In the hero exchange window, the hero screen and a town's garrison and visiting rows, a stack that has marched today shows a thin **movement bar on the left edge of its slot**, like the movement bar in the hero list, filled to the share of the march it has left. Fresh stacks show no bar.
+- Pointing at such a stack adds the share to the status bar text, for example "Select Archers: 20% of today's march left".
+- Before a transfer would lower a hero's movement, the game asks first, for example: "These troops have 20% of today's march left. Valeska will have 40 movement left (was 200)." **OK** makes the transfer; **Cancel** keeps everything as it was. Nothing is asked when the transfer would not lower his movement.
+
+Computer opponents plan their exchanges with the same rule, prefer fresh troops, and never move marched troops into a main hero when that would leave him almost unable to move. Saves from Beta 4 and earlier load with every stack's march full, and the rule applies from the next move. Beta 5 saves preserve the march left for that day.
+
 ## Daily Movement growth
 
 Heroes gain **+1 maximum daily Movement per level gained**, added after percentage bonuses to base Movement (including Logistics) and before percentage bonuses to total Movement. With no other modifiers, level `n` has `200 + (n - 1)` maximum Movement. This applies to both land and sea; creature combat Speed remains unrelated. Current saves preserve their captured Movement allowance.
