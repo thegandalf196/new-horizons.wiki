@@ -188,6 +188,31 @@ Dace and Shakti keep their effects with the +3% rule. Jaegar and Malekith retain
 
 Alamar starts with Plague, Jeddite with Soul Chain and Deemer with Land Mine. Jaegar starts with Mysticism, Darkstorn with Intelligence and Lorelei with Scouting. Other starting fields stay as authored.
 
+## 0.94.0 Beta 9 Stronghold specialties
+
+**Beta only.** These rules apply to fresh games using the Stronghold revision. Earlier worlds retain their captured specialties. Initial values are at hero level 1. Growth is per further level except explicit level thresholds and formulas. The **+3% rule** increases a flat coefficient by 3% of its level-1 value per further level, within its ordinary caps and rounding. Values remain provisional balance. The [companion prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.9) provides this version’s packages.
+
+| Hero | Specialty | Effect | Value by level |
+| --- | --- | --- | --- |
+| **Yog** | **Staffbreaker** | Successful enemy hero combat spells grant stacks. His next Order consumes them, adding Command Efficiency to its attribute-derived effects. Double Cast qualifies. Stacks last between rounds and clear after combat. | Up to 3 stacks, each worth 10 + hero level percentage points |
+| **Jabarkas** | **Fury of the Horde** | Orcs and Chieftains become melee fighters with Orc Rage and flat Attack, Defense and damage bonuses. | Starts at +2 Attack, +2 Defense and +1 damage. Each flat coefficient follows the +3% rule |
+| **Shiva** | **Storm Wings** | After at least four hexes of voluntary flight, a Roc or Thunderbird ignores part of the target’s Creature Defense. | 25%, +1 percentage point per further level, capped at 50% |
+| **Krellion** | **Prizefighter’s Roar** | Each accepted Ogre or Ogre Magus primary strike, including ordinary retaliation, casts Bloodlust on a random legal friendly stack. | Advanced Bloodlust, Expert from level 10 |
+| **Crag Hack** | **Battle Hungry** | Starts combat with earned Bloodrage charges within its ordinary cap. They count only as charges, with other destroyed-stack effects triggered by actual combat events. | 1 charge, 2 from level 10 and 3 from level 20 |
+| **Vey** | **Archshaman** | Ogre Magi cast Berserk and Misfortune at Advanced with shared charges. | 3 charges, +1 per ten hero levels |
+| **Dessa** | **Vendetta** | An enemy stack that kills creatures in her army takes extra damage from her whole army for the rest of the combat. | 10%, +1 percentage point per further level, capped at 30% |
+| **Terek** | **Strongman** | Behemoths and Ancient Behemoths deal extra physical damage. | 15%, growing by 3% of that level-1 bonus per further level |
+| **Zubin** | **Fireball** | His Fireball’s Spell Power damage grows separately from Pyromancer. | +15%, +1.5 percentage points per further level, capped at +45% |
+| **Gundula** | **Victor’s Momentum** | A won combat gives her army a damage bonus for its next combat. A new win refreshes it. Defeat or retreat clears the pending benefit. | 5%, +0.5 percentage points per further level, capped at 15% |
+| **Oris** | **Spirit Teacher** | Increases Mentor’s experience award to other heroes under the ordinary eligibility and weekly limits. | +25%, +2.5 percentage points per further level, capped at +75% |
+| **Saurug** | **Spoils of Rage** | After victory he gains 1 Gem per enemy deployment stack his army destroyed. Summoned and fleeing stacks are excluded. | At most 2 Gems per combat, +1 per five hero levels |
+
+Gird retains Primal Formula. Gurnisson, Gretchin and Tyraxor retain their effects with the +3% rule. Campaign Kilgor and Boragus keep their preceding rules.
+
+Jabarkas starts with Bloodrage, Offense and Spearhead. Dessa starts with Bloodrage, Offense and Pursuit. Vey takes Rally, Terek takes Tactics and Confusion, and Zubin takes Pyromancer. Dessa’s biography uses her authored female identity.
+
+Yog’s Staffbreaker uses the owner-supplied axe-and-staff icon.
+
 ## Creature specialties
 
 These 34 ordinary creature-specialist entries are distinct from the bespoke specialties below. All seven ordinary army slots accept any legal creature type and count. Retired specialist placement exceptions are unnecessary; creature tiers and other specialty effects remain unchanged. Selected artwork remains provisional.

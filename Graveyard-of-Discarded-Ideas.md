@@ -841,6 +841,14 @@ The other 0.88.1 forms are **(unverified)**.
 
 In [0.94.0 Beta 8](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.8), Mindtap replaces Geon’s Learning-core XP specialty in fresh games. When an enemy hero casts a spell he knows, Geon gains a level-scaled share of its Mana cost. Earlier worlds retain their captured Occult Scholar rule. The new identity gives him a distinct combat role.
 
+### Yog’s Concussive Shot on the Beta
+
+In [0.94.0 Beta 9](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.9), Staffbreaker replaces Yog’s Cyclops Stun specialty in fresh games. Enemy hero casts strengthen his next Order. Earlier captured worlds retain Concussive Shot. The selected Staffbreaker icon is the owner-supplied axe-and-staff artwork.
+
+### Oris’s Learning rider on the Beta
+
+From Beta 9, Spirit Teacher increases Mentor’s experience award to other heroes with level scaling. Its preceding Learning-core XP bonus stays with historical captures. The change gives her specialty an individual teaching focus.
+
 ## Designed but never released
 
 These were accepted designs that were replaced before any public build had

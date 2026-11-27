@@ -154,6 +154,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 
 ## Stronghold
 
+**0.94.0 Beta 9** changes these starts for fresh games. Jabarkas starts with Bloodrage, Offense and Spearhead. Dessa starts with Bloodrage, Offense and Pursuit. Vey takes Rally, Terek takes Tactics and Confusion, and Zubin takes Pyromancer. Dessa’s biography uses her authored female identity. See the [specialty reference](Heroes#0940-beta-9-stronghold-specialties) and [matching prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.9).
+
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
 | **Yog** | Barbarian | Basic [Bloodrage](Skills-Faction#bloodrage); Basic [War Machines](Skills-Martial#war-machines) | War Drums ([Bloodrage](Skills-Faction#bloodrage)) |
