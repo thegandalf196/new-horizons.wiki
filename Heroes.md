@@ -74,7 +74,7 @@ Orun spent ages beside a shattered elemental gateway, gathering Wisps scattered 
 | **Orun** | **Prismatic Vanguard** | Wisps and Greater Wisps deal +20% physical attack damage during their first real activation of the combat. Waiting or Defending uses it up. |
 | **Clavius** | **Lord of the Crypts** | While he is [steward](Skills-Adventure#estates) of a Necropolis town, its Skeleton dwelling grows by 1 more creature per week for each of his levels. Skeletons and Skeleton Warriors share this growth at their normal price. Replaces his daily Gold. |
 
-Lorelei's Feathered Feint and Alkin's Iron Hide remain inactive on the Beta until their factions' betas.
+Lorelei receives the revised [Feathered Feint in Beta 8](#0940-beta-8-dungeon-specialties). Alkin's Iron Hide remains inactive until the Fortress revision.
 
 ## 0.94.0 Beta 1: Rampart specialties
 
@@ -164,6 +164,29 @@ Xarfax starts with Hellfire Arrival in Demonic Gating. His starting Skills stay 
 Isra and Sandro keep their existing specialties and scaling. Moandor, Charna, Tamika and Galthran keep their effects with the +3% rule on their flat coefficients and bracket Defense.
 
 Nagash starts with Soul Drinker, Seth with Historian, Vidomina with Death March and Aislinn with Concentration. Aislinn starts with Life Drain instead of Meteor Shower. Their other starting Skills stay as authored.
+
+## 0.94.0 Beta 8 Dungeon specialties
+
+**Beta only.** These rules apply to fresh games using the Dungeon revision. Earlier worlds retain their captured specialties. Initial values are at hero level 1. Growth is per further level except explicit level thresholds and formulas. The **+3% rule** increases a flat coefficient by 3% of its level-1 value per further level, within its ordinary caps and rounding. Values remain provisional balance. The [companion prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.8) provides this version’s packages.
+
+| Hero | Specialty | Effect | Value by level |
+| --- | --- | --- | --- |
+| **Lorelei** | **Feathered Feint** | After a Harpy or Harpy Hag completes an attack-and-return, the next attacks against that victim this round by other friendly stacks receive no ordinary retaliation. | 1 attack, 2 from level 10 and 3 from level 20 |
+| **Arlach** | **Siege Sapper** | Ballista shots ignore Creature Defense, adding to Piercing Bolts up to a combined 75%. Catapult structural damage also increases. | Both 25%, +1 percentage point per further level, capped at 50% |
+| **Ajit** | **Mutated Brood** | Beholders and Evil Eyes become flying melee fighters. Their single-target Reach attack crosses up to two empty hexes and receives no ordinary retaliation. Their shooting and ammunition are removed, and Paralyzing Gaze keeps its ordinary effect. | +3 Attack and Defense, +1 per five hero levels, capped at +9 |
+| **Damacon** | **Gold Sniffer** | Weekly Water Wheel, Mystical Garden and Windmill payouts grant extra of the resource paid. The extra uses the original payout separately from Estates. Gold rounds down to a multiple of ten. | Gold +25%, +1.25 percentage points per further level, capped at +50%. Other resources +1, plus 1 per ten levels |
+| **Gunnar** | **Running Start** | At combat entry, every full quarter of his daily land Movement still remaining grants his army +1 Speed and an Initiative bonus for round 1. The snapshot precedes combat-start effects. | Initiative +5% per step, +0.5 percentage points per further level, capped at +15% per step |
+| **Synca** | **Toxic Sting** | Manticore and Scorpicore primary physical melee hits can apply physical Poison after positive body Health loss. Ordinary retaliation qualifies and native paralysis keeps its ordinary effect. | Chance 20%, +1 percentage point per further level, capped at 40% |
+| **Alamar** | **Plaguebearer** | His Plague excludes his own stacks when spreading and deals more damage. | +3% per hero level, capped at +60% |
+| **Jeddite** | **Soul Binder** | Soul Chain links extra secondary victims and deals stronger echo damage. | +1 victim per five levels. Echo +3% per hero level, capped at +60% |
+| **Geon** | **Mindtap** | When an enemy hero casts a spell Geon knows, he recovers a share of its Mana cost within his normal capacity. | 25%, +2.5 percentage points per further level, capped at 75% |
+| **Deemer** | **Stonefall** | Land Mine and Meteor Shower deal more Spell Power damage. He starts with Land Mine and learns Meteor Shower at level 10. | +3% per hero level, capped at +60% |
+| **Sephinroth** | **Crystallized Mana** | After a completed combat, win or lose, she gains Crystal from net Mana actually spent, including Double Cast and refunds. | 1 Crystal per 20 Mana, threshold −0.5 per further level to a minimum of 10, capped at 5 Crystal per combat |
+| **Darkstorn** | **Iron and Shadow** | An enemy stack he targets with a Shadow spell takes extra physical damage from his creatures until the round ends. | 10%, +1 percentage point per further level, capped at 30% |
+
+Dace and Shakti keep their effects with the +3% rule. Jaegar and Malekith retain their own scaling. Campaign Mutare and Mutare Drake keep their preceding rules.
+
+Alamar starts with Plague, Jeddite with Soul Chain and Deemer with Land Mine. Jaegar starts with Mysticism, Darkstorn with Intelligence and Lorelei with Scouting. Other starting fields stay as authored.
 
 ## Creature specialties
 

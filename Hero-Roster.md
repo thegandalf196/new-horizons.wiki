@@ -131,6 +131,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 
 ## Dungeon
 
+**0.94.0 Beta 8** changes these starts for fresh games. Alamar starts with Plague, Jeddite with Soul Chain and Deemer with Land Mine. Jaegar starts with Mysticism, Darkstorn with Intelligence and Lorelei with Scouting. Other starting fields stay as authored. See the [specialty reference](Heroes#0940-beta-8-dungeon-specialties) and [matching prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.8).
+
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
 | **Lorelei** | Overlord | Basic [Shroud of Nighon](Skills-Faction#shroud-of-nighon); Basic [Logistics](Skills-Adventure#logistics) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |

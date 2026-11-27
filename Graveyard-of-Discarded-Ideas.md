@@ -837,6 +837,10 @@ The other 0.88.1 forms are **(unverified)**.
 
 ---
 
+### Geon’s Occult Scholar on the Beta
+
+In [0.94.0 Beta 8](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.8), Mindtap replaces Geon’s Learning-core XP specialty in fresh games. When an enemy hero casts a spell he knows, Geon gains a level-scaled share of its Mana cost. Earlier worlds retain their captured Occult Scholar rule. The new identity gives him a distinct combat role.
+
 ## Designed but never released
 
 These were accepted designs that were replaced before any public build had
