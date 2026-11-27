@@ -177,6 +177,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 
 ## Fortress
 
+**0.94.0 Beta 10** changes these starts for fresh games. Rosic starts with Mysticism. Voy starts with Heavenly Gale, and Merist with Regeneration. Other starting fields stay as authored. See the [specialty reference](Heroes#0940-beta-10-fortress-specialties) and [matching prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.10).
+
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
 | **Bron** | Beastmaster | Basic [Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire); Basic [Armorer](Skills-Martial#armorer) | Thick Hide ([Bulwark of the Mire](Skills-Faction#bulwark-of-the-mire)) |

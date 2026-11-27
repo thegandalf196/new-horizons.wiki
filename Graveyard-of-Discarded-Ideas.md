@@ -849,6 +849,12 @@ In [0.94.0 Beta 9](https://github.com/thegandalf196/new-horizons/releases/tag/v0
 
 From Beta 9, Spirit Teacher increases Mentor’s experience award to other heroes with level scaling. Its preceding Learning-core XP bonus stays with historical captures. The change gives her specialty an individual teaching focus.
 
+### Fortress specialties retired from new Beta captures
+
+[0.94.0 Beta 10](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.10) gives Tiva Diligent Student, Verdish Mending and Alkin Stone Gaze. Tiva’s Swamp Seer granted Learning-core XP and XP from selected permanent primary-stat rewards. Verdish’s Herbal Surgeon strengthened First Aid Tent creature healing and Regeneration. Alkin’s inactive Iron Hide direction protected against the first qualifying physical melee hit each round.
+
+The new identities provide permanent Knowledge growth, post-victory living-creature restoration and stronger native Death Stare. Historical captured identities retain their readers. Their former effects remain documented here for older games.
+
 ## Designed but never released
 
 These were accepted designs that were replaced before any public build had

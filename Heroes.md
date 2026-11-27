@@ -74,7 +74,7 @@ Orun spent ages beside a shattered elemental gateway, gathering Wisps scattered 
 | **Orun** | **Prismatic Vanguard** | Wisps and Greater Wisps deal +20% physical attack damage during their first real activation of the combat. Waiting or Defending uses it up. |
 | **Clavius** | **Lord of the Crypts** | While he is [steward](Skills-Adventure#estates) of a Necropolis town, its Skeleton dwelling grows by 1 more creature per week for each of his levels. Skeletons and Skeleton Warriors share this growth at their normal price. Replaces his daily Gold. |
 
-Lorelei receives the revised [Feathered Feint in Beta 8](#0940-beta-8-dungeon-specialties). Alkin's Iron Hide remains inactive until the Fortress revision.
+Lorelei receives the revised [Feathered Feint in Beta 8](#0940-beta-8-dungeon-specialties). Alkin receives [Stone Gaze in Beta 10](#0940-beta-10-fortress-specialties).
 
 ## 0.94.0 Beta 1: Rampart specialties
 
@@ -212,6 +212,30 @@ Gird retains Primal Formula. Gurnisson, Gretchin and Tyraxor retain their effect
 Jabarkas starts with Bloodrage, Offense and Spearhead. Dessa starts with Bloodrage, Offense and Pursuit. Vey takes Rally, Terek takes Tactics and Confusion, and Zubin takes Pyromancer. Dessa’s biography uses her authored female identity.
 
 Yog’s Staffbreaker uses the owner-supplied axe-and-staff icon.
+
+## 0.94.0 Beta 10 Fortress specialties
+
+**Beta only.** These rules apply to fresh games using the Fortress revision. Earlier worlds retain their captured specialties. Initial values are at hero level 1. Growth is per further level except explicit level thresholds and formulas. The **+3% rule** increases a flat coefficient by 3% of its level-1 value per further level, within its ordinary caps and rounding. Values remain provisional balance. The [companion prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.10) provides this version’s packages.
+
+| Hero | Specialty | Effect | Value by level |
+| --- | --- | --- | --- |
+| **Bron** | **Petrifying Blood** | Once per round per Basilisk stack, the first enemy physical melee hit that deals damage triggers a petrification attempt on the attacker. | Native chance +1 percentage point per hero level, capped at +20 |
+| **Drakon** | **Gnoll Harriers** | Gnolls and Gnoll Marauders deal extra melee damage to a target that moved voluntarily this round. | 20%, with the +3% rule |
+| **Wystan** | **Marsh Sharpshooter** | Lizardmen and Lizard Warriors ignore the long-range penalty and deal extra ranged damage. | +10%, with the +3% rule |
+| **Tazar** | **Holdout** | Strengthens only Bulwark of the Mire’s physical protection for Defending stacks. Its pre-emption and reflection use their ordinary formulas. | Protection term +20%, with the +3% rule and ordinary 75% total protection cap |
+| **Alkin** | **Stone Gaze** | Improves his Gorgon family’s native Death Stare chance. | +5 percentage points, +0.5 per further level, capped at +15 |
+| **Korbac** | **Evasive Flight** | Serpent and Dragon Flies take less damage from the ordinary retaliation to their strike for each hex voluntarily flown. | 3% per hex, with the +3% rule |
+| **Gerwulf** | **Trapping Shot** | Damaging Ballista hits apply physical Cripple for three rounds. Reapplication refreshes one strongest effect. | −3 Speed, −4 from level 10 and −5 from level 20 |
+| **Broghild** | **Wyvern’s Prey** | Wyverns gain native Poison and Wyvern Monarchs have doubled potency. | Initial potency and per-activation increase follow the +3% rule |
+| **Mirlanda** | **Withering Hex** | Frailty removes more Creature Defense and also reaches adjacent enemy stacks at half strength. | Strip +3% per hero level, capped at +60% |
+| **Voy** | **Wind Witch** | Her creatures gain combat Speed and her sea Movement increases by 20%. War machines keep their ordinary Speed. | +1 Speed, +2 from level 15 |
+| **Verdish** | **Mending** | After victory, restores a share of each eligible living stack’s losses, rounded down per stack, using the surviving army or held original slot. Undead, summons and war machines are excluded. | 5%, +0.5 percentage points per further level, capped at 15% |
+| **Merist** | **Hydra Keeper** | Hydra and Chaos Hydra stacks recover HP each round based on their battle-start total HP. Ordinary healing may restore creatures up to the battle-start count. | 5%, +0.25 percentage points per further level, capped at 10% |
+| **Tiva** | **Diligent Student** | Gains extra permanent Knowledge on each level-up. | +2 Knowledge per level-up, +3 from level 10 |
+
+Rosic, Styg and Andra retain their existing specialties and scaling. Campaign heroes keep their preceding rules.
+
+Rosic starts with Mysticism. Voy starts with Heavenly Gale, and Merist with Regeneration. Other starting fields stay as authored.
 
 ## Creature specialties
 
