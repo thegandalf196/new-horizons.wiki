@@ -237,6 +237,33 @@ Rosic, Styg and Andra retain their existing specialties and scaling. Campaign he
 
 Rosic starts with Mysticism. Voy starts with Heavenly Gale, and Merist with Regeneration. Other starting fields stay as authored.
 
+## 0.94.0 Beta 11 Conflux specialties
+
+**Beta only.** These rules apply to fresh games using the Conflux revision. Earlier worlds retain their captured specialties. Initial values are at hero level 1. Growth is per further level except explicit level thresholds and formulas. The **+3% rule** increases a flat coefficient by 3% of its level-1 value per further level, within its ordinary caps and rounding. Values remain provisional balance. The [companion prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.11) provides this version’s packages.
+
+| Hero | Specialty | Effect | Value by level |
+| --- | --- | --- | --- |
+| **Veyra** | **Prismatic Screen** | Friendly ordinary creature stacks adjacent to same-army Wisps or Greater Wisps take less direct magical damage. Screens do not stack. | 15%, with the +3% rule |
+| **Thunar** | **Stonecaller** | Earth and Magma Elementals become shooters with 12 shots and no melee penalty. Their ranged damage grows. | Ranged damage +1% per hero level, capped at +30% |
+| **Ignissa** | **Emberbrand** | Fire and Plasma Elementals apply Emberbrand on primary melee hits, including retaliation. | 20% burn coefficient, with the +3% rule |
+| **Lacus** | **Undertow** | Water and Ice Elementals gain Creature Defense each time an ordinary strike hits them, uncapped for that combat. | +1 per hit, +2 from level 15 |
+| **Orun** | **Prismatic Vanguard** | Wisps and Greater Wisps deal extra physical damage during their first real activation. Waiting or Defending uses up the bonus. | 20%, with the +3% rule |
+| **Erdamon** | **Earthshaper** | Earth and Magma Elementals gain maximum HP and Creature Defense, including legally summoned stacks. HP adds to Greater Essence. | Starts at +20% HP and +2 Defense. Both follow the +3% rule |
+| **Fiur** | **Living Inferno** | Voluntary movement by Fire and Plasma Elementals leaves their ordinary Fire trails. | Trail damage follows the +3% rule |
+| **Kalt** | **Rising Tide** | Each native Water or Ice Elemental stack gains temporary creatures at round start. Borrowed forms pause growth without backpay. | 1 per round, +1 per ten hero levels |
+| **Luna** | **Wall of Flame** | Fire Wall lasts one more round and deals more Spell Power damage. | Damage +3% per hero level, capped at +60% |
+| **Brissa** | **Battle-Tested** | Victories grant permanent Spell Power recorded on her hero. Defeat, retreat and surrender grant none. | +1 per victory, total capped at 2 × hero level |
+| **Ciele** | **Avlee’s Gift** | Pixies and Sprites gain physical and magical protection, extra retaliations, +1 Speed and extra damage. | Protection 10%, +1 percentage point per further level, capped at 30%. Extra retaliations 1, 2 from level 10 and 3 from level 20. Damage 15%, with the +3% rule |
+| **Labetha** | **Earthsinger** | Earthquake and Quicksand gain stronger Spell Power effects. Her own Quicksand holds trapped stacks longer while they can still attack adjacent enemies, shoot or cast. Quicksand holds a stack when it enters the Quicksand, not again while it stays there. | Potency +3% per hero level, capped at +60%. Extra hold 1 round, 2 from level 10 and 3 from level 20 |
+| **Inteus** | **Child of Flame** | Firebirds gain one native 20% Rebirth. Phoenixes retain their native Rebirth with a larger share. | Phoenix bonus +1 percentage point per hero level, capped at +20 |
+| **Aenain** | **Storm Herald** | Air Elementals become shooters with 12 shots. Ranged hits by Air or Storm Elementals chain to the nearest enemy not yet hit, keeping the shot’s full damage roll. Jumps spend no extra ammunition and trigger no retaliation. | 1 jump, 2 from level 10 and 3 from level 20 |
+| **Gelare** | **Wise Benefactor** | Newly learned spells grant Gold. The reward uses the spell’s level and rounds down after the full calculation. Initial spellbook grants give no reward, while genuine day-one acquisitions qualify. | 250 Gold × spell level, +5% of the base reward per further hero level |
+| **Grindan** | **Gold Nose** | Gold piles yield extra Gold based on the original pile, separately from other reward multipliers. | 50%, +2.5 percentage points per further level, capped at 100% |
+
+The displayed names remain Veyra for Pasis and Orun for Monere. Plasma Elementals retain the renamed Energy Elemental identity.
+
+Kalt takes Magma Weapons, Fiur Pursuit, Inteus Elemental Conduit, Ciele Cryomancer, Brissa Stormcaller, Gelare Scholar and Grindan Supervisor. Brissa starts with Elemental Attunement and Havoc, Gelare with Elemental Attunement and Learning. Starting spells are Lightning Bolt for Brissa, Ice Bolt for Ciele, Earthquake for Labetha, Fireball for Inteus and Regeneration for Aenain.
+
 ## Creature specialties
 
 These 34 ordinary creature-specialist entries are distinct from the bespoke specialties below. All seven ordinary army slots accept any legal creature type and count. Retired specialist placement exceptions are unnecessary; creature tiers and other specialty effects remain unchanged. Selected artwork remains provisional.

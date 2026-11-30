@@ -200,6 +200,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 
 ## Conflux
 
+**0.94.0 Beta 11** changes these starts for fresh games. Kalt takes Magma Weapons, Fiur Pursuit, Inteus Elemental Conduit, Ciele Cryomancer, Brissa Stormcaller, Gelare Scholar and Grindan Supervisor. Brissa starts with Elemental Attunement and Havoc, Gelare with Elemental Attunement and Learning. Starting spells are Lightning Bolt for Brissa, Ice Bolt for Ciele, Earthquake for Labetha, Fireball for Inteus and Regeneration for Aenain. See the [specialty reference](Heroes#0940-beta-11-conflux-specialties) and [matching prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.11).
+
 Veyra and Orun retain the existing Pasis and Monere hero identities. See their
 [updated portraits and biographies](Heroes#conflux-identities-and-portraits).
 

@@ -780,6 +780,8 @@ In [0.94.0 Beta 7](https://github.com/thegandalf196/new-horizons/releases/tag/v0
 - **Since 0.92.1:** Focus Magic grants 10 percentage points more ranged damage.
 - **Why:** Focus Magic itself was redesigned, so the specialty followed.
 
+On [0.94.0 Beta 11](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.11), Brissa’s fresh-game specialty becomes Battle-Tested. Terek already changes to Strongman on Beta 9, while Cyra retains Focus Magic. Historical worlds keep their captured specialty.
+
 ### Zubin
 
 - **Old specialty:** Focus Magic: +20% to its Spell Power parts (Focus Magic
