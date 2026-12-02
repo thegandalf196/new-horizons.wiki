@@ -9,7 +9,7 @@ Light gains several distinct defenses instead of relying on the old Shield, Air 
 | Spell | Level; Mana | What it does |
 | --- | --- | --- |
 | **Bless** | I; 4 / 3 | One friendly stack uses its natural maximum creature damage. It no longer gains the old Advanced-rank extra damage point. Ordinary duration is `min(4, 2 + floor(P / 80))` rounds. Expert proficiency alone does not make it a mass spell. |
-| **Cure** | I; 4 | Heals `25 + 1.5 × P` HP among surviving creatures and can remove one chosen eligible physical affliction, including Poison, Disease or Frozen. It does not resurrect casualties or serve as a general magical Dispel. |
+| **Cure** | I; 4 | On Stable, heals `25 + 1.5 × P` HP among surviving creatures and can remove one chosen eligible physical affliction, including Poison, Disease or Frozen. **Beta 12:** removes one random eligible physical affliction, then spends its healing pool on wounds and permanently restoring eligible casualties. A stack needing only affliction removal is eligible. See [field healing](Combat#field-healing-and-faction-equipment-beta). |
 | **Sanctuary** | I; 5 | Protects one friendly stack from deliberate enemy creature attacks and hostile single-target spells until it next acts. Area and indirect effects still reach it. Moving, attacking or using an offensive ability ends protection; Wait and Defend preserve it. |
 | **Holy Armor** | II; 8 | Gives one friendly stack `min(60%, 30% + 0.20% × P)` Magical Damage Reduction for 2 rounds. It reduces magical damage; it does not prevent non-damaging spells. |
 | **Guardian Spirit** | II; 8 | Gives one friendly stack a separate `50 + 2 × P` protective HP pool for 2 rounds. Physical creature damage consumes this pool before creature HP. Spell damage bypasses it. |

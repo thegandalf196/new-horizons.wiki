@@ -99,6 +99,37 @@ Version 0.91 distinguishes **Leadership** (stack damage efficiency), **Authority
 | Expert | **Fortification Engineer** | When defending a fortified town, defensive towers use 125% of the hero's Siege rating and may be manually targeted. |
 | Expert | **Counter-Battery** | Ballistae and defensive towers may target enemy war machines and deal +50% final damage against them. |
 
+**0.94.0 Beta 12:** on the Beta, War Machines governs the Ballista, the Catapult and town towers. Surgeon, Battlefield Medic, Field Workshop and the old Quartermaster perk move to the new [Quartermaster](#quartermaster-beta) Skill, the last one as **Ready Reserves**, and Fortification Engineer is no longer offered. War Machines gains Ballista perks that work with your spells:
+
+| Tier | Perk | Effect |
+| --- | --- | --- |
+| Basic | **Spell-Marked Quarry** | Ballista shots deal +25% damage to an enemy stack affected by one of your harmful spells. |
+| Basic | **Spell Conduit** | Each round, your Ballista's first hit makes your next spell that round cost 2 less Mana, to a minimum of 1. |
+| Advanced | **Mana Bolts** | Your Ballista's first hit each round restores 2 Mana, plus 1 per 20 Siege. |
+| Advanced | **Runic Bolts** | Half of each Ballista shot's damage becomes Magic damage that ignores Creature Defense. |
+| Expert | **Arcane Volley** | Once per round, after you cast a single-target damage spell on an enemy stack, your Ballista fires a free bolt at it at 50% damage. |
+
+## Quartermaster (Beta)
+
+**0.94.0 Beta 12.** **Availability:** All heroes. Vulnavia, Rion, Gem and Verdish start with Basic Quartermaster and Surgeon.
+
+**Ranks:** Gain **+20 / +40 / +60 Supply** in total. Supply drives every [faction Ammo Cart and First Aid Tent](Combat#field-healing-and-faction-equipment-beta) formula, including the Royal Supply Wagon's rate, while Siege still drives the Ballista, Catapult and town towers. The hero window shows Supply beside Siege. Basic rank gives direct control of the First Aid Tent; without it the Tent picks its own patients.
+
+| Tier | Perk | Effect |
+| --- | --- | --- |
+| Basic | **Surgeon** | First Aid Tent healing also removes one physical affliction, prioritizing Poison, Disease and Bleeding. |
+| Basic | **Swift Orderlies** | Your First Aid Tent's Initiative rises from 5 to 8. |
+| Basic | **Reinforced Pavilion** | Your First Aid Tent has 50% more maximum HP. |
+| Basic | **Well-Stocked** | Your Ammo Cart holds 4 Stores instead of 3, and a newly bought Cart comes full. |
+| Advanced | **Battlefield Medic** | Your First Aid Tent gains 50% more casualty restoration from the treatment left after healing wounds. |
+| Advanced | **Field Workshop** | Your First Aid Tent can repair surviving friendly War Machines and town fortifications with its normal healing; destroyed machines and structures remain destroyed. |
+| Advanced | **Ready Reserves** | Once per combat, while your Cart has a Store, the first allied Ballista, Catapult or Tent to finish an activation acts again at 50%. |
+| Advanced | **Forager** | Refilling Cart Stores costs half. After a won battle, an empty Cart regains 1 Store for free. |
+| Expert | **Triage** | After treating its patient, your Tent treats the most injured other eligible friendly stack at 50% effectiveness. The second treatment cannot trigger Triage again. |
+| Expert | **Supply Line** | Cart benefits limited to the first use each round apply to the first two; standing Cart benefits (Prism, Obelisk, Muster Drum, Reliquary and Wagon) gain 25%. |
+
+Heroes in saves started on an earlier Beta 12 build adopt Quartermaster on load: their moved perks follow them at the rank they need, and War Machines keeps its rank.
+
 ## Discipline
 
 **Availability:** All heroes.

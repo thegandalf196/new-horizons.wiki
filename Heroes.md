@@ -264,6 +264,20 @@ The displayed names remain Veyra for Pasis and Orun for Monere. Plasma Elemental
 
 Kalt takes Magma Weapons, Fiur Pursuit, Inteus Elemental Conduit, Ciele Cryomancer, Brissa Stormcaller, Gelare Scholar and Grindan Supervisor. Brissa starts with Elemental Attunement and Havoc, Gelare with Elemental Attunement and Learning. Starting spells are Lightning Bolt for Brissa, Ice Bolt for Ciele, Earthquake for Labetha, Fireball for Inteus and Regeneration for Aenain.
 
+## 0.94.0 Beta 12 hero changes
+
+**Beta only.** These rules apply to fresh games on 0.94.0 Beta 12. Saved games keep the specialties and starts they captured. Values remain provisional balance. The [companion prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.12) provides this version’s packages.
+
+| Hero | Specialty | Effect | Value by level |
+| --- | --- | --- | --- |
+| **Astral** | **Spell Sculptor** | Replaces Practice Makes Perfect. When his single-target damage spell destroys its target, part of the excess damage strikes the nearest other enemy stack, which applies its normal magic defenses. His own area, chain and global damage spells deal less damage to his creatures. Each cast of a Double Cast spills separately. | Both effects 10% at level 1, +2% per further level, capped at 50% |
+| **Vulnavia** | **Embalmer** | New Necromancer who replaces Septienna in the Necropolis roster of new games; maps and campaigns that name Septienna keep her. While she carries an [Embalmer's Pavilion](Combat#field-healing-and-faction-equipment-beta), its treatment is stronger. Other Tents do not benefit. | 10% at level 1, +2% per further level, capped at 50% |
+| **Nagash** | **Hoarded Power** | Unchanged rules with its own specialty icon. A new game no longer grants a Buffer on the opening day: a fresh Nagash shows 25/25 Mana on day 1, and the Buffer grows from day 2 up to its cap. The hero window explains the nightly recovery and shows the current cap. | As in [Beta 7](#0940-beta-7-necropolis-specialties) |
+
+Astral starts with Magic Arrow instead of Phantom Army. Nagash starts with Basic Sorcery instead of Estates. Vulnavia starts with Basic Necromancy, Basic [Quartermaster](Skills-Martial#quartermaster-beta), the Surgeon perk and Plague; Rion, Gem and Verdish also take Basic Quartermaster and Surgeon instead of Basic War Machines and Surgeon.
+
+Every fresh default hero now lists the Faction Skill first among the starting Skills; Nagash, for example, shows Necromancy before Sorcery. Vokial, Ignatius, Pyre, Fafner, Lorelei, Arlach, Synca, Bron and Oris show the icon made for their current specialty in the hero window.
+
 ## Creature specialties
 
 These 34 ordinary creature-specialist entries are distinct from the bespoke specialties below. All seven ordinary army slots accept any legal creature type and count. Retired specialist placement exceptions are unnecessary; creature tiers and other specialty effects remain unchanged. Selected artwork remains provisional.

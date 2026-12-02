@@ -6,6 +6,8 @@ These are the ordinary new-game development starts for **all 144 standard heroes
 
 Tables describe Stable 0.92.8. Each faction’s Beta paragraph gives its changed starts.
 
+**0.94.0 Beta 12:** every fresh default hero lists the Faction Skill first among the starting Skills. Skills, ranks and perks are unchanged, and saved heroes keep their order. Rion, Gem and Verdish start with Basic [Quartermaster](Skills-Martial#quartermaster-beta) and Surgeon instead of Basic War Machines and Surgeon. See the [Beta 12 hero changes](Heroes#0940-beta-12-hero-changes) and [matching prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.12).
+
 Explicit scenario-authored advancement and valid progressed heroes can differ. Version 0.92.3 accepts supported format-1164 saves and preserves their captured starting policy; loading older supported heroes does not add the new default perk or spellbook. Earlier formats need their matching executable. This roster does not list starting armies, spellbooks/equipment, biographies or every specialty; see [Heroes and specialties](Heroes) for the currently documented individual effects. Campaign-only and special heroes are outside this standard roster.
 
 Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Academy](Hero-Roster#academy) · [Inferno](Hero-Roster#inferno) · [Necropolis](Hero-Roster#necropolis) · [Dungeon](Hero-Roster#dungeon) · [Stronghold](Hero-Roster#stronghold) · [Fortress](Hero-Roster#fortress) · [Conflux](Hero-Roster#conflux).
@@ -62,6 +64,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 
 ## Academy
 
+**0.94.0 Beta 12:** fresh Astral starts with Magic Arrow instead of Phantom Army. See [Spell Sculptor](Heroes#0940-beta-12-hero-changes).
+
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
 | **Piquedram** | Battle Mage | Basic [Logistics](Skills-Adventure#logistics); Basic [Metamagic](Skills-Faction#metamagic) | Pathfinding ([Logistics](Skills-Adventure#logistics)) |
@@ -109,6 +113,8 @@ Each fresh hero below starts with the one authored Basic perk shown. Other legal
 ## Necropolis
 
 **0.94.0 Beta 7** changes these starts for fresh games. Nagash starts with Soul Drinker, Seth with Historian, Vidomina with Death March and Aislinn with Concentration. Aislinn starts with Life Drain instead of Meteor Shower. Their other starting Skills stay as authored. See the [specialty reference](Heroes#0940-beta-7-necropolis-specialties) and [matching prerelease](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.7).
+
+**0.94.0 Beta 12:** Vulnavia replaces Septienna in fresh default rosters. She is a Necromancer with Basic Necromancy, Basic [Quartermaster](Skills-Martial#quartermaster-beta), the Surgeon perk and Plague; maps and campaigns that name Septienna keep her. Nagash starts with Basic Necromancy and Basic Sorcery instead of Estates. See the [Beta 12 hero changes](Heroes#0940-beta-12-hero-changes).
 
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
