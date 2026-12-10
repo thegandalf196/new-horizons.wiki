@@ -24,12 +24,12 @@ The starting values below are the class base at level 1, before individual bonus
 | Stronghold | **Shaman** | Magic | 45 / 5 / 30 / 20 | +9 / +1 / +6 / +4 |
 | Fortress | **Beastmaster** | Might | 35 / 55 / 5 / 5 | +7 / +11 / +1 / +1 |
 | Fortress | **Witch** | Magic | 5 / 15 / 20 / 60 | +1 / +3 / +4 / +12 |
-| Conflux | **Planeswalker** | Might | 35 / 20 / 30 / 15 | +7 / +4 / +6 / +3 |
+| Conflux | **Avatar** | Might | 35 / 20 / 30 / 15 | +7 / +4 / +6 / +3 |
 | Conflux | **Elementalist** | Magic | 5 / 5 / 60 / 30 | +1 / +1 / +12 / +6 |
 
 ## Class names and hero swaps
 
-Academy's former Alchemist class is named **Battle Mage**. Stronghold's former Battle Mage class is named **Shaman**. Inferno's former Demoniac and Heretic classes are named **Tyrant** and **Cultist**.
+Academy's former Alchemist class is named **Battle Mage**. Stronghold's former Battle Mage class is named **Shaman**. Inferno's former Demoniac and Heretic classes are named **Tyrant** and **Cultist**. Conflux's former Planeswalker class is named **Avatar** (from 0.94.0 Beta 19).
 
 **Halon is a Battle Mage and Thane is a Wizard.** The [hero roster](Hero-Roster#academy) places them with their current classes, rather than leaving them in their old class groups.
 
@@ -45,7 +45,7 @@ Both kinds can learn Authority. Leadership uses actual martial class growth M = 
 | Cleric | 875 | 45 |
 | Ranger | 1,550 | 90 |
 | Druid | 725 | 35 |
-| Battle Mage (Tower) | 1,250 | 70 |
+| Battle Mage (Academy) | 1,250 | 70 |
 | Wizard | 650 | 30 |
 | Tyrant | 1,625 | 95 |
 | Cultist | 875 | 45 |
@@ -57,5 +57,5 @@ Both kinds can learn Authority. Leadership uses actual martial class growth M = 
 | Shaman (Stronghold) | 1,250 | 70 |
 | Beastmaster | 1,850 | 110 |
 | Witch | 800 | 40 |
-| Planeswalker | 1,325 | 75 |
+| Avatar | 1,325 | 75 |
 | Elementalist | 650 | 30 |

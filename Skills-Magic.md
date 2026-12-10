@@ -216,6 +216,6 @@ Fresh Halon starts with Basic Warcasting and Basic Metamagic, the authored **Unr
 | Expert | **Grand Convergence** | +15 points: 35% / 50% / 65%. |
 | Expert | **Unbroken Command** | An Order stays on its warcast stacks until each finishes its next activation. |
 
-Heroes whose class is balanced between might and magic are offered it most often (Alchemists, Battle Mages and Planeswalkers most of all); every class can get it. No hero starts with it. The combat log says how much Warcasting strengthened each Order, and the creature window shows **Warcast** and **Exposed**. Computer opponents count the bonus when they pick Orders. Numbers are provisional.
+Heroes whose class is balanced between might and magic are offered it most often (Battle Mages, Shamans and Avatars most of all); every class can get it. No hero starts with it. The combat log says how much Warcasting strengthened each Order, and the creature window shows **Warcast** and **Exposed**. Computer opponents count the bonus when they pick Orders. Numbers are provisional.
 
 [All Skills](Skills) · [Progression and offering rules](Progression#skills-and-perk-tiers)

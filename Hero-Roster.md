@@ -213,14 +213,14 @@ Veyra and Orun retain the existing Pasis and Monere hero identities. See their
 
 | Hero | Class | Starting Skills | Starting perks |
 | --- | --- | --- | --- |
-| **Veyra** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Water Veil ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
-| **Thunar** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Armorer](Skills-Martial#armorer) | Storm Bolts ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
-| **Ignissa** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Magma Weapons ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
-| **Lacus** | Planeswalker | Basic [Battlecraft](Skills-Martial#battlecraft); Basic [Elemental Attunement](Skills-Faction#elemental-attunement) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
-| **Orun** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Logistics](Skills-Adventure#logistics) | Magma Weapons ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
-| **Erdamon** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Armorer](Skills-Martial#armorer) | Magma Weapons ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
-| **Fiur** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Magma Weapons ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
-| **Kalt** | Planeswalker | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Discipline](Skills-Martial#discipline) | Storm Bolts ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
+| **Veyra** | Avatar | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Water Veil ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
+| **Thunar** | Avatar | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Armorer](Skills-Martial#armorer) | Storm Bolts ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
+| **Ignissa** | Avatar | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Magma Weapons ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
+| **Lacus** | Avatar | Basic [Battlecraft](Skills-Martial#battlecraft); Basic [Elemental Attunement](Skills-Faction#elemental-attunement) | Tactics ([Battlecraft](Skills-Martial#battlecraft)) |
+| **Orun** | Avatar | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Logistics](Skills-Adventure#logistics) | Magma Weapons ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
+| **Erdamon** | Avatar | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Armorer](Skills-Martial#armorer) | Magma Weapons ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
+| **Fiur** | Avatar | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Offense](Skills-Martial#offense) | Magma Weapons ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
+| **Kalt** | Avatar | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Discipline](Skills-Martial#discipline) | Storm Bolts ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
 | **Luna** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Pyromancer ([Havoc Magic](Skills-Magic#havoc-magic)) |
 | **Brissa** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Nature Magic](Skills-Magic#nature-magic) | Herbalist ([Nature Magic](Skills-Magic#nature-magic)) |
 | **Ciele** | Elementalist | Basic [Elemental Attunement](Skills-Faction#elemental-attunement); Basic [Havoc Magic](Skills-Magic#havoc-magic) | Elemental Conduit ([Elemental Attunement](Skills-Faction#elemental-attunement)) |
