@@ -21,6 +21,19 @@ Physical-only Defense belongs in **Defense Skill**, with help distinguishing phy
 
 Active Orders appear beneath the animated creature portrait with their own Order icons and duration help. Prayer cards use their matching prayer symbols in the **Hero** effects area. Creature ability cards also use symbols for their named effects, including Reach, Pass Through, elemental affinity and Freezing Touch. Spell-linked abilities use their associated spell artwork. Retired Assimilation slot-permission text is omitted under the current unrestricted-slot rules.
 
+### Combat statistics and Resistances (Beta)
+
+**0.94.0 Beta 23** replaces the readouts above with the values the battle uses:
+
+- **Melee Attack and Ranged Attack.** Every creature has both. A shooter uses Ranged Attack when it shoots and Melee Attack in melee; no shooter loses half its damage in melee. The creature window shows Attack as "melee / ranged".
+- **Melee, Ranged and Magic Resistance** have one row each. Each reduces damage of its kind by a percentage. All sources of one Resistance add up and the total is capped at 50%; penetration then removes up to 25 points from the capped value. The rows do not include protection that applies only to some attacks or situations, such as Defend or terrain.
+- **No spell is rejected.** Magic Resistance reduces spell damage. A hostile penalty such as Slow keeps the share Magic Resistance lets through, and an effect such as Blind loses that share of its duration, never below 1 round.
+- **Magic Shot.** Monks, Zealots, Magi, Arch Magi, Liches and Archliches (formerly Power Liches) shoot magic: the shot treats the target's Defense as 12, and only Magic Resistance reduces it. Magogs shoot like ordinary ranged creatures; their fireball area is unchanged.
+- **Spell Grounding.** Iron Golems (1), Gold Golems and Wisps (2), Diamond Golems and Greater Wisps (3) take no damage from hero spells of that level or lower. The spell's other effects still apply.
+- **Creature Resistances.** Stone Golems have 40 Magic Resistance, other Golems and Wisps 50, Dwarves 25, Battle Dwarves 35, Crystal Dragons 25, and Fire and Energy Elementals, Firebirds and Phoenixes 15. Living Armor has 50 Melee and Ranged Resistance and twice its former Health.
+- **Elemental immunities.** Elementals, Firebirds and Phoenixes are immune to damage of their element, not to a whole school. Fireball, Inferno and Armageddon still cannot target the Fire creatures; other hostile Fire spells reach them, weakened by their Magic Resistance. Efreets and Efreet Sultans keep full Fire immunity.
+- **Former chances, now certain.** A Faerie Dragon's Mirror Scales turn the first hostile single-target hero spell cast on it in each battle onto its nearest enemy stack.
+
 ## Recruitment dialogs
 
 The ordinary recruitment dialog keeps the creature name, portrait, quantity and prices without repeating its category in the title or around the portrait, or showing a destination-slot caption. Right-click creature information still shows **Core**, **Elite** or **Champion**. Ordinary seven-slot admission and recruitment pricing are unchanged.
