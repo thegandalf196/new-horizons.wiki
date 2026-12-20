@@ -10,8 +10,8 @@ New Horizons has two release tracks. Choose one as the launcher's **Version trac
 
 | Track | Current version | What it is |
 | --- | --- | --- |
-| **Stable** | [**0.94.0**](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0) | The ordinary release. It contains everything from the 0.93 and 0.94.0 betas listed below, so sections of these pages marked **Beta** now describe Stable too. It writes save format **1211** and reads **1209** and later; saves from 0.92.x do not load. |
-| **Beta** | [**0.94.0 Beta 26**](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.26) (`0.94.0-beta.26`) | The last prerelease before Stable 0.94.0, which is newer and adds fixes. The Beta track installs beside Stable and keeps its own saves and settings; the next beta will appear here. |
+| **Stable** | [**0.94.1**](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.1) | The ordinary release. It contains everything from the 0.93 and 0.94.0 betas listed below, so sections of these pages marked **Beta** now describe Stable too. 0.94.1 adds coloured firing marks in battle (green for a full-strength shot, yellow for a reduced one, grey where no shot is possible), two battle options that turn the firing marks and the attack-of-opportunity outlines on or off, and a **Range** row below Shots in the creature window (`8/4` = up to 8 hexes, full strength up to 4). It writes save format **1211** and reads **1209** and later; saves from 0.92.x do not load. |
+| **Beta** | [**0.94.0 Beta 26**](https://github.com/thegandalf196/new-horizons/releases/tag/v0.94.0-beta.26) (`0.94.0-beta.26`) | The last prerelease before Stable 0.94.0; Stable is newer and adds fixes. The Beta track installs beside Stable and keeps its own saves and settings; the next beta will appear here. |
 
 The earlier betas revised faction hero specialties. Later betas add regional systems.
 

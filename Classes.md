@@ -10,7 +10,7 @@ The starting values below are the class base at level 1, before individual bonus
 | --- | --- | --- | --- | --- |
 | Castle | **Knight** | Might | 30 / 45 / 10 / 15 | +6 / +9 / +2 / +3 |
 | Castle | **Cleric** | Magic | 10 / 15 / 30 / 45 | +2 / +3 / +6 / +9 |
-| Rampart | **Ranger** | Might | 35 / 35 / 15 / 15 | +7 / +7 / +3 / +3 |
+| Rampart | **Warden** | Might | 35 / 35 / 15 / 15 | +7 / +7 / +3 / +3 |
 | Rampart | **Druid** | Magic | 5 / 10 / 30 / 55 | +1 / +2 / +6 / +11 |
 | Academy | **Battle Mage** | Might | 30 / 20 / 20 / 30 | +6 / +4 / +4 / +6 |
 | Academy | **Wizard** | Magic | 5 / 5 / 45 / 45 | +1 / +1 / +9 / +9 |
@@ -29,7 +29,7 @@ The starting values below are the class base at level 1, before individual bonus
 
 ## Class names and hero swaps
 
-Academy's former Alchemist class is named **Battle Mage**. Stronghold's former Battle Mage class is named **Shaman**. Inferno's former Demoniac and Heretic classes are named **Tyrant** and **Cultist**. Conflux's former Planeswalker class is named **Avatar** (from 0.94.0 Beta 19).
+Rampart's former Ranger class is named **Warden**. Academy's former Alchemist class is named **Battle Mage**. Stronghold's former Battle Mage class is named **Shaman**. Inferno's former Demoniac and Heretic classes are named **Tyrant** and **Cultist**. Conflux's former Planeswalker class is named **Avatar** (from 0.94.0 Beta 19).
 
 **Halon is a Battle Mage and Thane is a Wizard.** The [hero roster](Hero-Roster#academy) places them with their current classes, rather than leaving them in their old class groups.
 
@@ -43,7 +43,7 @@ Both kinds can learn Authority. Leadership uses actual martial class growth M = 
 | --- | ---: | ---: |
 | Knight | 1,625 | 95 |
 | Cleric | 875 | 45 |
-| Ranger | 1,550 | 90 |
+| Warden | 1,550 | 90 |
 | Druid | 725 | 35 |
 | Battle Mage (Academy) | 1,250 | 70 |
 | Wizard | 650 | 30 |
