@@ -35,7 +35,7 @@ Rampart's former Ranger class is named **Warden**. Academy's former Alchemist cl
 
 Might classes can develop Warfare, while Magic classes can develop Wisdom. Neither that eligibility nor a class name adds an unlisted Skill to a hero's [authored ordinary start](Hero-Roster). Hero Attack and Defense do not automatically add to creature Attack and Defense; see [Hero attributes](Progression#hero-attributes).
 
-Both kinds can learn Authority. Leadership uses actual martial class growth M = Attack growth + Defense growth: starting500 + 75M and growth20 + 5M. See [Leadership efficiency](Progression#leadership-and-unrestricted-army-slots).
+Both kinds can learn Authority. Leadership uses actual martial class growth M = Attack growth + Defense growth: starting 500 + 75M and growth 20 + 5M. See [Leadership efficiency](Progression#leadership-and-unrestricted-army-slots).
 
 ## Leadership progression
 

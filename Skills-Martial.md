@@ -17,7 +17,7 @@ Version 0.91 distinguishes **Leadership** (stack damage efficiency), **Authority
 | Basic | **Pursuit** | After destroying an enemy stack in melee, the attacker's creature activation remains open for movement using its unused movement. It gains no additional attack. |
 | Basic | **Executioner** | Melee attacks deal +20% damage against stacks below 40% of maximum HP. |
 | Advanced | **Armor Piercer** | All melee attacks ignore 20% of the target's Creature Defense. |
-| Advanced | **Breakthrough** | Melee attacks ignore 50% of the damage reduction from Defend and other non-magical defensive states. |
+| Advanced | **Breakthrough** | Melee attacks against a Defending stack ignore 15 percentage points of its Melee Resistance. |
 | Advanced | **Cleave** | After a melee kill, automatically hit the adjacent enemy stack with the most total current HP for 50% normal damage. Once per activation; cannot trigger another Cleave. Ties use fixed battlefield hex order. |
 | Advanced | **Vengeance** | While Riposte! is active, each affected stack gains one additional retaliation for the round. |
 | Expert | **Relentless Assault** | Consecutive activations attacking the same enemy stack gain +10% damage, stacking to +30%. Attacking another target resets the bonus. |
@@ -27,20 +27,20 @@ Version 0.91 distinguishes **Leadership** (stack damage efficiency), **Authority
 
 **Availability:** All heroes.
 
-**Ranks:** Physical creature attacks and retaliations against your army deal **5% / 10% / 15% less damage**.
+**Ranks:** Your creatures gain **+5% / +10% / +15% Melee and Ranged Resistance**.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Shield Master** | Hold the Line! grants an additional +5 percentage points of physical damage reduction. |
-| Basic | **Iron Discipline** | Hold the Line! also reduces magical damage by half of its current physical damage-reduction value. |
+| Basic | **Shield Master** | Hold the Line! grants an additional +5% Melee and Ranged Resistance, and its ceiling rises to 20%. |
+| Basic | **Iron Discipline** | Hold the Line! also grants Magic Resistance equal to half of its Melee and Ranged Resistance, up to 10%. |
 | Basic | **Countercharge** | The pre-emptive attack granted by Brace! deals an additional +25 percentage points of normal damage, up to 100%. |
-| Basic | **Pavise** | When a friendly stack Defends, ranged physical creature damage against it is reduced by an additional 25%. |
-| Advanced | **Formation Fighting** | A stack adjacent to at least one friendly stack cannot be flanked and receives an additional 10% physical damage reduction. |
+| Basic | **Pavise** | A friendly stack that Defends gains +15% Ranged Resistance. |
+| Advanced | **Formation Fighting** | A stack adjacent to at least one friendly stack cannot be flanked and gains +5% Melee and Ranged Resistance. |
 | Advanced | **Unyielding** | Friendly stacks that are Defending or affected by Hold the Line! cannot be forcibly displaced by non-magical effects. |
 | Advanced | **Veteran** | At the beginning of its activation, a stack restores 15% of physical creature damage suffered since its previous activation, limited to surviving creatures. |
 | Advanced | **Defiant** | The first non-magical enemy effect each round that would prevent a friendly stack from retaliating is ignored. |
 | Expert | **Last Stand** | Once per combat, the first friendly stack that would die to a physical creature attack instead survives with one creature at 1 HP and immediately Defends. Does not protect clones or Phantom Integrity. If the attacker survives a lethal retaliation this way, its activation ends. |
-| Expert | **Bastion** | While Defending or under Hold the Line!, the first physical creature attack received each round deals 30% less final damage. |
+| Expert | **Bastion** | While Defending or under Hold the Line!, a stack gains +15% Melee and Ranged Resistance against the first creature attack it receives each round. |
 
 ## Archery
 
@@ -51,7 +51,7 @@ Version 0.91 distinguishes **Leadership** (stack damage efficiency), **Authority
 | Tier | Perk | Effect |
 | --- | --- | --- |
 | Basic | **Target Caller** | While Focus Fire! is active, friendly shooters gain an additional +5 percentage points of damage against the designated target and ignore all obstacle penalties. |
-| Basic | **Skirmisher** | A shooter may move up to half its Speed and then make a ranged attack at 75% normal damage during the same activation. |
+| Basic | **Skirmisher** | Your shooters do not provoke attacks of opportunity when moving away from enemies. |
 | Basic | **Point-Blank Shot** | Shooters may use their ranged attack against adjacent enemies without the ordinary adjacent-target ranged penalty, including while Focus Fire! is active. Distant-shot damage is unchanged. |
 | Basic | **Counterfire** | Once per round, after a shooter suffers ranged creature damage, it automatically makes a ranged attack against the attacker at 50% normal damage if the attacker is a legal target. |
 | Advanced | **Armor-Piercing Shot** | Ranged attacks ignore 20% of the target's Creature Defense. |
@@ -65,70 +65,60 @@ Version 0.91 distinguishes **Leadership** (stack damage efficiency), **Authority
 
 **Availability:** All heroes.
 
-**Ranks:** A stack that Waits gains **+5% / +10% / +15% physical damage** on its next attack or retaliation before round end. A stack that Defends gains an extra **5% / 10% / 15% physical creature-damage reduction** until its next activation.
+**Ranks:** A stack that Waits gains **+5% / +10% / +15% physical damage** on its next attack or retaliation before round end. A Defending stack gains **+5% / +10% / +15% Melee and Ranged Resistance** until its next activation.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
 | Basic | **Tactics** | The army's deployment area extends two additional battlefield rows forward, subject to scenario and siege restrictions. |
 | Basic | **Reserve** | When a stack takes its delayed activation after Waiting, it gains +2 Speed for that activation. |
-| Basic | **Entrench** | The additional physical damage reduction granted by Battlecraft when Defending increases by +5 percentage points. |
+| Basic | **Entrench** | The Melee and Ranged Resistance that Battlecraft grants to Defending stacks increases by 5%. |
 | Basic | **Overwatch** | A shooter that Waits automatically makes one 50%-damage ranged reaction against the first enemy that voluntarily moves into its range before the delayed activation, if that enemy is a legal target. Once per round. |
 | Advanced | **Pre-emptive Strike** | The first melee attack each round against a Defending friendly stack triggers a 50%-damage pre-emptive attack. This does not consume normal retaliation. |
 | Advanced | **Redeployment** | After both armies deploy, make one final relocation of a friendly stack within your legal deployment area, before the first creature acts. Uses the normal deployment controls. |
 | Advanced | **Passing Lines** | Friendly stacks may move through hexes occupied by friendly stacks, provided they end movement in a legal empty position. |
 | Advanced | **Rapid Response** | Once per round after an enemy creature activation ends, if friendly stacks are still Waiting, the waiting friendly stack scheduled latest in the current initiative order automatically takes its delayed activation next. |
 | Expert | **Grand Tactics** | Complete initial deployment after the opponent. If both heroes have Grand Tactics, keep the usual attacker-then-defender order. Does not change Redeployment or bypass scenario restrictions. Without Tactics, the ordinary one-row deployment area remains. |
-| Expert | **Battlefield Mastery** | Each round, the first eligible ordinary friendly stack to Wait or Defend receives double the Skill-rank bonus for that action. Other perk bonuses are not doubled; an ineligible war machine does not use this opportunity. |
+| Expert | **Battlefield Mastery** | Each round, the first eligible ordinary friendly stack to Wait or Defend gains +4 Defense until its next activation. The bonus counts in damage but is not added to the Defense shown on the stack. An ineligible War Machine neither receives nor uses this opportunity. |
 
 ## War Machines
 
 **Availability:** All heroes.
 
-**Ranks:** Gain **+20 / +40 / +60 Siege** in total. Basic rank also grants direct control of your war machines.
+**Ranks:** Gain **+20 / +40 / +60 Siege** in total. Basic rank also grants direct control of the hero's Ballista and Catapult. War Machines governs the Ballista, the Catapult and town towers; the First Aid Tent and Ammo Cart belong to [Quartermaster](#quartermaster). A [governor](Towns#governors-and-regional-projects) with this Skill adds **15% / 30% / 45%** of base work to fortification projects at each eligible dawn.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
 | Basic | **Master Gunner** | The Ballista fires twice during each activation. The second shot deals 60% normal damage and may target a different enemy. |
 | Basic | **Precision Bombardment** | The Catapult may target a specific wall section, gate, or defensive tower. An accuracy miss deals no damage instead of redirecting to another part; remaining shots stop once the selected part is destroyed. Accuracy and damage-quality rolls are unchanged. |
-| Basic | **Surgeon** | First Aid Tent healing also removes one physical affliction. Removal priority is Poison, then Disease, then Bleeding, then other eligible physical afflictions in order of application. |
-| Basic | **Quartermaster** | Once per combat, while the Ammo Cart survives, the first allied war machine other than the Ammo Cart to complete an activation immediately receives one additional activation at 50% effectiveness. |
+| Basic | **Spell-Marked Quarry** | Ballista shots deal +25% damage to an enemy stack affected by one of your harmful spells. |
+| Basic | **Spell Conduit** | Each round, your Ballista's first hit makes your next spell that round cost 2 less Mana, to a minimum of 1. This is a cost reduction, not a refund; an unused reduction expires at the end of the round. |
 | Advanced | **Piercing Bolts** | Ballista attacks ignore 50% of the target's Creature Defense. |
 | Advanced | **Breachmaker** | When your controlled Catapult destroys a wall or gate section, half the excess final damage, rounded down, hits the surviving adjacent outer-wall section with the least HP. Ties use fixed fortification order. This overflow happens once and is not multiplied by Siege again. |
-| Advanced | **Battlefield Medic** | After the First Aid Tent heals surviving creatures in its target stack, up to 50% of the Tent's calculated healing is automatically applied to restore casualties. The stack may not exceed its battle-start count. |
-| Advanced | **Field Workshop** | The First Aid Tent may repair surviving damaged allied war machines or friendly defended-town fortifications using its full normal Siege-scaled healing value, capped by missing HP. It does not restore fallen machines or rebuild destroyed structures. Normal troop healing remains unchanged. |
-| Expert | **Fortification Engineer** | When defending a fortified town, defensive towers use 125% of the hero's Siege rating and may be manually targeted. |
-| Expert | **Counter-Battery** | Ballistae and defensive towers may target enemy war machines and deal +50% final damage against them. |
+| Advanced | **Mana Bolts** | Your Ballista's first hit each round restores 2 Mana, plus 1 per 20 Siege (rounded down), never above your maximum Mana. |
+| Advanced | **Runic Bolts** | Half of each Ballista shot's damage becomes a separate Magic damage packet that ignores Creature Defense and is reduced by Magic Resistance; the other half stays physical. |
+| Expert | **Counter-Battery** | Ballistae and defensive towers may deliberately target enemy war machines and deal increased damage against them. Such a hit removes 2 hit markers from an Ammo Cart or First Aid Tent. |
+| Expert | **Arcane Volley** | Once per round, after you cast a single-target damage spell on an enemy stack that survives it, your surviving Ballista fires a free bolt at it at 50% damage. This does not spend the Ballista's activation, and Master Gunner does not repeat it. |
 
-**0.94.0 Beta 12:** on the Beta, War Machines governs the Ballista, the Catapult and town towers. Surgeon, Battlefield Medic, Field Workshop and the old Quartermaster perk move to the new [Quartermaster](#quartermaster-beta) Skill, the last one as **Ready Reserves**, and Fortification Engineer is no longer offered. War Machines gains Ballista perks that work with your spells:
+## Quartermaster
 
-| Tier | Perk | Effect |
-| --- | --- | --- |
-| Basic | **Spell-Marked Quarry** | Ballista shots deal +25% damage to an enemy stack affected by one of your harmful spells. |
-| Basic | **Spell Conduit** | Each round, your Ballista's first hit makes your next spell that round cost 2 less Mana, to a minimum of 1. |
-| Advanced | **Mana Bolts** | Your Ballista's first hit each round restores 2 Mana, plus 1 per 20 Siege. |
-| Advanced | **Runic Bolts** | Half of each Ballista shot's damage becomes Magic damage that ignores Creature Defense. |
-| Expert | **Arcane Volley** | Once per round, after you cast a single-target damage spell on an enemy stack, your Ballista fires a free bolt at it at 50% damage. |
+**Availability:** All heroes. Vulnavia and Gem start with Basic Quartermaster and Swift Orderlies; Rion and Verdish start with Basic Quartermaster and Reinforced Pavilion.
 
-## Quartermaster (Beta)
+**Ranks:** Gain **+20 / +40 / +60 Supply** in total. Supply drives every [faction Ammo Cart and First Aid Tent](Combat#field-healing-and-faction-equipment) formula, including the Royal Supply Wagon's rate, while Siege still drives the Ballista, Catapult and town towers. The hero window shows Supply beside Siege. Basic rank gives direct control of the First Aid Tent; without it the Tent picks its own patients.
 
-**0.94.0 Beta 12.** **Availability:** All heroes. Vulnavia, Rion, Gem and Verdish start with Basic Quartermaster and Surgeon.
-
-**Ranks:** Gain **+20 / +40 / +60 Supply** in total. Supply drives every [faction Ammo Cart and First Aid Tent](Combat#field-healing-and-faction-equipment-beta) formula, including the Royal Supply Wagon's rate, while Siege still drives the Ballista, Catapult and town towers. The hero window shows Supply beside Siege. Basic rank gives direct control of the First Aid Tent; without it the Tent picks its own patients.
+An Ammo Cart or First Aid Tent starts each battle with **4 hit markers plus 2 per 20 Supply**. Each landed melee strike removes 2 markers, a ranged strike or direct damaging spell removes 1, and Counter-Battery removes 2. Periodic damage removes none.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
-| Basic | **Surgeon** | First Aid Tent healing also removes one physical affliction, prioritizing Poison, Disease and Bleeding. |
+| Basic | **Quartermaster's Contacts** | The Blacksmith sells your Ammo Carts and First Aid Tents for 25% less. |
 | Basic | **Swift Orderlies** | Your First Aid Tent's Initiative rises from 5 to 8. |
-| Basic | **Reinforced Pavilion** | Your First Aid Tent has 50% more maximum HP. |
-| Basic | **Well-Stocked** | Your Ammo Cart holds 4 Stores instead of 3, and a newly bought Cart comes full. |
-| Advanced | **Battlefield Medic** | Your First Aid Tent gains 50% more casualty restoration from the treatment left after healing wounds. |
-| Advanced | **Field Workshop** | Your First Aid Tent can repair surviving friendly War Machines and town fortifications with its normal healing; destroyed machines and structures remain destroyed. |
-| Advanced | **Ready Reserves** | Once per combat, while your Cart has a Store, the first allied Ballista, Catapult or Tent to finish an activation acts again at 50%. |
-| Advanced | **Forager** | Refilling Cart Stores costs half. After a won battle, an empty Cart regains 1 Store for free. |
-| Expert | **Triage** | After treating its patient, your Tent treats the most injured other eligible friendly stack at 50% effectiveness. The second treatment cannot trigger Triage again. |
-| Expert | **Supply Line** | Cart benefits limited to the first use each round apply to the first two; standing Cart benefits (Prism, Obelisk, Muster Drum, Reliquary and Wagon) gain 25%. |
-
-Heroes in saves started on an earlier Beta 12 build adopt Quartermaster on load: their moved perks follow them at the rank they need, and War Machines keeps its rank.
+| Basic | **Reinforced Pavilion** | Your First Aid Tent has 2 more hit markers. |
+| Basic | **Well-Stocked** | Your Ammo Cart has 2 more hit markers. |
+| Advanced | **Medical Supplies** | Your First Aid Tent acts as if your Supply were 20 higher: its treatment and its faction effect use your Supply plus 20. Hit markers and other Supply uses are unchanged. |
+| Advanced | **Salvage Crew** | Once per combat, when your Ammo Cart or First Aid Tent is destroyed, the surviving other gains 4 current and maximum hit markers. |
+| Advanced | **Spare Parts** | The first damaging hit each combat on your Ammo Cart, and the first on your First Aid Tent, removes no hit markers. |
+| Advanced | **Ordnance Supplies** | Your Ammo Cart's faction effect acts as if your Supply were 20 higher. Hit markers and other Supply uses are unchanged. |
+| Expert | **Recovery Teams** | After any combat your hero survives (won, retreated from or surrendered), a destroyed Ammo Cart or First Aid Tent is restored. Without Recovery Teams a destroyed Cart or Tent is lost whatever the outcome. |
+| Expert | **Master Quartermaster** | +20 Supply, which raises your Cart's and Tent's hit markers and every Supply-scaled effect. |
 
 ## Discipline
 
@@ -153,7 +143,7 @@ Heroes in saves started on an earlier Beta 12 build adopt Quartermaster on load:
 
 **Availability:** All heroes.
 
-**Ranks:** Muster once per week in a friendly town. **Basic:** add 2 Core recruits to one Core dwelling. **Advanced:** 4 Core or 1 Elite. **Expert:** 6 Core, 2 Elite or 1 Champion. Choose one matching dwelling pool; this adds availability, not free troops.
+**Ranks:** Muster once per week in a friendly town. **Basic:** add 2 Core recruits to one Core dwelling. **Advanced:** 4 Core or 1 Elite. **Expert:** 6 Core, 2 Elite or 1 Champion. Choose one matching dwelling pool; this adds availability, not free troops. A [governor](Towns#governors-and-regional-projects) with this Skill adds **15% / 30% / 45%** of base work to dwelling development at each eligible dawn.
 
 | Tier | Perk | Effect |
 | --- | --- | --- |
@@ -181,13 +171,13 @@ Heroes in saves started on an earlier Beta 12 build adopt Quartermaster on load:
 | Basic | **Iron Will** | Friendly stacks affected by an Order that normally expires at the end of the round retain that Order through their next Creature Activation. |
 | Basic | **Battle Plan** | The first successfully issued Order each combat gains +20 percentage points of efficiency on its attribute-derived components. |
 | Advanced | **Veteran Commander** | Friendly stacks currently benefiting from your Orders gain +2 Creature Attack and +2 Creature Defense. |
-| Advanced | **Combined Arms** | Focus Fire grants melee attacks half its damage bonus; Feint reduces retaliation damage by 5 additional percentage points, capped at 60%. |
+| Advanced | **Combined Arms** | Focus Fire grants melee attacks half its damage bonus; Feint reduces retaliation damage by 5 additional percentage points, up to 50%. |
 | Advanced | **Commanding Presence** | Friendly stacks benefiting from your Orders treat negative Morale as 0 until their Order benefit is spent or broken. |
-| Advanced | **Unbroken Ranks** | Friendly stacks currently benefiting from your Orders take 20% less damage from attacks and spells. |
+| Advanced | **Unbroken Ranks** | Friendly stacks currently benefiting from your Orders gain +10% to all three Resistances (Melee, Ranged and Magic). |
 | Expert | **Master Commander** | All attribute-derived Order components receive an additional +15 percentage points of Order Efficiency. Fixed base portions are unchanged. |
 | Expert | **Decisive Orders** | Friendly stacks currently benefiting from your Orders deal +10% direct creature-attack damage. |
 
-Battle Plan improves the first successfully accepted Order; that Order still spends the ordinary Hero Action. Veteran Commander, Commanding Presence, Unbroken Ranks and Decisive Orders require an actual remaining Order benefit on the recipient. Several Orders do not stack these passives. They end when the last qualifying benefit expires, is used or is broken. Unbroken Ranks multiplies remaining attack/spell damage by 0.8; independent protection keeps its normal combination rules. Decisive Orders includes ordinary magical creature attacks and retaliations, but not hero spells, healing, reflection or damage-over-time.
+Battle Plan improves the first successfully accepted Order; that Order still spends the ordinary Hero Action. Veteran Commander, Commanding Presence, Unbroken Ranks and Decisive Orders require an actual remaining Order benefit on the recipient. Several Orders do not stack these passives. They end when the last qualifying benefit expires, is used or is broken. Unbroken Ranks' Resistance adds to the stack's other sources. Decisive Orders includes ordinary magical creature attacks and retaliations, but not hero spells, healing, reflection or damage-over-time.
 
 The former extra-Order and activation-reordering perks are replaced by passive effects. **Decisive Orders** is Warfare's Expert damage perk; **Grand Marshal** below belongs to Authority.
 

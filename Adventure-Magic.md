@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Spells](Spells) · [Towns](Towns) · [Progression](Progression)
 
-Adventure spells help your hero travel across the map. The five spells below are fixed **Mage Guild purchases**, separate from the random combat spell selection and its six schools. This page describes **New Horizons 0.88.1**.
+Adventure spells help your hero travel across the map. The five spells below are fixed **Mage Guild purchases**, separate from the random combat spell selection and its six schools. This page describes **Stable 0.94.2**; the costs and unlock tiers are unchanged since 0.88.1.
 
 ## How to acquire them
 

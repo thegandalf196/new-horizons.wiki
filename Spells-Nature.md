@@ -2,12 +2,12 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-Nature controls movement without treating every restraint as a lost turn. It also introduces healing that cannot restore casualties and summons that cannot become permanent recruits.
+Nature controls movement without treating every restraint as a lost turn. Its Regeneration heals wounds and then brings fallen creatures back, while its summons cannot become permanent recruits. These rules describe **Stable 0.94.2**.
 
 | Spell | Level; Mana | What it does |
 | --- | --- | --- |
 | **Entangle** | I; 4 | Roots one enemy ground stack for `min(2, 1 + floor(P / 100))` rounds. Voluntary movement becomes 0, but Initiative, adjacent attacks, retaliation, shooting, Wait, Defend and nonmovement abilities remain available. Teleportation or actual displacement breaks the roots. |
-| **Regeneration** | I; 4 | For 3 rounds, marks `min(50%, 25% + 0.15% × P)` of damage suffered by surviving creatures as recoverable. Restores that marked HP at the start of the stack's next activation. Dead creatures are not restored. |
+| **Regeneration** | I; 4 | For 3 rounds, marks `min(50%, 25% + 0.15% × P)` of the health the stack loses, including health lost with casualties, as Regenerable. At the start of the stack's next activation, the marked health heals wounds first, then permanently restores fallen creatures, up to the stack's size at the start of combat. Summoned stacks only heal wounds; a destroyed stack keeps nothing. |
 | **Vengeful Vines** | I; 5 | Select three distinct connected hexes; bends and triangles are legal. Each enemy stack touching the selected area takes `20 + 1.1 × P` damage once and loses **2 movement Speed for 2 rounds**. Initiative is unchanged; friendly stacks are unaffected. |
 | **Poison** | II; 7 | Physically poisons one living enemy stack. Its next three activations suffer `20 + 0.5 × P`, then **1.5 times**, then **2 times** that damage. Poison does not spread. Cure removes it; ordinary Dispel does not. |
 | **Summon Trolls** | II; 9 | Summons temporary Trolls with `100 + 2.5 × P` total HP at a legal empty hex. The final creature can begin wounded to preserve the exact HP pool. Trolls retain regeneration and disappear after combat. |

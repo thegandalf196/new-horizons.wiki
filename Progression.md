@@ -2,9 +2,9 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These pages describe **Stable 0.92.8**, which keeps the 0.92.3 rules. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
+These pages describe **Stable 0.94.2**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
-Version 0.92.3 writes format **1164**, which is also its minimum supported format. Supported existing saves retain their captured behavior and earned development, including a 0.92.1 hero’s zero-perk start; loading does not add the new starting perk or spellbook. Earlier formats are rejected before payload interpretation without conversion, deletion or rewriting. Fresh defaults never reset progressed heroes.
+See [Save compatibility](Home#save-compatibility) for the save formats this version writes and loads. Fresh defaults never reset progressed heroes.
 
 ## Experience and levels
 
@@ -68,12 +68,20 @@ portraits and below battlefield creature counts. The default-enabled battle
 setting hides only battlefield indicators. Right-click information always shows
 actual count, Leadership, Requirement, capacity, efficiency and effective strength.
 
+### Leadership modes
+
+The rules above are the **Soft** mode, the default. The **Leadership** slider on the New Game **NH Options** tab chooses **Off**, **Soft** or **Hard** for each new match; the choice applies to every player and the AI and stays fixed for the whole match.
+
+- **Off:** every stack attacks at full strength regardless of its size, and Leadership never limits troop counts. Authority is not offered at level-up, taught or given as a random reward; a map or event that grants Authority gives Discipline at the same rank instead. Lord of the Dead gives Skeletons and Skeleton Warriors +25% maximum Health in combat. The hero window omits its Leadership cell and the creature window its Leadership rows.
+- **Hard:** each hero can command at most Leadership ÷ Leadership Requirement creatures in a stack, and every creature fights at full strength. Recruitment, upgrades, transfers, joining neutrals, banks, rewards and Necromancy accept only what fits. A stack above its limit keeps every creature and is marked **Over limit**; it takes no more troops until it is back within the limit, but it can still be split or moved.
+
 ### Neutral strength and recruitment stock
 
 Fresh neutrals use ordinary map-generated counts without Leadership calibration.
 The independent neutral-size setting remains 1–100%, default 100%, rounded upward
-per positive stack. Recruitment growth remains independently 50% and applies once
-to newly generated town/external supply, including initial stock. Loading does not
+per positive stack. Recruitment growth is 50% by default; NH Options offers 50, 75
+or 100 percent for a new match, and a map's own rule applies when no choice is made.
+It applies once to newly generated town/external supply, including initial stock. Loading does not
 rescale populations; normal wandering growth remains separate.
 
 ### Necromancy and Skeletons
@@ -100,9 +108,9 @@ Each ordinary level-up grants **one advancement** from up to four fixed position
 
 Weights determine probabilities, rather than selecting the highest weight automatically. Ordinary Skill draws exclude zero-weight Skills; legally externally learned zero-weight Skills use effective weight one for perk groups only. The class tables are unchanged. Unavailable positions stay unavailable, without duplicates or replacement from another category. If no advancement remains legal, the level finishes with normal attribute growth.
 
-**0.94.0 Beta 2:** the class Skill odds window lists each Skill with its share of the class weights on the leather background; left-click a Skill to open its perks. The perk window starts each column with the Skill's Basic, Advanced and Expert effect and gives learned perks a gold frame and gold name. Clicking a perk still explains it, including why it is locked. The odds themselves are unchanged.
+The class Skill odds window lists each Skill with its share of the class weights on the leather background; left-click a Skill to open its perks. The perk window starts each column with the Skill's Basic, Advanced and Expert effect and gives learned perks a gold frame and gold name. Clicking a perk still explains it, including why it is locked. The odds themselves are unchanged.
 
-**0.94.0 Beta 4:** the level-up window is smaller. It no longer shows the selected offer's description in a scrolling box at the bottom; right-click an offer or a perk to read its full description. The offers and choices are unchanged. Every class can now also be offered the new [Warcasting](Skills-Magic#warcasting-warcast-orders-beta) Skill.
+The level-up window does not show the selected offer's description in a scrolling box; right-click an offer or a perk to read its full description. Every class can also be offered the [Warcasting](Skills-Magic#warcasting) Skill.
 
 Offers are drawn once and retained through inspection, reopening and save/load. Perk-parent identities stay fixed while their complete eligible pools reflect actual current development; an external rank upgrade can expose more perks without redrawing the parent. An issued Skill upgrade keeps its original target rank. Inspecting or returning from a perk pool spends nothing; authoritative confirmation grants at most one advancement. Connoisseur retains one optional legal replacement within the chosen Skill slot, leaving other offers unchanged. The remaining alternatives in the selected tier are mutually exclusive; there is no additional Basic-perk choice after acquiring the Basic perk.
 
@@ -110,9 +118,9 @@ Witch Huts, Universities, Scholars, scripted rewards and other legitimate extern
 
 All **163 registered default heroes**, including campaign and special defaults, start fresh with **two distinct Basic Skills, including their faction Skill, one authored Basic perk belonging to one of those Skills, and a spellbook**. There is no initial perk prompt. The other Skill’s Basic perk remains a later advancement choice. The spellbook grants access to known spells, not unknown spells.
 
-Astral starts with Basic Spellcraft and Metamagic plus **Concentration**; Seth with Basic Learning and Necromancy plus **Grave Knowledge**; Halon with Basic Metamagic and Warcasting plus **Unraveling Magic** (on the Beta, **Formula Reserve**); Solmyr with Basic Metamagic and Havoc Magic plus **Stormcaller**. Explicit scenario-authored development can differ. Fresh defaults never reset valid saved development, overwrite earned choices or backfill a starting perk into an existing save. See the [standard hero roster](Hero-Roster) for all 144 standard profiles.
+Astral starts with Basic Spellcraft and Metamagic plus **Concentration**; Seth with Basic Learning and Necromancy plus **Historian**; Halon with Basic Metamagic and Spell-Forge plus **Formula Reserve**; Solmyr with Basic Metamagic and Havoc Magic plus **Stormcaller**. Explicit scenario-authored development can differ. Fresh defaults never reset valid saved development, overwrite earned choices or backfill a starting perk into an existing save. See the [standard hero roster](Hero-Roster) for all 144 standard profiles.
 
-AI resolves the same legal advancement choices automatically. Historical progression policies describe older versions; they do not imply that the current executable accepts older save formats.
+AI resolves the same legal advancement choices automatically.
 
 ### Skill-based attribute growth
 
@@ -136,9 +144,9 @@ Adventure movement belongs to the hero and no longer falls simply because the ar
 
 For the complete set of alternatives, browse the [Skill roster](Skills). Creature categories and ordinary recruitment are summarized in [Creatures](Creatures).
 
-### Day's March (Beta)
+### Day's March
 
-**0.94.0 Beta 5.** Troops remember how much of **today's march** they have left, so an army can no longer travel further in one day by being handed from hero to hero.
+Troops remember how much of **today's march** they have left, so an army can no longer travel further in one day by being handed from hero to hero.
 
 - **Marching uses up the day.** When a hero moves, every stack in his army keeps only the share of his daily movement he still has left. A hero with 2000 movement points who has walked 1500 leaves his troops with **25%** of today's march. Every kind of movement counts the same way: walking and sailing, boarding or leaving a ship, Town Portal, Dimension Door, Castle Gate and visits that use up movement.
 - **Taking troops limits the taker.** A hero who receives troops from another hero, a town or a garrison can afterwards move at most their share of **his own** daily movement. If they have 25% of today's march left and his day is 1800 points, he keeps at most 450, or less if he already had less. His movement never goes up this way.
@@ -153,7 +161,7 @@ For the complete set of alternatives, browse the [Skill roster](Skills). Creatur
 - Pointing at such a stack adds the share to the status bar text, for example "Select Archers: 20% of today's march left".
 - Before a transfer would lower a hero's movement, the game asks first, for example: "These troops have 20% of today's march left. Valeska will have 40 movement left (was 200)." **OK** makes the transfer; **Cancel** keeps everything as it was. Nothing is asked when the transfer would not lower his movement.
 
-Computer opponents plan their exchanges with the same rule, prefer fresh troops, and never move marched troops into a main hero when that would leave him almost unable to move. Saves from Beta 4 and earlier load with every stack's march full, and the rule applies from the next move. Beta 5 saves preserve the march left for that day.
+Computer opponents plan their exchanges with the same rule, prefer fresh troops, and never move marched troops into a main hero when that would leave him almost unable to move. The **March** checkbox on the New Game NH Options tab turns Day's March off for a match (it is on by default); armies then pass between heroes freely.
 
 ## Daily Movement growth
 
