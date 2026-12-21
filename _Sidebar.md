@@ -25,3 +25,5 @@
   - [Shadow](Spells-Shadow)
   - [Chaos](Spells-Chaos)
 - [Graveyard of discarded ideas](Graveyard-of-Discarded-Ideas)
+
+[Discord server](https://discord.gg/mpPBWHsq9)

@@ -4,6 +4,8 @@
 
 Rules, reference tables and practical explanations for players coming from **Heroes III Complete**.
 
+Questions, feedback and bug reports are welcome on the [New Horizons Discord server](https://discord.gg/mpPBWHsq9).
+
 ## Stable and Beta
 
 New Horizons has two release tracks. Choose one as the launcher's **Version track**.
