@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-Shadow replaces several narrow legacy effects with debuffs that work across more creature types. Its healing and temporary restoration remain distinct from Light's permanent Resurrection. These rules describe **Stable 0.94.2**.
+Shadow replaces several narrow legacy effects with debuffs that work across more creature types. Its healing and temporary restoration remain distinct from Light's permanent Resurrection. These rules describe **Stable 0.94.3**.
 
 | Spell | Level; Mana | What it does |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 Each faction shares its Skill between its two hero classes.
 
-These are the faction Skill rules for **Stable 0.94.2**. See [Save compatibility](Home#save-compatibility) for the saves this version loads, and the [Graveyard of Discarded Ideas](Graveyard-of-Discarded-Ideas) for the faction Skills and perks that these rules replaced.
+These are the faction Skill rules for **Stable 0.94.3**. See [Save compatibility](Home#save-compatibility) for the saves this version loads, and the [Graveyard of Discarded Ideas](Graveyard-of-Discarded-Ideas) for the faction Skills and perks that these rules replaced.
 
 ## Consecrated Arms
 
@@ -212,12 +212,12 @@ These perks no longer raise Zombies, Wights or Bone Dragons; the [Graveyard](Gra
 
 | Rank | Creatures | Ability | Effect |
 | --- | --- | --- | --- |
-| Basic | Gnolls | **Cannibalism** | Organic creatures that die next to the Gnolls, friend or foe, feed them 15% of their Health. At the Gnolls' next activation it heals them and brings back fallen Gnolls, up to their starting number. |
-| Basic | Lizardmen | **Caudal Autotomy** | Once per battle, the stack's first move that would provoke attacks of opportunity provokes none: the stack sheds its tail. |
-| Basic | Serpent and Dragon Flies | **Parasitism** | A melee hit that damages an organic enemy infests it for the battle; at most three fly stacks infest one host, and Cure removes the infestation. When infested creatures die, 10% of their Health per infesting stack becomes flies that hatch beside them at the next activation, into one brood stack per side. The brood leaves after the battle and does not infest. |
+| Basic | Gnolls | **Cannibalism** | An action. On their turn the Gnolls can **Devour** the corpse of an organic stack, friend or foe, next to them or after walking next to it; the move provokes attacks of opportunity as usual. They regain 30% of the dead stack's Health: first the top Gnoll's wounds, then fallen Gnolls, never above their starting number. The corpse is consumed, so it cannot be devoured, raised or resurrected again, in or after the battle. Hovering a corpse shows what devouring it restores, and the card shows how much Health the Gnolls can still regain. |
+| Basic | Lizardmen | **Caudal Autotomy** | Once per battle, the stack's first move that would provoke attacks of opportunity provokes none: the stack sheds its tail. In battle the card says whether the tail is ready or used. |
+| Basic | Serpent and Dragon Flies | **Parasitism** | A melee hit that damages an organic enemy infests it for the battle; at most three fly stacks infest one host, and Cure removes the infestation. When infested creatures die, 30% of their Health per infesting stack becomes flies that hatch beside them at the next activation, into one brood stack per side; the creatures the infesting hit itself kills count. The brood leaves after the battle and does not infest. An infested stack shows an **Infested** row on its creature card: which flies infest it, how many stacks of three, how much of the next fly has gathered and Leeching Parasites' bleed. Flies brooding in a corpse still hatch when the corpse is devoured. |
 | Advanced | Basilisks | **Living Stone** | When the stack's petrification takes hold, part of the petrified stack dies at once: 8 Health per Basilisk, in whole creatures, at most a fifth of the stack and never all of it. |
 | Advanced | Gorgons | **Death Incarnate** | Each creature the stack's death stare kills gives it +2% damage for the rest of the battle, up to +40%. |
-| Advanced | Wyverns | **Oviposition** | When the Wyverns Hold, a tenth of the stack (at least one) hatches beside them at their next activation, up to half their starting number per battle. The hatchlings stay for the battle only and do not lay. |
+| Advanced | Wyverns | **Oviposition** | When the Wyverns Hold, a tenth of the stack (at least one) hatches beside them at their next activation, up to half their starting number per battle. The hatchlings stay for the battle only and do not lay. The card shows a clutch about to hatch and how many Wyverns have hatched of the battle's limit. |
 | Expert | Hydras | **Immortal Flesh** | After each instance of damage, the topmost surviving Hydra heals to full Health, regaining at most what that damage took. Fallen Hydras stay dead, so only damage that kills makes progress. A dark-green glow shows it. |
 
 Organic means a living body: not undead, non-living or mechanical, not a war machine, and neither summoned nor a clone. [Holding](Combat) is Defending without having moved.
@@ -228,14 +228,16 @@ Organic means a living body: not undead, non-living or mechanical, not a war mac
 | Basic | **Healthy Specimens** | Fortress creatures gain +10% Health, rounded up: Gnolls +1, Lizardmen +2, Serpent and Dragon Flies +2, Basilisks +4, Gorgons and Wyverns +7, Hydras +18, Chaos Hydras +25. |
 | Basic | **Animal Instinct** | Fortress creatures gain +2 Initiative. |
 | Basic | **Natural Venom** | Poison inflicted by your creatures deals 25% more damage, and Wyvern venom is 25% stronger (10 / 30 becomes 12 / 37). |
-| Advanced | **Frenzied Appetite** | Cannibalism recovers 50% more Gnolls: each organic creature that dies next to the Gnolls adds 22.5% of its Health to their feeding pool instead of 15%. |
+| Advanced | **Frenzied Appetite** | Cannibalism recovers 50% more Gnolls: devouring a corpse regains 45% of the dead stack's Health instead of 30%. |
 | Advanced | **Leeching Parasites** | At each of its activations an infested stack takes 1 physical damage for each fly that infests it (counted at the flies' latest hit), at most 10% of its current Health. |
 | Advanced | **Lethal Secretions** | Living Stone kills 25% more creatures before its limit of 20% of the target stack applies. |
 | Advanced | **Prolific Brood** | Oviposition hatches 15% of the Wyvern stack instead of 10%, up to three quarters of its starting number per battle. |
 | Expert | **Patient Stalkers** | When a Fortress creature Defends after moving, it Holds instead: hold-your-ground effects, such as Oviposition, apply as if it had not moved. |
-| Expert | **Survival of the Fittest** | After a victory, 20% of this hero's fallen Fortress creatures return, rounded down separately for each creature type, to the stacks that lost them. Summoned and hatched creatures do not count. |
+| Expert | **Survival of the Fittest** | After a victory, 20% of this hero's fallen Fortress creatures return, rounded down separately for each creature type, to the stacks that lost them. Summoned and hatched creatures do not count. Creatures whose corpse was devoured still count. |
 
-Immortal Flesh heals only the Hydra on top of the stack and never brings a fallen Hydra back. [Merist](Heroes#fortress-specialties)'s Hydras have Immortal Flesh from Advanced rank, and Hydra Keeper's healing goes into bringing fallen Hydras back. Fortress's First Aid Tent, the Witch's Hut, treats Immortal Flesh as Regeneration and does not grant that spell to such Hydras; a hero can still cast Regeneration on them. Fresh Bron starts with Healthy Specimens and fresh Broghild with Natural Venom.
+Immortal Flesh heals only the Hydra on top of the stack and never brings a fallen Hydra back. [Merist](Heroes#fortress-specialties)'s Hydras have Immortal Flesh from Advanced rank, and Hydra Keeper's healing goes into bringing fallen Hydras back. Fortress's First Aid Tent, the Mire Coven Lodge (called the Witch's Hut before 0.94.3), treats Immortal Flesh as Regeneration and does not grant that spell to such Hydras; a hero can still cast Regeneration on them. Fresh Bron starts with Healthy Specimens and fresh Broghild with Natural Venom.
+
+The ability cards open with a short line that fits the card; right-click shows the whole text. Until 0.94.2 Cannibalism was passive: organic creatures that died next to the Gnolls fed them 15% of their Health (22.5% with Frenzied Appetite) at the Gnolls' next activation, and Parasitism gave 10% of the dead creatures' Health per infesting stack.
 
 A game saved in 0.94.0 or 0.94.1 takes this Skill when it loads: Bulwark of the Mire perks are refunded, so their tiers are offered again.
 

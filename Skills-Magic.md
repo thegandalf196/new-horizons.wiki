@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These are the magic Skill rules for **Stable 0.94.2**. See [Save compatibility](Home#save-compatibility) for the saves it loads.
+These are the magic Skill rules for **Stable 0.94.3**. See [Save compatibility](Home#save-compatibility) for the saves it loads.
 
 For all six magic-school Skills, **Basic permits ordinary learning of Level 3 spells, Advanced Level 4, and Expert Level 5**. Their school-scaled Spell Power portions use **115% / 130% / 145%** of the normal coefficient where that spell supports school-rank scaling. This is not a blanket increase to every part of every spell. Already inscribed eligible combat spells and combat scrolls can be cast without the corresponding School Skill; normal learning requirements remain. A [governor](Towns#governors-and-regional-projects) with a school Skill adds **15% / 30% / 45%** of base work to research of that school's spells at each eligible dawn; for spells in several schools, the highest matching school rank counts.
 

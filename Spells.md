@@ -31,4 +31,4 @@ An ordinary spell costs the hero's shared Spell-or-Order action. Metamagic's [Do
 
 ## Replaced or retired spells
 
-**Stable 0.94.2** keeps 68 ordinary combat spells, including twelve Sorcery spells. Summon Living Armor occupies Haste's ordinary acquisition slot. Forced Recall and Force Lance replace Spell Lock and Time Stop. **Animate Dead, Clone, Weakness, Counterspell**, the draft Magic Missile and Focus Magic's former marks are not current ordinary Guild spells. An old name in historical documentation or a creature ability does not restore a retired hero spell. See [Save compatibility](Home#save-compatibility) for which saves load.
+**Stable 0.94.3** keeps 68 ordinary combat spells, including twelve Sorcery spells. Summon Living Armor occupies Haste's ordinary acquisition slot. Forced Recall and Force Lance replace Spell Lock and Time Stop. **Animate Dead, Clone, Weakness, Counterspell**, the draft Magic Missile and Focus Magic's former marks are not current ordinary Guild spells. An old name in historical documentation or a creature ability does not restore a retired hero spell. See [Save compatibility](Home#save-compatibility) for which saves load.

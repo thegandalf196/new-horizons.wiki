@@ -50,6 +50,8 @@ These kept their mechanics (at least at first) under a new name.
 | Pegasus, Silver Pegasus | Priestess, Archpriestess (new abilities too) | 0.94.0 Beta 26 |
 | Opportunist (Luck) | Lucky Break | 0.94.0 Beta 26 |
 | Bulwark of the Mire | Handling of Hazardous Beasts (new mechanics, see Fortress) | 0.94.2 |
+| Leadership modes Off, Soft, Hard | Unlimited, Restrained, Capped (Capped became the default) | 0.94.3 |
+| Witch's Hut (Fortress First Aid Tent) | Mire Coven Lodge | 0.94.3 |
 | Ogre Bulwark (Krellion) | Prizefighter's Roar | 0.94.0 Beta 9 |
 | Gelare (Conflux hero) | Elandris (new specialty too, see Hero specialties) | 0.94.0 Beta 19 |
 

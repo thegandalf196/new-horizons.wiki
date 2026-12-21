@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These are the combat rules of **Stable 0.94.2**.
+These are the combat rules of **Stable 0.94.3**.
 
 ## Hero actions and creature activations
 
@@ -31,7 +31,7 @@ war machines, independent spell abilities, reflection, healing and damage-over-t
 are excluded. Damage previews use the same calculation. The battlefield setting
 changes badge visibility only; right-click detail remains available.
 
-This describes **Soft** Leadership, the default of the NH Options tab. With Leadership **Off**, every stack attacks at full strength regardless of its size. With **Hard**, each stack is limited to Leadership ÷ Leadership Requirement creatures and every creature fights at full strength.
+This describes **Restrained** Leadership. New games default to **Capped**: each stack is limited to Leadership ÷ Leadership Requirement creatures and every creature fights at full strength, so no efficiency loss applies. With **Unlimited** Leadership, every stack attacks at full strength regardless of its size. The mode is chosen on the NH Options tab; see [Leadership modes](Progression#leadership-modes).
 
 ## Range and shooting
 
@@ -59,6 +59,7 @@ Any living unit able to fight in melee, including a shooter using its Melee Atta
 - **These creatures never provoke:** Wisps and Greater Wisps, Devils and Arch Devils, Harpy Hags, Dragon Flies (not Serpent Flies), Wraiths and Ghosts.
 - **Skirmisher** (Archery) exempts your shooters. **Veiled Movement** (Shroud of Nighon) exempts moves that pass through an occupied hex, from Overwatch too. **Permanent Shadow** (Shroud of Nighon) exempts every Dungeon creature in the hero's army. With Fortress's **Caudal Autotomy**, a Lizardman stack's first provoking move each battle provokes none. See [faction Skills](Skills-Faction).
 - Hexes where leaving draws an attack of opportunity are outlined in **dashed red** for the active unit.
+- The combat AI counts every attack of opportunity along its path: it subtracts each blow it would draw, stops an advance before a costly step, and a shooter held in melee steps away when it can reach a hex no enemy can close on again and still fire next turn.
 
 ## Speed and Initiative
 
@@ -134,7 +135,7 @@ The **First Aid Tent** has **Initiative 5** and one normal activation each round
 | Necropolis | **Embalmer's Pavilion** | Releases toxic fumes in a radius of one hex, on both sides. Undead stacks are restored for 20 + 0.75 × S HP; living stacks take the same amount as damage, less their own Magic Resistance. Constructs, Elementals and machines are unaffected. |
 | Dungeon | **Shadow Apothecary** | Treats one friendly stack for 25 + 0.9 × S HP and may relocate it up to 1 + floor(S / 30) hexes to a free legal hex, not across siege walls. |
 | Stronghold | **Shaman's Yurt** | Gives one ally a tonic: its first melee attack on its next turn restores 35% + 0.25 percentage points × S of the HP it removes, up to 65 + 2.25 × S HP. The tonic is used up after that turn. |
-| Fortress | **Witch's Hut** | Treats one ally for 30 + S HP, then casts one random Regeneration, Hydra's Vitality or Vampirism that the ally lacks, at Basic mastery with Spell Power equal to Supply. A Hydra stack with [Immortal Flesh](Skills-Faction#handling-of-hazardous-beasts) counts as already having Regeneration. |
+| Fortress | **Mire Coven Lodge** | Treats one ally for 30 + S HP, then casts one random Regeneration, Hydra's Vitality or Vampirism that the ally lacks, at Basic mastery with Spell Power equal to Supply. A Hydra stack with [Immortal Flesh](Skills-Faction#handling-of-hazardous-beasts) counts as already having Regeneration. |
 | Conflux | **Elemental Sanctuary** | Treats one chosen friendly Elemental stack for 40 + 1.5 × S HP and divides a further 30 + 1.25 × S HP among all other injured friendly Elemental stacks except those of the opposing family (Fire/Plasma oppose Water/Ice; Air/Storm oppose Earth/Magma). |
 
 Under the Umbral Obelisk a Medusa's ranged gaze draws no pale line to its target.

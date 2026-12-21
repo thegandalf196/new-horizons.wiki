@@ -2,7 +2,11 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These are the Order rules of **Stable 0.94.2**. Persistent army Command is retired. Orders consume the ordinary Hero Action and cost neither Mana nor finite Command.
+These are the Order rules of **Stable 0.94.3**. Persistent army Command is retired. Orders consume the ordinary Hero Action and cost neither Mana nor finite Command.
+
+![The battle Orders window: eight Order cards with their current strength](images/battle-orders-window.png)
+
+The battle **Orders** window is a framed dialog with one card per Order, showing each Order's current strength for the hero. The active Order is marked by its card's gold frame. Targeted Orders select stacks directly on the battlefield; right-click or Escape cancels without spending an action.
 
 A hero normally spends **one Hero Action per round**, choosing a Spell or an Order. Orders cost no Mana. Most effects end with the round; Vanguard can last several rounds; specific perks and faction abilities can alter their duration or strength. War machines do not receive ordinary Order benefits.
 

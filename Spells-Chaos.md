@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-Chaos manipulates intentions, positions, bodies and the distribution of magical effects. Several spells can help or harm either army, making target selection more important than the size of the damage number. These rules describe **Stable 0.94.2**.
+Chaos manipulates intentions, positions, bodies and the distribution of magical effects. Several spells can help or harm either army, making target selection more important than the size of the damage number. These rules describe **Stable 0.94.3**.
 
 | Spell | Level; Mana | What it does |
 | --- | --- | --- |

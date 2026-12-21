@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These pages describe **Stable 0.94.2**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
+These pages describe **Stable 0.94.3**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
 See [Save compatibility](Home#save-compatibility) for the save formats this version writes and loads. Fresh defaults never reset progressed heroes.
 
@@ -23,6 +23,8 @@ Might heroes can develop Warfare; Magic heroes can develop Wisdom; both can lear
 Authority. Discipline is the Morale Skill, distinct from the Leadership attribute.
 
 ## Leadership and unrestricted army slots
+
+New games default to **Capped** Leadership, where a stack holds at most its full-efficiency capacity C (below) and every creature fights at full strength. The efficiency formula and table in this section apply to the **Restrained** mode; see [Leadership modes](#leadership-modes).
 
 Every hero may use all seven ordinary slots with any legal creature type and
 positive count within engine limits. There are no Command unlocks, tier-permitted
@@ -70,10 +72,11 @@ actual count, Leadership, Requirement, capacity, efficiency and effective streng
 
 ### Leadership modes
 
-The rules above are the **Soft** mode, the default. The **Leadership** slider on the New Game **NH Options** tab chooses **Off**, **Soft** or **Hard** for each new match; the choice applies to every player and the AI and stays fixed for the whole match.
+The **Leadership** slider on the New Game **NH Options** tab chooses **Unlimited**, **Restrained** or **Capped** for each new match; the choice applies to every player and the AI and stays fixed for the whole match. **Capped** is the default for new games since 0.94.3 (it was Restrained); saved games keep the mode they were started with. Before 0.94.3 the modes were named Off, Soft and Hard; the rules are unchanged. The tab's **Restore defaults** button sets every NH option back to the game's default; a map that sets its own rule keeps it.
 
-- **Off:** every stack attacks at full strength regardless of its size, and Leadership never limits troop counts. Authority is not offered at level-up, taught or given as a random reward; a map or event that grants Authority gives Discipline at the same rank instead. Lord of the Dead gives Skeletons and Skeleton Warriors +25% maximum Health in combat. The hero window omits its Leadership cell and the creature window its Leadership rows.
-- **Hard:** each hero can command at most Leadership ÷ Leadership Requirement creatures in a stack, and every creature fights at full strength. Recruitment, upgrades, transfers, joining neutrals, banks, rewards and Necromancy accept only what fits. A stack above its limit keeps every creature and is marked **Over limit**; it takes no more troops until it is back within the limit, but it can still be split or moved.
+- **Unlimited:** every stack attacks at full strength regardless of its size, and Leadership never limits troop counts. Authority is not offered at level-up, taught or given as a random reward; a map or event that grants Authority gives Discipline at the same rank instead. Lord of the Dead gives Skeletons and Skeleton Warriors +25% maximum Health in combat. The hero window omits its Leadership cell and the creature window its Leadership rows.
+- **Restrained:** stacks may exceed their capacity; the extra creatures keep their Health and contribute reduced attack damage, by the efficiency formula above.
+- **Capped:** each hero can command at most Leadership ÷ Leadership Requirement creatures in a stack, and every creature fights at full strength. Recruitment, upgrades, transfers, joining neutrals, banks, rewards and Necromancy accept only what fits. A stack above its limit keeps every creature and is marked **Over limit**; it takes no more troops until it is back within the limit, but it can still be split or moved.
 
 ### Neutral strength and recruitment stock
 

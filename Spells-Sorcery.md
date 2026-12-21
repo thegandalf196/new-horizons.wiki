@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-The twelve ordinary Sorcery spells below describe **Stable 0.94.2**. Numerical values remain provisional. Counterspell, Spell Lock, Time Stop and Focus Magic marks are retired. See [Save compatibility](Home#save-compatibility) for which saves load.
+The twelve ordinary Sorcery spells below describe **Stable 0.94.3**. Numerical values remain provisional. Counterspell, Spell Lock, Time Stop and Focus Magic marks are retired. See [Save compatibility](Home#save-compatibility) for which saves load.
 
 | Spell | Level; Mana | What it does |
 | --- | --- | --- |

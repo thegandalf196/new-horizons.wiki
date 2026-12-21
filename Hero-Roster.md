@@ -4,7 +4,7 @@
 
 These are the ordinary new-game development starts for **all 144 standard heroes with authored New Horizons starting profiles**. Every fresh default begins with two distinct Basic Skills, including the faction Skill, **one authored Basic perk belonging to one of those Skills**, and a spellbook, with no initial perk prompt; Cuthbert is the one exception. The same rule applies to the campaign and special heroes outside this standard table. Map and campaign availability rules still apply.
 
-Tables describe **Stable 0.94.2**. The Faction Skill is listed first, as the hero window shows it.
+Tables describe **Stable 0.94.3**. The Faction Skill is listed first, as the hero window shows it.
 
 Vulnavia, Rion, Gem and Verdish start with Basic [Quartermaster](Skills-Martial#quartermaster). See [Vulnavia and other hero changes](Heroes#vulnavia-and-other-hero-changes).
 

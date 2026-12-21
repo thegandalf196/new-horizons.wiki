@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-These are the current new-game specialties. These pages describe **Stable 0.94.2**. Each faction's specialties are listed in its own section below; the [creature-specialty table](#creature-specialties) and the tables after it describe heroes whose rules were not revised with their faction, or add detail. Saved games keep the specialties they were started with; see [Save compatibility](Home#save-compatibility).
+These are the current new-game specialties. These pages describe **Stable 0.94.3**. Each faction's specialties are listed in its own section below; the [creature-specialty table](#creature-specialties) and the tables after it describe heroes whose rules were not revised with their faction, or add detail. Saved games keep the specialties they were started with; see [Save compatibility](Home#save-compatibility).
 
 Jump to [Castle](#castle-specialties) · [Rampart](#rampart-specialties) · [Academy](#academy-specialties) · [Inferno](#inferno-specialties) · [Necropolis](#necropolis-specialties) · [Dungeon](#dungeon-specialties) · [Stronghold](#stronghold-specialties) · [Fortress](#fortress-specialties) · [Conflux](#conflux-specialties). See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages and download instructions.
 

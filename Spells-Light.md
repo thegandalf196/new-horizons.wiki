@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-The rules below describe **Stable 0.94.2**. See [Save compatibility](Home#save-compatibility) for which saves load.
+The rules below describe **Stable 0.94.3**. See [Save compatibility](Home#save-compatibility) for which saves load.
 
 Light gains several distinct defenses instead of relying on the old Shield, Air Shield and elemental protection spells. Its support spells distinguish ordinary healing, temporary protection, cleansing and permanent resurrection.
 

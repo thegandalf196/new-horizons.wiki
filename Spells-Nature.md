@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-Nature controls movement without treating every restraint as a lost turn. Its Regeneration heals wounds and then brings fallen creatures back, while its summons cannot become permanent recruits. These rules describe **Stable 0.94.2**.
+Nature controls movement without treating every restraint as a lost turn. Its Regeneration heals wounds and then brings fallen creatures back, while its summons cannot become permanent recruits. These rules describe **Stable 0.94.3**.
 
 | Spell | Level; Mana | What it does |
 | --- | --- | --- |

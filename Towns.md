@@ -89,7 +89,7 @@ available.
 
 ## Estates and town economy
 
-These pages describe **Stable 0.94.2**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
+These pages describe **Stable 0.94.3**. See [releases](https://github.com/thegandalf196/new-horizons/releases) for available packages, download instructions and validation limits.
 
 While any of your active heroes has [Stewardship](Skills-Adventure#estates), every Village Hall, Town Hall, City Hall and Capitol in your kingdom produces 20% more Gold; holders do not stack. A [governor](#governors-and-regional-projects) contributes 500 Gold per day, or 1,000 with Stewardship. Right-click the town's income to see its sources, including its Hall, governor and active projects. The remote steward of 0.92.x is [retired](Graveyard-of-Discarded-Ideas#estates).
 

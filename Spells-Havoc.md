@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-Havoc gathers much of Complete's direct elemental offense, with revised levels, costs and Spell Power scaling. Its largest spells can also damage the battlefield and siege defenses. These rules describe **Stable 0.94.2**.
+Havoc gathers much of Complete's direct elemental offense, with revised levels, costs and Spell Power scaling. Its largest spells can also damage the battlefield and siege defenses. These rules describe **Stable 0.94.3**.
 
 | Spell | Level; Mana | Ordinary damage and important limits |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 The **127 creatures in the nine ordinary town rosters** form 63 recruitment lines: **53 Core, 56 Elite and 18 Champion** creatures. Each town has seven recruitment lines; Conflux's Pixie line has a second upgrade, the Faerie. Neutral, campaign-only and other special creatures outside those lines are not listed here.
 
-These tables describe **Stable 0.94.2**. They are ordinary base values, before terrain, hero, spell, Order, artifact or stack-experience modifiers. This is a statistics and recruitment reference; [Creature abilities and changes](Creatures) explains selected abilities, including Cabir Repair, Genie wishes and Freezing Touch. Numbers can differ in older downloads or campaigns.
+These tables describe **Stable 0.94.3**. They are ordinary base values, before terrain, hero, spell, Order, artifact or stack-experience modifiers. This is a statistics and recruitment reference; [Creature abilities and changes](Creatures) explains selected abilities, including Cabir Repair, Genie wishes and Freezing Touch. Numbers can differ in older downloads or campaigns.
 
 ## Reading the tables
 
@@ -14,7 +14,7 @@ These tables describe **Stable 0.94.2**. They are ordinary base values, before t
 - **Range:** how far the creature shoots, in hexes. `8/4` means it shoots up to 8 hexes away and at full strength up to 4; beyond 4 its shots deal half damage. A single number means no distance penalty anywhere within Range. `-` means no ranged attack. Walls or an adjacent target can still reduce a shot.
 - **Gold and other resources:** the recruitment price **per creature**, before discounts. A dash means no additional resource is required.
 - **Growth/week:** the unscaled base recruitment pool before Citadel/Castle, horde buildings, Grail, external-dwelling, week/event and hero modifiers. New Horizons applies a final 50% factor to newly generated recruitment supply, rounded up; the **NH Options** tab of a new game offers 50, 75 or 100 percent; see [generation and saved-stock boundaries](Progression#neutral-strength-and-recruitment-stock). Base and upgraded forms share **one pool**: repeating growth on both rows does not grant it twice. Academy's relevant growth building adds to Mage growth separately from this base.
-- **Leadership:** every ordinary hero slot accepts any legal creature type and count. Creature Requirements determine full attack-efficiency capacity, not permission to recruit or carry troops. Categories retain their other uses; see [Leadership efficiency](Progression#leadership-and-unrestricted-army-slots).
+- **Leadership:** every ordinary hero slot accepts any legal creature type. A creature's Requirement sets how many of it a stack can hold under **Capped** Leadership, the default for new games, and its full attack-efficiency capacity under **Restrained** Leadership. Categories retain their other uses; see [Leadership efficiency](Progression#leadership-and-unrestricted-army-slots).
 - **↳** marks the upgraded form of the preceding creature. Town rows follow the actual recruitment-line order, not a hidden numerical-tier ranking.
 
 Jump to [Castle](Creature-Roster#castle) · [Rampart](Creature-Roster#rampart) · [Academy](Creature-Roster#academy) · [Inferno](Creature-Roster#inferno) · [Necropolis](Creature-Roster#necropolis) · [Dungeon](Creature-Roster#dungeon) · [Stronghold](Creature-Roster#stronghold) · [Fortress](Creature-Roster#fortress) · [Conflux](Creature-Roster#conflux).

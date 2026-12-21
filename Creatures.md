@@ -2,7 +2,7 @@
 
 [Wiki home](Home) · [Progression](Progression) · [Combat](Combat) · [Orders](Orders) · [Creatures](Creatures) · [Heroes](Heroes) · [Towns](Towns) · [Skills](Skills) · [Spells](Spells)
 
-The [town creature roster](Creature-Roster) lists combat statistics, recruitment costs, base growth and categories for all 127 ordinary town creatures. This chapter describes **Stable 0.94.2** and explains selected changes to Cabirs, Wisps, Elementals, Griffins, Genies, Priestesses and Faeries.
+The [town creature roster](Creature-Roster) lists combat statistics, recruitment costs, base growth and categories for all 127 ordinary town creatures. This chapter describes **Stable 0.94.3** and explains selected changes to Cabirs, Wisps, Elementals, Griffins, Genies, Priestesses and Faeries.
 
 Creatures are grouped into **Core, Elite and Champion** categories. [Speed and Initiative](Combat#speed-and-initiative) have separate jobs. See the [town creature roster](Creature-Roster) for the current combat and recruitment values before battle modifiers.
 
