@@ -52,6 +52,7 @@ These kept their mechanics (at least at first) under a new name.
 | Bulwark of the Mire | Handling of Hazardous Beasts (new mechanics, see Fortress) | 0.94.2 |
 | Leadership modes Off, Soft, Hard | Unlimited, Restrained, Capped (Capped became the default) | 0.94.3 |
 | Leadership modes Restrained, Capped | Soft, Hard (their earlier names) | 0.96.0 Beta 1 |
+| Leadership mode Unlimited | Off (its earlier name) | after 0.96.0 Beta 1 |
 | Witch's Hut (Fortress First Aid Tent) | Mire Coven Lodge | 0.94.3 |
 | Ogre Bulwark (Krellion) | Prizefighter's Roar | 0.94.0 Beta 9 |
 | Gelare (Conflux hero) | Elandris (new specialty too, see Hero specialties) | 0.94.0 Beta 19 |
