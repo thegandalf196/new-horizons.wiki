@@ -31,7 +31,7 @@ war machines, independent spell abilities, reflection, healing and damage-over-t
 are excluded. Damage previews use the same calculation. The battlefield setting
 changes badge visibility only; right-click detail remains available.
 
-This describes **Restrained** Leadership. New games default to **Capped**: each stack is limited to Leadership ÷ Leadership Requirement creatures and every creature fights at full strength, so no efficiency loss applies. With **Unlimited** Leadership, every stack attacks at full strength regardless of its size. The mode is chosen on the NH Options tab; see [Leadership modes](Progression#leadership-modes).
+This describes **Soft** Leadership (**Restrained** in Stable 0.95.0). New games default to **Hard** (**Capped** in Stable 0.95.0): each stack is limited to Leadership ÷ Leadership Requirement creatures and every creature fights at full strength, so no efficiency loss applies. Since 0.96.0 Beta 1, creatures over that limit wait outside the battle. With **Unlimited** Leadership, every stack attacks at full strength regardless of its size. The mode is chosen on the NH Options tab; see [Leadership modes](Progression#leadership-modes).
 
 ## Range and shooting
 

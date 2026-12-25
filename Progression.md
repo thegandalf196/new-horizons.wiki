@@ -24,7 +24,7 @@ Authority. Discipline is the Morale Skill, distinct from the Leadership attribut
 
 ## Leadership and unrestricted army slots
 
-New games default to **Capped** Leadership, where a stack holds at most its full-efficiency capacity C (below) and every creature fights at full strength. The efficiency formula and table in this section apply to the **Restrained** mode; see [Leadership modes](#leadership-modes).
+New games default to **Hard** Leadership (**Capped** in Stable 0.95.0), where a stack holds at most its full-efficiency capacity C (below) and every creature fights at full strength. The efficiency formula and table in this section apply to the **Soft** mode (**Restrained** in Stable 0.95.0); see [Leadership modes](#leadership-modes).
 
 Every hero may use all seven ordinary slots with any legal creature type and
 positive count within engine limits. There are no Command unlocks, tier-permitted
@@ -72,11 +72,13 @@ actual count, Leadership, Requirement, capacity, efficiency and effective streng
 
 ### Leadership modes
 
-The **Leadership** slider on the New Game **NH Options** tab chooses **Unlimited**, **Restrained** or **Capped** for each new match; the choice applies to every player and the AI and stays fixed for the whole match. **Capped** is the default for new games since 0.94.3 (it was Restrained); saved games keep the mode they were started with. Before 0.94.3 the modes were named Off, Soft and Hard; the rules are unchanged. The tab's **Restore defaults** button sets every NH option back to the game's default; a map that sets its own rule keeps it.
+The **Leadership** slider on the New Game **NH Options** tab chooses **Unlimited**, **Soft** or **Hard** for each new match; the choice applies to every player and the AI and stays fixed for the whole match. **Hard** is the default for new games since 0.94.3 (it was Soft); saved games keep the mode they were started with. From 0.94.3 to Stable 0.95.0, Soft is named **Restrained** and Hard is named **Capped**; before 0.94.3, Unlimited was named Off. The tab's **Restore defaults** button sets every NH option back to the game's default; a map that sets its own rule keeps it.
 
 - **Unlimited:** every stack attacks at full strength regardless of its size, and Leadership never limits troop counts. Authority is not offered at level-up, taught or given as a random reward; a map or event that grants Authority gives Discipline at the same rank instead. Lord of the Dead gives Skeletons and Skeleton Warriors +25% maximum Health in combat. The hero window omits its Leadership cell and the creature window its Leadership rows.
-- **Restrained:** stacks may exceed their capacity; the extra creatures keep their Health and contribute reduced attack damage, by the efficiency formula above.
-- **Capped:** each hero can command at most Leadership ÷ Leadership Requirement creatures in a stack, and every creature fights at full strength. Recruitment, upgrades, transfers, joining neutrals, banks, rewards and Necromancy accept only what fits. A stack above its limit keeps every creature and is marked **Over limit**; it takes no more troops until it is back within the limit, but it can still be split or moved.
+- **Soft:** stacks may exceed their capacity; the extra creatures keep their Health and contribute reduced attack damage, by the efficiency formula above.
+- **Hard:** each hero can command at most Leadership ÷ Leadership Requirement creatures in a stack, and every creature fights at full strength. Recruitment, upgrades, transfers, joining neutrals, banks, rewards and Necromancy accept only what fits. A stack above its limit keeps every creature and is marked **Over limit**; it takes no more troops until it is back within the limit, but it can still be split or moved. Up to Stable 0.95.0 the whole stack fights.
+
+**Since 0.96.0 Beta 1**, creatures over a stack's limit in Hard Leadership wait outside the battle. Only as many as the hero can command take the field. The others rejoin the army after a victory, are lost with a defeat or a retreat, and are kept in a surrender, whose price counts them. A gold badge on the stack shows how many fight. This happens when the limit falls below the stack's size, for example because an item with Leadership came off.
 
 ### Neutral strength and recruitment stock
 
@@ -165,6 +167,26 @@ Troops remember how much of **today's march** they have left, so an army can no 
 - Before a transfer would lower a hero's movement, the game asks first, for example: "These troops have 20% of today's march left. Valeska will have 40 movement left (was 200)." **OK** makes the transfer; **Cancel** keeps everything as it was. Nothing is asked when the transfer would not lower his movement.
 
 Computer opponents plan their exchanges with the same rule, prefer fresh troops, and never move marched troops into a main hero when that would leave him almost unable to move. The **March** checkbox on the New Game NH Options tab turns Day's March off for a match (it is on by default); armies then pass between heroes freely.
+
+## Items on the map and outfits
+
+Everything in this section is new **since 0.96.0 Beta 1**.
+
+### Two outfits
+
+Every hero has two outfits, **I** and **II**. Each is a complete set of worn items, kept in its places.
+
+- **Switching:** press the button next to Dismiss in the hero window, or **X**. The button shows the outfit worn now. It works on your own turn, outside battles and hero meetings, and while you hold no item.
+- **What moves:** what comes off goes to the backpack. An item that belongs to both outfits stays where it is. The spellbook and the war machines are not part of an outfit.
+- **The first switch changes nothing:** until then, outfit II is a copy of outfit I.
+- **The price:** what comes off costs the Movement and Mana it would cost by hand (see below).
+- **Missing items:** an item the hero no longer has leaves its place empty, and the game tells you.
+
+### Movement, vision and travel from items
+
+- **Movement follows the rule of Mana.** Taking an item off costs the Movement it is giving the hero now. Putting it back helps from the next morning. The status bar shows the Movement or Mana you would lose before you take an item off.
+- **Vision counts from the next day.** An item that improves vision helps a new wearer from the next day, so one Spyglass no longer serves several heroes in a day. The status bar says when an item's effect on the map begins tomorrow.
+- **An item that grants a way to travel serves one hero a day.** Flight, water walking, free boarding and protection from whirlpools work at once for the first hero who wears the item that day, and for another hero from the next morning. The status bar names the hero it serves.
 
 ## Daily Movement growth
 
