@@ -56,6 +56,14 @@ Introduced in 0.93.1. Values are listed at hero level 1 and grow with each furth
 
 **Starts:** fresh **Cuthbert** starts with Basic Consecrated Arms, Basic Light Magic and Basic Shadow Magic, no starting perk, and Holy Armor, which through Pariah also teaches him a random Level 2 Shadow spell. Fresh **Loynis** starts with Sanctuary. The computer opponent uses Volley Command, Frost Mantle, Anointed Ranks, Sermon and Quick Study.
 
+### Lady Hortenilla
+
+**Since 0.96.0 Beta 2**, Lady Hortenilla takes the place of Sir Mullich. She appears wherever he did, and in an older save she replaces him too. She is a special hero, outside the [standard roster](Hero-Roster).
+
+| Hero | Class | Starting Skills | Starting perk | Specialty | Effect |
+| --- | --- | --- | --- | --- | --- |
+| **Lady Hortenilla** | Knight | Basic [Consecrated Arms](Skills-Faction#consecrated-arms); Basic [Discipline](Skills-Martial#discipline) | Inspirational Leader | **Always in a hurry** | All creatures in her army have +1 Speed, and +1 more at every 8th hero level: +2 from level 8, +3 from level 16 |
+
 ### Other creature specialties
 
 Introduced in 0.93.1. Values are at hero level 1; the faction sections below give their growth.

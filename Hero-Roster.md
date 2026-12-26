@@ -37,6 +37,8 @@ Jump to [Castle](Hero-Roster#castle) · [Rampart](Hero-Roster#rampart) · [Acade
 
 Cuthbert starts with three Basic Skills and no starting perk, an exception to the two-Skill, one-perk rule. Loynis starts with Sanctuary in his spellbook. See the [Castle specialties](Heroes#castle-specialties).
 
+**Lady Hortenilla**, a special Knight who takes the place of Sir Mullich since 0.96.0 Beta 2, is outside this table; see [her entry](Heroes#lady-hortenilla).
+
 ## Rampart
 
 Each fresh hero below starts with the one authored Basic perk shown. Other legal perks remain later advancement choices.

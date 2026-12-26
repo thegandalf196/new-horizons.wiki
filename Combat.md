@@ -19,7 +19,7 @@ A hero normally has **one Hero Action each combat round**, spent on either a Spe
 
 ## Quick combat AI
 
-The New Horizons AI plays every computer side: Quick Combat, auto-fight, enemy and allied heroes and neutral armies, on the adventure map and in battle. The **Fast / Full** quick-combat selector and the Battle AI choice of earlier versions are gone from the settings, and the launcher offers no AI choices. Pressing **Q** during a battle's intro ends that battle with autocombat.
+The New Horizons AI plays every computer side: Quick Combat, auto-fight, enemy and allied heroes and neutral armies, on the adventure map and in battle. The **Fast / Full** quick-combat selector and the Battle AI choice of earlier versions are gone from the settings, and the launcher offers no AI choices. **Since 0.96.0 Beta 2**, a computer hero who holds all the parts of a combined artifact, or meets a hero with the rest, assembles it and wears it. Pressing **Q** during a battle's intro ends that battle with autocombat.
 
 ## Leadership Efficiency
 
